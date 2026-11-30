@@ -1,7 +1,7 @@
 {
  "date": "2026-11-27",
- "generated_at": "2026-11-29T15:46:51Z",
- "count": 38,
+ "generated_at": "2026-11-30T19:38:09Z",
+ "count": 51,
  "items": [
   {
    "id": "dog-18e17dcc4ebd2d24",
@@ -368,6 +368,60 @@
    "first_seen": "2026-11-27T16:54:32Z"
   },
   {
+   "id": "bocyl-bb4c2f5ff8be13b2",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-11-27",
+   "title": "RESOLUCIÓN de 23 de noviembre de 2026, de la Dirección General de Política Ambiental, por la que se formula la declaración de impacto ambiental del proyecto de una planta de producción de biogás con purificación a biometano a partir de residuos agropecuarios, fundamentalmente ganaderos (purines y estiércol), ubicada en la parcela 12 del polígono 1, en el término municipal de Doñinos de Salamanca (Salamanca), promovido por «Biosustainable Ecosystem, S.L.U.». Expte.: EIAO/2024/SA/010.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "url": "http://bocyl.jcyl.es/html/2026/11/27/html/BOCYL-D-27112026-230-31.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/11/27/pdf/BOCYL-D-27112026-230-31.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/11/27/pdf/BOCYL-D-27112026-230-31.pdf",
+   "score": 9.5,
+   "topics": [
+    "residuos",
+    "evaluacion-ambiental",
+    "clima-energia",
+    "general"
+   ],
+   "doc_types": [
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "residuos",
+     "field": "title",
+     "topic": "residuos",
+     "weight": 2.5
+    },
+    {
+     "term": "declaracion de impacto ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "biogas",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 2.5
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    }
+   ],
+   "first_seen": "2026-11-30T19:37:56Z"
+  },
+  {
    "id": "boe-0e213a595ee7a888",
    "source": "boe",
    "source_name": "Boletín Oficial del Estado",
@@ -412,6 +466,56 @@
     }
    ],
    "first_seen": "2026-11-27T16:54:32Z"
+  },
+  {
+   "id": "bocyl-9be3a3638ada9664",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-11-27",
+   "title": "ANUNCIO del Servicio Territorial de Medio Ambiente de Burgos, relativo a la iniciación de la tramitación del expediente de ocupación de uso privativo de dominio público pecuario en la vía pecuaria «Vereda de Carracampo», en el término municipal de Rubena (Burgos), con destino al proyecto de ejecución de la línea aérea de transporte de energía eléctrica a 400 kV simple circuito: modificación de la línea «Alcocero de Mola-Villimar», en el tramo T-48 - T-53, a favor de «Red Eléctrica de España, S.A.U.». Expte.: VP_OC_2026_21_Rubena.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "E. ANUNCIOS",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/11/27/html/BOCYL-D-27112026-230-41.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/11/27/pdf/BOCYL-D-27112026-230-41.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/11/27/pdf/BOCYL-D-27112026-230-41.pdf",
+   "score": 8.2,
+   "topics": [
+    "montes-incendios",
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "via pecuaria",
+     "field": "title",
+     "topic": "montes-incendios",
+     "weight": 2.5
+    },
+    {
+     "term": "medio ambiente",
+     "field": "title",
+     "topic": "general",
+     "weight": 2.5
+    },
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-11-30T19:37:56Z"
   },
   {
    "id": "dog-c887bd4307d2dde3",
@@ -842,6 +946,147 @@
    "first_seen": "2026-11-27T16:54:32Z"
   },
   {
+   "id": "bocyl-9880a089bd0134ac",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-11-27",
+   "title": "RESOLUCIÓN de 24 de noviembre de 2026, de la Dirección General de Política Ambiental, por la que se formula la declaración de impacto ambiental del proyecto de una planta para la producción de biometano a partir de residuos orgánicos mediante digestión anaerobia, ubicada en la parcela 98 del polígono 96, en el término municipal de San Esteban de Gormaz (Soria), promovido por «Planta Biometano San Esteban de Gormaz, S.L.». Expte.: EIAO/2025/SO/006.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "url": "http://bocyl.jcyl.es/html/2026/11/27/html/BOCYL-D-27112026-230-37.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/11/27/pdf/BOCYL-D-27112026-230-37.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/11/27/pdf/BOCYL-D-27112026-230-37.pdf",
+   "score": 7.0,
+   "topics": [
+    "residuos",
+    "evaluacion-ambiental",
+    "general"
+   ],
+   "doc_types": [
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "residuos",
+     "field": "title",
+     "topic": "residuos",
+     "weight": 2.5
+    },
+    {
+     "term": "declaracion de impacto ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    }
+   ],
+   "first_seen": "2026-11-30T19:37:56Z"
+  },
+  {
+   "id": "bocyl-8c5d9013fa8d984d",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-11-27",
+   "title": "RESOLUCIÓN de 23 de noviembre de 2026, de la Dirección General de Política Ambiental, por la que se formula la declaración de impacto ambiental del proyecto de una planta de valorización de residuos para la producción de biometano, en el término municipal de Castellanos de Villiquera (Salamanca), ubicada en la parcela 2 del polígono 501, en el término municipal de Castellanos de Villiquera (Salamanca), promovido por «Biorig Energy Castellanos de Villiquera-Salamanca, S.L.U.». Expte.: EIAO/2025/SA/007.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "url": "http://bocyl.jcyl.es/html/2026/11/27/html/BOCYL-D-27112026-230-32.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/11/27/pdf/BOCYL-D-27112026-230-32.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/11/27/pdf/BOCYL-D-27112026-230-32.pdf",
+   "score": 7.0,
+   "topics": [
+    "residuos",
+    "evaluacion-ambiental",
+    "general"
+   ],
+   "doc_types": [
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "residuos",
+     "field": "title",
+     "topic": "residuos",
+     "weight": 2.5
+    },
+    {
+     "term": "declaracion de impacto ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    }
+   ],
+   "first_seen": "2026-11-30T19:37:56Z"
+  },
+  {
+   "id": "bocyl-fb44ceb4948d96af",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-11-27",
+   "title": "RESOLUCIÓN de 24 de noviembre de 2026, de la Dirección General de Política Ambiental, por la que se formula la declaración de impacto ambiental del proyecto de una planta de valorización de residuos para la producción de biometano, ubicada en la parcela 32 del polígono 1, en el término municipal de Villangómez (Burgos), promovido por «Biorig Energy Villangómez - Burgos, S.L.U.». Expte.: EIAO/2024/BU/011.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "url": "http://bocyl.jcyl.es/html/2026/11/27/html/BOCYL-D-27112026-230-35.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/11/27/pdf/BOCYL-D-27112026-230-35.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/11/27/pdf/BOCYL-D-27112026-230-35.pdf",
+   "score": 7.0,
+   "topics": [
+    "residuos",
+    "evaluacion-ambiental",
+    "general"
+   ],
+   "doc_types": [
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "residuos",
+     "field": "title",
+     "topic": "residuos",
+     "weight": 2.5
+    },
+    {
+     "term": "declaracion de impacto ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    }
+   ],
+   "first_seen": "2026-11-30T19:37:56Z"
+  },
+  {
    "id": "boe-edb8a62126bd62cf",
    "source": "boe",
    "source_name": "Boletín Oficial del Estado",
@@ -930,6 +1175,135 @@
     }
    ],
    "first_seen": "2026-11-27T16:54:32Z"
+  },
+  {
+   "id": "bocyl-d27bcbb1aa4afaad",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-11-27",
+   "title": "RESOLUCIÓN de 23 de noviembre de 2026, de la Dirección General de Patrimonio Natural y Política Forestal, por la que se aprueba el plan dasocrático del monte «Finca Remolino», Codmont 0990330000000052, del que es titular «Señorío de Remolino, S.L.», de la provincia de Burgos.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/11/27/html/BOCYL-D-27112026-230-28.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/11/27/pdf/BOCYL-D-27112026-230-28.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/11/27/pdf/BOCYL-D-27112026-230-28.pdf",
+   "score": 5.7,
+   "topics": [
+    "biodiversidad"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "patrimonio natural",
+     "field": "title",
+     "topic": "biodiversidad",
+     "weight": 2.5
+    },
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-11-30T19:37:56Z"
+  },
+  {
+   "id": "bocyl-798d33e0c3365689",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-11-27",
+   "title": "RESOLUCIÓN de 23 de noviembre de 2026, de la Dirección General de Patrimonio Natural y Política Forestal, por la que se aprueba la cuarta revisión de la ordenación del monte «Dehesa Comunera» con número de utilidad pública 117, del que son titulares el Ayuntamiento de Cabrejas del Pinar y el Ayuntamiento de Abejar, de la provincia de Soria.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/11/27/html/BOCYL-D-27112026-230-29.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/11/27/pdf/BOCYL-D-27112026-230-29.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/11/27/pdf/BOCYL-D-27112026-230-29.pdf",
+   "score": 5.7,
+   "topics": [
+    "biodiversidad"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "patrimonio natural",
+     "field": "title",
+     "topic": "biodiversidad",
+     "weight": 2.5
+    },
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-11-30T19:37:56Z"
+  },
+  {
+   "id": "bocyl-5ff93f2d775f6875",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-11-27",
+   "title": "RESOLUCIÓN de 23 de noviembre de 2026, de la Dirección General de Patrimonio Natural y Política Forestal, por la que se aprueba la cuarta revisión de la ordenación del monte «Dehesa del Valle» con número de utilidad pública 118, del que es titular el Ayuntamiento de Cabrejas del Pinar, de la provincia de Soria.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/11/27/html/BOCYL-D-27112026-230-30.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/11/27/pdf/BOCYL-D-27112026-230-30.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/11/27/pdf/BOCYL-D-27112026-230-30.pdf",
+   "score": 5.7,
+   "topics": [
+    "biodiversidad"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "patrimonio natural",
+     "field": "title",
+     "topic": "biodiversidad",
+     "weight": 2.5
+    },
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-11-30T19:37:56Z"
   },
   {
    "id": "doe-07db7c5c368a63be",
@@ -1363,6 +1737,166 @@
    "first_seen": "2026-11-27T16:54:32Z"
   },
   {
+   "id": "bocyl-90735e7b24d679b4",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-11-27",
+   "title": "RESOLUCIÓN de 23 de noviembre de 2026, de la Dirección General de Política Ambiental, por la que se formula la declaración de impacto ambiental del proyecto de ampliación de una explotación avícola para pollos de engorde desde las 73.000 hasta las 219.000 plazas, en las parcelas 536, 539 y 1702 del polígono 19 y parcela 11 del polígono 32, en la localidad de Hortezuela, en el término municipal de Berlanga de Duero (Soria), promovido por «Agroganadera Martivaz, S.L.». Expte.: EIAO/2025/SO/022.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "url": "http://bocyl.jcyl.es/html/2026/11/27/html/BOCYL-D-27112026-230-33.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/11/27/pdf/BOCYL-D-27112026-230-33.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/11/27/pdf/BOCYL-D-27112026-230-33.pdf",
+   "score": 4.5,
+   "topics": [
+    "evaluacion-ambiental",
+    "general"
+   ],
+   "doc_types": [
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "declaracion de impacto ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    }
+   ],
+   "first_seen": "2026-11-30T19:37:56Z"
+  },
+  {
+   "id": "bocyl-24cf8faca89e6356",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-11-27",
+   "title": "RESOLUCIÓN de 24 de noviembre de 2026, de la Dirección General de Política Ambiental, por la que se formula la declaración de impacto ambiental del proyecto de ampliación de una granja avícola de gallinas de puesta pasando de 409.358 a 669.506 plazas, ubicada en la parcela 1053 del polígono 515, en el término municipal de Santa Cruz de la Salceda (Burgos), promovido por «Marcopolo Comercio, S.L.». Expte.: EIAO/2025/BU/006.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "url": "http://bocyl.jcyl.es/html/2026/11/27/html/BOCYL-D-27112026-230-36.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/11/27/pdf/BOCYL-D-27112026-230-36.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/11/27/pdf/BOCYL-D-27112026-230-36.pdf",
+   "score": 4.5,
+   "topics": [
+    "evaluacion-ambiental",
+    "general"
+   ],
+   "doc_types": [
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "declaracion de impacto ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    }
+   ],
+   "first_seen": "2026-11-30T19:37:56Z"
+  },
+  {
+   "id": "bocyl-d1ed429426b20f20",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-11-27",
+   "title": "RESOLUCIÓN de 24 de noviembre de 2026, de la Dirección General de Política Ambiental, por la que se formula la declaración de impacto ambiental del proyecto de ampliación de una explotación porcina de ibérico de 1.988 a 4.070 plazas de cebo de 20 a más de 120 kg, ubicada en la parcela 10014 del polígono 14, en el término municipal de Lomoviejo (Valladolid), promovido por un particular. Expte.: EIAO/2025/VA/008.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "url": "http://bocyl.jcyl.es/html/2026/11/27/html/BOCYL-D-27112026-230-38.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/11/27/pdf/BOCYL-D-27112026-230-38.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/11/27/pdf/BOCYL-D-27112026-230-38.pdf",
+   "score": 4.5,
+   "topics": [
+    "evaluacion-ambiental",
+    "general"
+   ],
+   "doc_types": [
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "declaracion de impacto ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    }
+   ],
+   "first_seen": "2026-11-30T19:37:56Z"
+  },
+  {
+   "id": "bocyl-a4a1824491e68253",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-11-27",
+   "title": "INFORMACIÓN pública relativa a la revisión, para su adaptación a las MTD, de la autorización ambiental concedida por Resolución de 9 de octubre de 2019, de la Secretaría General de la Consejería de Fomento y Medio Ambiente, para complejo de decapado ácido, laminado en frío y galvanizado de acero, en el término municipal de Villadangos del Páramo (León), promovido por «León Coated Solutions, S.L.». Expte.: 014-26-ROLE.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "E. ANUNCIOS",
+   "department": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "url": "http://bocyl.jcyl.es/html/2026/11/27/html/BOCYL-D-27112026-230-42.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/11/27/pdf/BOCYL-D-27112026-230-42.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/11/27/pdf/BOCYL-D-27112026-230-42.pdf",
+   "score": 4.0,
+   "topics": [
+    "general"
+   ],
+   "doc_types": [
+    "consulta-publica",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "title",
+     "topic": "general",
+     "weight": 2.5
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    }
+   ],
+   "first_seen": "2026-11-30T19:37:56Z"
+  },
+  {
    "id": "boe-10c65336c7a5203f",
    "source": "boe",
    "source_name": "Boletín Oficial del Estado",
@@ -1400,6 +1934,43 @@
     }
    ],
    "first_seen": "2026-11-27T16:54:32Z"
+  },
+  {
+   "id": "bocyl-03e05870772ebc3d",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-11-27",
+   "title": "ORDEN MAE/1276/2026, de 22 de noviembre, por la que se declaran de utilidad pública y se incluyen en el monte «La Añadera o Raposera» n.º 322 del catálogo de montes de la provincia de Burgos terrenos propiedad de la Junta Vecinal de Santa Coloma del Rudrón, situados en el término municipal de Sargentes de la Lora.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/11/27/html/BOCYL-D-27112026-230-27.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/11/27/pdf/BOCYL-D-27112026-230-27.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/11/27/pdf/BOCYL-D-27112026-230-27.pdf",
+   "score": 3.2,
+   "topics": [],
+   "doc_types": [
+    "normativa"
+   ],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-11-30T19:37:56Z"
   },
   {
    "id": "boe-9fff3eb33b72a901",
