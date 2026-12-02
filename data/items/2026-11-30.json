@@ -1,7 +1,7 @@
 {
  "date": "2026-11-30",
- "generated_at": "2026-11-30T19:38:09Z",
- "count": 46,
+ "generated_at": "2026-12-02T03:21:06Z",
+ "count": 48,
  "items": [
   {
    "id": "dog-b8eddbcfb2a4e3d0",
@@ -1519,6 +1519,46 @@
    "first_seen": "2026-11-30T19:37:56Z"
   },
   {
+   "id": "bocyl-4905020309cb9558",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-11-30",
+   "title": "INFORMACIÓN pública relativa a la solicitud de autorización de uso excepcional de suelo rústico, para una instalación fotovoltaica para un edificio de usos sociales en Vegarada, en el término municipal de Valdelugueros (León).",
+   "summary": "",
+   "section": "III. ADMINISTRACIÓN LOCAL",
+   "subsection": "C. ANUNCIOS",
+   "department": "AYUNTAMIENTO DE VALDELUGUEROS (LEÓN)",
+   "url": "http://bocyl.jcyl.es/html/2026/11/30/html/BOCYL-D-30112026-231-24.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/11/30/pdf/BOCYL-D-30112026-231-24.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/11/30/pdf/BOCYL-D-30112026-231-24.pdf",
+   "score": 4.5,
+   "topics": [
+    "clima-energia"
+   ],
+   "doc_types": [
+    "consulta-publica",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "instalacion fotovoltaica",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 2.5
+    },
+    {
+     "term": "fotovoltaica",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 2.0
+    }
+   ],
+   "first_seen": "2026-12-02T03:20:55Z"
+  },
+  {
    "id": "boe-d478790605326222",
    "source": "boe",
    "source_name": "Boletín Oficial del Estado",
@@ -1703,6 +1743,41 @@
     }
    ],
    "first_seen": "2026-11-30T19:37:56Z"
+  },
+  {
+   "id": "bocyl-24bb102c98e1389b",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-11-30",
+   "title": "ANUNCIO del Servicio Territorial de Industria, Comercio y Economía de León, relativo a la aprobación del proyecto de ejecución de un sondeo para la captación de aguas subterráneas para riego de herbáceos situado en la parcela 2 del polígono 25, con referencia catastral 24009A025000020000QR, en el término municipal de Astorga (León). Expte.: AS-25-10-16.1.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "E. ANUNCIOS",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/11/30/html/BOCYL-D-30112026-231-18.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/11/30/pdf/BOCYL-D-30112026-231-18.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/11/30/pdf/BOCYL-D-30112026-231-18.pdf",
+   "score": 3.2,
+   "topics": [],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-02T03:20:55Z"
   },
   {
    "id": "doe-c05582c969f765ab",

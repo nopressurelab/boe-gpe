@@ -1,0 +1,418 @@
+{
+ "date": "2026-12-02",
+ "generated_at": "2026-12-02T03:21:06Z",
+ "count": 7,
+ "items": [
+  {
+   "id": "dog-2bf22217ef4b15a0",
+   "source": "dog",
+   "source_name": "Diario Oficial de Galicia",
+   "source_short": "DOG",
+   "region": "Galicia",
+   "scope": "autonomica",
+   "date": "2026-12-02",
+   "title": "ANUNCIO de 18 de noviembre de 2026, de la Dirección General de Calidad Ambiental y Sostenibilidad, por el que se hace pública la declaración de impacto ambiental del proyecto del parque eólico Coto de Eiras modificado, en los ayuntamientos de Fornelos de Montes y Mondariz (Pontevedra) (expediente 2026/0047).",
+   "summary": "a) Administración autonómica Consellería de Medio Ambiente y Cambio Climático",
+   "section": "a) Administración autonómica",
+   "subsection": "",
+   "department": "Consellería de Medio Ambiente y Cambio Climático",
+   "url": "https://www.xunta.gal/dog/Publicados/2026/20261202/AnuncioG0760-191126-0004_es.html",
+   "pdf_url": "",
+   "identifier": "https://www.xunta.gal/dog/Publicados/2026/20261202/AnuncioG0760-191126-0004_es.html",
+   "score": 18.6,
+   "topics": [
+    "evaluacion-ambiental",
+    "clima-energia",
+    "general"
+   ],
+   "doc_types": [
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "declaracion de impacto ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "cambio climatico",
+     "field": "summary",
+     "topic": "clima-energia",
+     "weight": 1.8
+    },
+    {
+     "term": "parque eolico",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 2.5
+    },
+    {
+     "term": "eolico",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 1.5
+    },
+    {
+     "term": "medio ambiente",
+     "field": "summary",
+     "topic": "general",
+     "weight": 1.5
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    },
+    {
+     "term": "sostenibilidad",
+     "field": "title",
+     "topic": "general",
+     "weight": 2.0
+    },
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "cambio climatico",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-02T03:20:55Z"
+  },
+  {
+   "id": "doe-086060b52590dced",
+   "source": "doe",
+   "source_name": "Diario Oficial de Extremadura",
+   "source_short": "DOE",
+   "region": "Extremadura",
+   "scope": "autonomica",
+   "date": "2026-12-02",
+   "title": "ResoluciÃ³n de 24 de noviembre de 2026, de la DirecciÃ³n General de GestiÃ³n Sostenible y PolÃ­tica Forestal, por la que se formula informe de impacto ambiental del proyecto de almazara y zona de gestiÃ³n de los residuos asociados a la industria en el tÃ©rmino municipal de Arroyo de San ServÃ¡n (Badajoz), promovido por Sociedad Cooperativa Nuestra SeÃ±ora de Perales. Expte.: IA25/2084.",
+   "summary": "CONSEJERÃA DE INDUSTRIA, ENERGÃA, CIENCIA Y TERRITORIO . Impacto ambiental.- ResoluciÃ³n de 24 de noviembre de 2026, de la DirecciÃ³n General de GestiÃ³n Sostenible y PolÃ­tica Forestal, por la que se formula informe de impacto ambiental del proyecto de almazara y zona de gestiÃ³n de los residuos asociados a la industria en el tÃ©rmino municipal de Arroyo de San ServÃ¡n (Badajoz), promovido…",
+   "section": "III.OTRAS RESOLUCIONES",
+   "subsection": "Impacto ambiental",
+   "department": "CONSEJERÃA DE INDUSTRIA, ENERGÃA, CIENCIA Y TERRITORIO",
+   "url": "http://doe.juntaex.es/pdfs/doe/2026/2320o/26063090.pdf",
+   "pdf_url": "",
+   "identifier": "",
+   "score": 11.65,
+   "topics": [
+    "residuos",
+    "evaluacion-ambiental",
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "residuos",
+     "field": "title",
+     "topic": "residuos",
+     "weight": 2.5
+    },
+    {
+     "term": "residuos",
+     "field": "summary",
+     "topic": "residuos",
+     "weight": 1.5
+    },
+    {
+     "term": "informe de impacto ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "informe de impacto ambiental",
+     "field": "summary",
+     "topic": "evaluacion-ambiental",
+     "weight": 1.8
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    },
+    {
+     "term": "ambiental",
+     "field": "summary",
+     "topic": "general",
+     "weight": 0.9
+    },
+    {
+     "term": "ambiental",
+     "field": "subsection",
+     "topic": "general",
+     "weight": 0.45
+    }
+   ],
+   "first_seen": "2026-12-02T03:20:55Z"
+  },
+  {
+   "id": "dog-0989149fd4c62b44",
+   "source": "dog",
+   "source_name": "Diario Oficial de Galicia",
+   "source_short": "DOG",
+   "region": "Galicia",
+   "scope": "autonomica",
+   "date": "2026-12-02",
+   "title": "ORDEN de 17 de noviembre de 2026 por la que se establecen las bases reguladoras para la concesión de ayudas a entidades locales de Galicia para la financiación de actuaciones dirigidas a incrementar la ecoeficiencia en la gestión de los residuos de competencia municipal, cofinanciadas por la Unión Europea en el marco del programa Galicia Feder 2021-2027, con una tasa de cofinanciación del 60 % del gasto elegible para el año 2027 (código de procedimiento MT976X).",
+   "summary": "III. Otras disposiciones Consellería de Medio Ambiente y Cambio Climático",
+   "section": "III. Otras disposiciones",
+   "subsection": "",
+   "department": "Consellería de Medio Ambiente y Cambio Climático",
+   "url": "https://www.xunta.gal/dog/Publicados/2026/20261202/AnuncioG0760-191126-0001_es.html",
+   "pdf_url": "",
+   "identifier": "https://www.xunta.gal/dog/Publicados/2026/20261202/AnuncioG0760-191126-0001_es.html",
+   "score": 10.6,
+   "topics": [
+    "residuos",
+    "clima-energia",
+    "general"
+   ],
+   "doc_types": [
+    "normativa",
+    "ayudas",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "residuos",
+     "field": "title",
+     "topic": "residuos",
+     "weight": 2.5
+    },
+    {
+     "term": "cambio climatico",
+     "field": "summary",
+     "topic": "clima-energia",
+     "weight": 1.8
+    },
+    {
+     "term": "medio ambiente",
+     "field": "summary",
+     "topic": "general",
+     "weight": 1.5
+    },
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "cambio climatico",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-02T03:20:55Z"
+  },
+  {
+   "id": "dog-350e950a4b54caa8",
+   "source": "dog",
+   "source_name": "Diario Oficial de Galicia",
+   "source_short": "DOG",
+   "region": "Galicia",
+   "scope": "autonomica",
+   "date": "2026-12-02",
+   "title": "EXTRACTO de la Orden de 17 de noviembre de 2026 por la que se establecen las bases reguladoras para la concesión de ayudas a entidades locales de Galicia para la financiación de actuaciones dirigidas a incrementar la ecoeficiencia en la gestión de los residuos de competencia municipal, cofinanciadas por la Unión Europea en el marco del programa Galicia Feder 2021-2027, con una tasa de cofinanciación del 60 % del gasto elegible para el año 2027 (código de procedimiento MT976X).",
+   "summary": "III. Otras disposiciones Consellería de Medio Ambiente y Cambio Climático",
+   "section": "III. Otras disposiciones",
+   "subsection": "",
+   "department": "Consellería de Medio Ambiente y Cambio Climático",
+   "url": "https://www.xunta.gal/dog/Publicados/2026/20261202/AnuncioG0760-191126-0002_es.html",
+   "pdf_url": "",
+   "identifier": "https://www.xunta.gal/dog/Publicados/2026/20261202/AnuncioG0760-191126-0002_es.html",
+   "score": 10.6,
+   "topics": [
+    "residuos",
+    "clima-energia",
+    "general"
+   ],
+   "doc_types": [
+    "normativa",
+    "ayudas",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "residuos",
+     "field": "title",
+     "topic": "residuos",
+     "weight": 2.5
+    },
+    {
+     "term": "cambio climatico",
+     "field": "summary",
+     "topic": "clima-energia",
+     "weight": 1.8
+    },
+    {
+     "term": "medio ambiente",
+     "field": "summary",
+     "topic": "general",
+     "weight": 1.5
+    },
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "cambio climatico",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-02T03:20:55Z"
+  },
+  {
+   "id": "doe-73f9c548552bb365",
+   "source": "doe",
+   "source_name": "Diario Oficial de Extremadura",
+   "source_short": "DOE",
+   "region": "Extremadura",
+   "scope": "autonomica",
+   "date": "2026-12-02",
+   "title": "ResoluciÃ³n de 22 de noviembre de 2026, de la DirecciÃ³n General de GestiÃ³n Sostenible y PolÃ­tica Forestal, por la que se formula informe de impacto ambiental del proyecto de \"Desmantelamiento del tramo de lÃ­nea aÃ©rea simple circuito a 66 kV Almendralejo-MÃ©rida, entre el apoyo n.Âº 158 y el apoyo n.Âº 131, y ejecuciÃ³n de nuevo tramo de lÃ­nea aÃ©rea a 66 kV doble circuito MÃ©rida-Parquesur/Almendralejo-MÃ©rida\", a realizar en el tÃ©rmino municipal de MÃ©rida, en la provincia de Badajoz, cuya promotora es E-DistribuciÃ³n Redes Digitales, SLU. Expte.: IA26/0341.",
+   "summary": "CONSEJERÃA DE INDUSTRIA, ENERGÃA, CIENCIA Y TERRITORIO . Impacto ambiental.- ResoluciÃ³n de 22 de noviembre de 2026, de la DirecciÃ³n General de GestiÃ³n Sostenible y PolÃ­tica Forestal, por la que se formula informe de impacto ambiental del proyecto de \"Desmantelamiento del tramo de lÃ­nea aÃ©rea simple circuito a 66 kV Almendralejo-MÃ©rida, entre el apoyo n.Âº 158 y el apoyo n.Âº 131, y…",
+   "section": "III.OTRAS RESOLUCIONES",
+   "subsection": "Impacto ambiental",
+   "department": "CONSEJERÃA DE INDUSTRIA, ENERGÃA, CIENCIA Y TERRITORIO",
+   "url": "http://doe.juntaex.es/pdfs/doe/2026/2320o/26063076.pdf",
+   "pdf_url": "",
+   "identifier": "",
+   "score": 7.65,
+   "topics": [
+    "evaluacion-ambiental",
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "informe de impacto ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "informe de impacto ambiental",
+     "field": "summary",
+     "topic": "evaluacion-ambiental",
+     "weight": 1.8
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    },
+    {
+     "term": "ambiental",
+     "field": "summary",
+     "topic": "general",
+     "weight": 0.9
+    },
+    {
+     "term": "ambiental",
+     "field": "subsection",
+     "topic": "general",
+     "weight": 0.45
+    }
+   ],
+   "first_seen": "2026-12-02T03:20:55Z"
+  },
+  {
+   "id": "doe-72e55377036159ad",
+   "source": "doe",
+   "source_name": "Diario Oficial de Extremadura",
+   "source_short": "DOE",
+   "region": "Extremadura",
+   "scope": "autonomica",
+   "date": "2026-12-02",
+   "title": "Anuncio de 20 de noviembre de 2026 por el que se pone a disposiciÃ³n del pÃºblico la informaciÃ³n relativa al procedimiento de solicitud de autorizaciÃ³n ambiental unificada del proyecto de planta fija de residuos de construcciÃ³n y demoliciÃ³n, promovido por Alejandro Barrado GarcÃ­a, en el tÃ©rmino municipal de GuareÃ±a (Badajoz).",
+   "summary": "CONSEJERÃA DE INDUSTRIA, ENERGÃA, CIENCIA Y TERRITORIO . InformaciÃ³n pÃºblica.- Anuncio de 20 de noviembre de 2026 por el que se pone a disposiciÃ³n del pÃºblico la informaciÃ³n relativa al procedimiento de solicitud de autorizaciÃ³n ambiental unificada del proyecto de planta fija de residuos de construcciÃ³n y demoliciÃ³n, promovido por Alejandro Barrado GarcÃ­a, en el tÃ©rmino municipal de…",
+   "section": "IV.ANUNCIOS",
+   "subsection": "InformaciÃ³n pÃºblica",
+   "department": "CONSEJERÃA DE INDUSTRIA, ENERGÃA, CIENCIA Y TERRITORIO",
+   "url": "http://doe.juntaex.es/pdfs/doe/2026/2320o/26082051.pdf",
+   "pdf_url": "",
+   "identifier": "",
+   "score": 6.4,
+   "topics": [
+    "residuos",
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "residuos",
+     "field": "title",
+     "topic": "residuos",
+     "weight": 2.5
+    },
+    {
+     "term": "residuos",
+     "field": "summary",
+     "topic": "residuos",
+     "weight": 1.5
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    },
+    {
+     "term": "ambiental",
+     "field": "summary",
+     "topic": "general",
+     "weight": 0.9
+    }
+   ],
+   "first_seen": "2026-12-02T03:20:55Z"
+  },
+  {
+   "id": "dog-70fdb475fac0a2a7",
+   "source": "dog",
+   "source_name": "Diario Oficial de Galicia",
+   "source_short": "DOG",
+   "region": "Galicia",
+   "scope": "autonomica",
+   "date": "2026-12-02",
+   "title": "ANUNCIO de suspensión cautelar del otorgamiento de licencias de edificación o actividades de instalaciones de producción de energía mediante tratamiento de residuos orgánicos o similares en suelo rústico (expediente 2026/X999/000309).",
+   "summary": "b) Administración local Ayuntamiento de A Laracha",
+   "section": "b) Administración local",
+   "subsection": "",
+   "department": "Ayuntamiento de A Laracha",
+   "url": "https://www.xunta.gal/dog/Publicados/2026/20261202/AnuncioL141-201126-0001_es.html",
+   "pdf_url": "",
+   "identifier": "https://www.xunta.gal/dog/Publicados/2026/20261202/AnuncioL141-201126-0001_es.html",
+   "score": 2.5,
+   "topics": [
+    "residuos"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "residuos",
+     "field": "title",
+     "topic": "residuos",
+     "weight": 2.5
+    }
+   ],
+   "first_seen": "2026-12-02T03:20:55Z"
+  }
+ ]
+}
