@@ -1,7 +1,7 @@
 {
  "date": "2026-12-02",
- "generated_at": "2026-12-02T03:21:06Z",
- "count": 7,
+ "generated_at": "2026-12-03T08:02:27Z",
+ "count": 39,
  "items": [
   {
    "id": "dog-2bf22217ef4b15a0",
@@ -85,6 +85,120 @@
     }
    ],
    "first_seen": "2026-12-02T03:20:55Z"
+  },
+  {
+   "id": "boe-912bc34b5ddb964a",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-02",
+   "title": "Resolución de 19 de noviembre de 2026, de la Dirección General de Biodiversidad, Bosques y Desertificación, por la que se publica el Convenio con Safari Aitana–Parque Natural el Sirer, SL, para la colaboración en el depósito y mantenimiento de especímenes decomisados por autoridades españolas de control del comercio internacional de especies amenazadas de fauna y flora silvestres.",
+   "summary": "",
+   "section": "III. Otras disposiciones",
+   "subsection": "Convenios",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25349",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-A-2026-25349.pdf",
+   "identifier": "BOE-A-2026-25349",
+   "score": 14.4,
+   "topics": [
+    "biodiversidad",
+    "montes-incendios"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "parque natural",
+     "field": "title",
+     "topic": "biodiversidad",
+     "weight": 3.0
+    },
+    {
+     "term": "biodiversidad",
+     "field": "title",
+     "topic": "biodiversidad",
+     "weight": 3.0
+    },
+    {
+     "term": "especies amenazadas",
+     "field": "title",
+     "topic": "biodiversidad",
+     "weight": 3.0
+    },
+    {
+     "term": "desertificacion",
+     "field": "title",
+     "topic": "montes-incendios",
+     "weight": 3.0
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-03T08:02:13Z"
+  },
+  {
+   "id": "boe-3e794f53b41ed90d",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-02",
+   "title": "Anuncio de la Confederación Hidrográfica del Duero, O.A., de información pública de revisión de autorización de vertido de aguas residuales, en el término municipal de Sena de Luna (León).",
+   "summary": "",
+   "section": "V. Anuncios. - B. Otros anuncios oficiales",
+   "subsection": "",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39863",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-B-2026-39863.pdf",
+   "identifier": "BOE-B-2026-39863",
+   "score": 13.4,
+   "topics": [
+    "agua"
+   ],
+   "doc_types": [
+    "consulta-publica",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "confederacion hidrografica",
+     "field": "title",
+     "topic": "agua",
+     "weight": 3.0
+    },
+    {
+     "term": "aguas residuales",
+     "field": "title",
+     "topic": "agua",
+     "weight": 2.5
+    },
+    {
+     "term": "vertido de aguas",
+     "field": "title",
+     "topic": "agua",
+     "weight": 2.5
+    },
+    {
+     "term": "autorizacion de vertido",
+     "field": "title",
+     "topic": "agua",
+     "weight": 3.0
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-03T08:02:13Z"
   },
   {
    "id": "doe-086060b52590dced",
@@ -278,6 +392,292 @@
    "first_seen": "2026-12-02T03:20:55Z"
   },
   {
+   "id": "bocyl-16d4d9c6f5534561",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-02",
+   "title": "RESOLUCIÓN de 24 de noviembre de 2026, del Servicio Territorial de Industria, Comercio y Economía de Palencia, por la que se otorga autorización administrativa previa y autorización de construcción de la instalación de producción de energía eléctrica denominada «Hibridación con fotovoltaica parque eólico \"Becerril IIB\"», a ubicar en el término municipal de Villaumbrales (Palencia), promovida por «Parque Eólico Tierra de Campos, S.L.». Expte.: NIE 4530-H.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/02/html/BOCYL-D-02122026-233-21.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/02/pdf/BOCYL-D-02122026-233-21.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/02/pdf/BOCYL-D-02122026-233-21.pdf",
+   "score": 9.2,
+   "topics": [
+    "clima-energia"
+   ],
+   "doc_types": [
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "fotovoltaica",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 2.0
+    },
+    {
+     "term": "parque eolico",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 2.5
+    },
+    {
+     "term": "eolico",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 1.5
+    },
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-03T08:02:13Z"
+  },
+  {
+   "id": "boe-2e32ce9a9908ef91",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-02",
+   "title": "Anuncio de la Comisaria de Aguas de la Confederación Hidrográfica del Cantábrico, O.A. de información pública del procedimiento de autorización de vertido. Expediente V/39/01835 en el término municipal de Liérganes, provincia de Cantabria.",
+   "summary": "",
+   "section": "V. Anuncios. - B. Otros anuncios oficiales",
+   "subsection": "",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39866",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-B-2026-39866.pdf",
+   "identifier": "BOE-B-2026-39866",
+   "score": 8.4,
+   "topics": [
+    "agua"
+   ],
+   "doc_types": [
+    "consulta-publica",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "confederacion hidrografica",
+     "field": "title",
+     "topic": "agua",
+     "weight": 3.0
+    },
+    {
+     "term": "autorizacion de vertido",
+     "field": "title",
+     "topic": "agua",
+     "weight": 3.0
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-03T08:02:13Z"
+  },
+  {
+   "id": "boe-4c739edbfaec1855",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-02",
+   "title": "Anuncio de la Confederación Hidrográfica del Tajo O.A. de la información pública de la solicitud de actuaciones en dominio público hidráulico en el término municipal de Cabezuela del Valle (Cáceres). Referencia O-0026/2025.",
+   "summary": "",
+   "section": "V. Anuncios. - B. Otros anuncios oficiales",
+   "subsection": "",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39871",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-B-2026-39871.pdf",
+   "identifier": "BOE-B-2026-39871",
+   "score": 8.4,
+   "topics": [
+    "agua"
+   ],
+   "doc_types": [
+    "consulta-publica"
+   ],
+   "matches": [
+    {
+     "term": "dominio publico hidraulico",
+     "field": "title",
+     "topic": "agua",
+     "weight": 3.0
+    },
+    {
+     "term": "confederacion hidrografica",
+     "field": "title",
+     "topic": "agua",
+     "weight": 3.0
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-03T08:02:13Z"
+  },
+  {
+   "id": "boe-a1a1af16abdb7293",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-02",
+   "title": "Anuncio de la Confederación Hidrográfica del Guadalquivir, O.A., de información pública de modificación de características de concesión de aguas públicas para riego y un volumen de 25.565 m³/año a captar de Arroyo Pozo del Rey en el término municipal de Priego de Córdoba (Córdoba). Expediente M-6022/2019-ing.",
+   "summary": "",
+   "section": "V. Anuncios. - B. Otros anuncios oficiales",
+   "subsection": "",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39872",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-B-2026-39872.pdf",
+   "identifier": "BOE-B-2026-39872",
+   "score": 7.9,
+   "topics": [
+    "agua"
+   ],
+   "doc_types": [
+    "consulta-publica",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "confederacion hidrografica",
+     "field": "title",
+     "topic": "agua",
+     "weight": 3.0
+    },
+    {
+     "term": "concesion de aguas",
+     "field": "title",
+     "topic": "agua",
+     "weight": 2.5
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-03T08:02:13Z"
+  },
+  {
+   "id": "boe-101619703ae356e7",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-02",
+   "title": "Anuncio de la Confederación hidrográfica del Segura relativo a la Información Pública de la solicitud de modificación de características de la concesión de aguas subterráneas inscrita en el Registro de Aguas. T.M. Jumilla (Murcia) APM-0009/2025.",
+   "summary": "",
+   "section": "V. Anuncios. - B. Otros anuncios oficiales",
+   "subsection": "",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39873",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-B-2026-39873.pdf",
+   "identifier": "BOE-B-2026-39873",
+   "score": 7.9,
+   "topics": [
+    "agua"
+   ],
+   "doc_types": [
+    "consulta-publica",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "confederacion hidrografica",
+     "field": "title",
+     "topic": "agua",
+     "weight": 3.0
+    },
+    {
+     "term": "concesion de aguas",
+     "field": "title",
+     "topic": "agua",
+     "weight": 2.5
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-03T08:02:13Z"
+  },
+  {
+   "id": "boe-d4bb4270f3ca1ae0",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-02",
+   "title": "Anuncio de la Confederación Hidrográfica del Tajo O.A. de la información pública de la solicitud de una concesión de aguas en el término municipal de Hormigos (Toledo). Referencia C-0070/2026.",
+   "summary": "",
+   "section": "V. Anuncios. - B. Otros anuncios oficiales",
+   "subsection": "",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39875",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-B-2026-39875.pdf",
+   "identifier": "BOE-B-2026-39875",
+   "score": 7.9,
+   "topics": [
+    "agua"
+   ],
+   "doc_types": [
+    "consulta-publica",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "confederacion hidrografica",
+     "field": "title",
+     "topic": "agua",
+     "weight": 3.0
+    },
+    {
+     "term": "concesion de aguas",
+     "field": "title",
+     "topic": "agua",
+     "weight": 2.5
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-03T08:02:13Z"
+  },
+  {
    "id": "doe-73f9c548552bb365",
    "source": "doe",
    "source_name": "Diario Oficial de Extremadura",
@@ -334,6 +734,282 @@
    "first_seen": "2026-12-02T03:20:55Z"
   },
   {
+   "id": "boe-cfecc5b58958c77f",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-02",
+   "title": "Anuncio de la Confederación Hidrográfica del Duero, O.A., de información pública de la concesión de un aprovechamiento de aguas superficiales con destino a otros usos de carácter privado, en el término municipal de Almanza (León). Ref. Expte.: C-0329/2026 (INTEGRA-AYE) LE.",
+   "summary": "",
+   "section": "V. Anuncios. - B. Otros anuncios oficiales",
+   "subsection": "",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39865",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-B-2026-39865.pdf",
+   "identifier": "BOE-B-2026-39865",
+   "score": 7.4,
+   "topics": [
+    "agua"
+   ],
+   "doc_types": [
+    "consulta-publica",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "confederacion hidrografica",
+     "field": "title",
+     "topic": "agua",
+     "weight": 3.0
+    },
+    {
+     "term": "aprovechamiento de aguas",
+     "field": "title",
+     "topic": "agua",
+     "weight": 2.0
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-03T08:02:13Z"
+  },
+  {
+   "id": "boe-c4d32d5fa872ea18",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-02",
+   "title": "Anuncio de la Confederación Hidrográfica del Duero, O.A., de información pública de la concesión de un aprovechamiento de aguas subterráneas con destino a abastecimiento, en el término municipal de Villavendimio (Zamora). Ref. Expte.: C-0403/2026 (INTEGRA-AYE) ZA.",
+   "summary": "",
+   "section": "V. Anuncios. - B. Otros anuncios oficiales",
+   "subsection": "",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39867",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-B-2026-39867.pdf",
+   "identifier": "BOE-B-2026-39867",
+   "score": 7.4,
+   "topics": [
+    "agua"
+   ],
+   "doc_types": [
+    "consulta-publica",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "confederacion hidrografica",
+     "field": "title",
+     "topic": "agua",
+     "weight": 3.0
+    },
+    {
+     "term": "aprovechamiento de aguas",
+     "field": "title",
+     "topic": "agua",
+     "weight": 2.0
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-03T08:02:13Z"
+  },
+  {
+   "id": "boe-60db34319fe5ec74",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-02",
+   "title": "Anuncio de la Confederación Hidrográfica del Duero, O.A., de la resolución del expediente de concesión de un aprovechamiento de aguas subterráneas, de referencia C-0197/2026 (INTEGRA-AYE) AV, con destino a riego en el término municipal de Langa (Ávila).",
+   "summary": "",
+   "section": "V. Anuncios. - B. Otros anuncios oficiales",
+   "subsection": "",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39868",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-B-2026-39868.pdf",
+   "identifier": "BOE-B-2026-39868",
+   "score": 7.4,
+   "topics": [
+    "agua"
+   ],
+   "doc_types": [
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "confederacion hidrografica",
+     "field": "title",
+     "topic": "agua",
+     "weight": 3.0
+    },
+    {
+     "term": "aprovechamiento de aguas",
+     "field": "title",
+     "topic": "agua",
+     "weight": 2.0
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-03T08:02:13Z"
+  },
+  {
+   "id": "boe-652ca5056214124c",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-02",
+   "title": "Anuncio de la Confederación Hidrográfica del Duero, O.A., de información pública de la concesión de un aprovechamiento de aguas superficiales con destino a otros usos, en el término municipal de Santa Cristina de la Polvorosa (Zamora). Ref. Expte.: C-0353/2026 (INTEGRA-AYE) ZA.",
+   "summary": "",
+   "section": "V. Anuncios. - B. Otros anuncios oficiales",
+   "subsection": "",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39869",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-B-2026-39869.pdf",
+   "identifier": "BOE-B-2026-39869",
+   "score": 7.4,
+   "topics": [
+    "agua"
+   ],
+   "doc_types": [
+    "consulta-publica",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "confederacion hidrografica",
+     "field": "title",
+     "topic": "agua",
+     "weight": 3.0
+    },
+    {
+     "term": "aprovechamiento de aguas",
+     "field": "title",
+     "topic": "agua",
+     "weight": 2.0
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-03T08:02:13Z"
+  },
+  {
+   "id": "boe-6400e7447b42ae31",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-02",
+   "title": "Anuncio de la Confederación Hidrográfica del Duero, O. A., de información pública de la concesión de un aprovechamiento de aguas superficiales con destino a riego, en el término municipal de Cubilla (Soria). Ref. Expte.: C-0371/2026 (INTEGRA-AYE) SO.",
+   "summary": "",
+   "section": "V. Anuncios. - B. Otros anuncios oficiales",
+   "subsection": "",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39870",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-B-2026-39870.pdf",
+   "identifier": "BOE-B-2026-39870",
+   "score": 7.4,
+   "topics": [
+    "agua"
+   ],
+   "doc_types": [
+    "consulta-publica",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "confederacion hidrografica",
+     "field": "title",
+     "topic": "agua",
+     "weight": 3.0
+    },
+    {
+     "term": "aprovechamiento de aguas",
+     "field": "title",
+     "topic": "agua",
+     "weight": 2.0
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-03T08:02:13Z"
+  },
+  {
+   "id": "bocyl-3c345c7e2fe8487d",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-02",
+   "title": "RESOLUCIÓN de 26 de noviembre de 2026, de la Dirección General de Política Ambiental, por la que se formula la declaración de impacto ambiental del proyecto de una planta de valorización de residuos para la producción de biometano, ubicada en parcela 56 del polígono 401, en el término municipal de Melgar de Abajo (Valladolid), promovido por «Biorig Energy Melgar-Valladolid, S.L.U.». Expte.: EIAO/2025/VA/009.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "url": "http://bocyl.jcyl.es/html/2026/12/02/html/BOCYL-D-02122026-233-27.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/02/pdf/BOCYL-D-02122026-233-27.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/02/pdf/BOCYL-D-02122026-233-27.pdf",
+   "score": 7.0,
+   "topics": [
+    "residuos",
+    "evaluacion-ambiental",
+    "general"
+   ],
+   "doc_types": [
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "residuos",
+     "field": "title",
+     "topic": "residuos",
+     "weight": 2.5
+    },
+    {
+     "term": "declaracion de impacto ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    }
+   ],
+   "first_seen": "2026-12-03T08:02:13Z"
+  },
+  {
    "id": "doe-72e55377036159ad",
    "source": "doe",
    "source_name": "Diario Oficial de Extremadura",
@@ -382,6 +1058,680 @@
     }
    ],
    "first_seen": "2026-12-02T03:20:55Z"
+  },
+  {
+   "id": "boe-a5ebdf837a036b0c",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-02",
+   "title": "Anuncio de formalización de contratos de: Dirección General del Agua. Objeto: Contratacion de servicios para revisión, actualización y trabajos para la implantación de los planes de emergencia de las presas de titularidad estatal explotadas por la Confederación Hidrográfica del Júcar. Expediente: 08.963-0042/0211.",
+   "summary": "",
+   "section": "V. Anuncios. - A. Contratación del Sector Público",
+   "subsection": "",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39832",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-B-2026-39832.pdf",
+   "identifier": "BOE-B-2026-39832",
+   "score": 5.4,
+   "topics": [
+    "agua"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "confederacion hidrografica",
+     "field": "title",
+     "topic": "agua",
+     "weight": 3.0
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-03T08:02:13Z"
+  },
+  {
+   "id": "boe-3a1fa95fac4973c8",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-02",
+   "title": "Anuncio de formalización de contratos de: Organismo Autónomo Parques Nacionales. Objeto: Suministro e instalación de equipos de bombeo y otros equipos de bombeo y eléctricos en la batería de sondeos de emergencia en el Parque Nacional Las Tablas de Daimiel (Ciudad Real). Expediente: 21026003.",
+   "summary": "",
+   "section": "V. Anuncios. - A. Contratación del Sector Público",
+   "subsection": "",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39833",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-B-2026-39833.pdf",
+   "identifier": "BOE-B-2026-39833",
+   "score": 5.4,
+   "topics": [
+    "biodiversidad"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "parque nacional",
+     "field": "title",
+     "topic": "biodiversidad",
+     "weight": 3.0
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-03T08:02:13Z"
+  },
+  {
+   "id": "boe-5c6dcb175940c583",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-02",
+   "title": "Anuncio de licitación de: Confederación Hidrográfica del Duero, O.A. Objeto: Asistencia técnica a la oficina de supervisión de proyectos de la Confederación Hidrográfica del Duero (2027-2029). Expediente: 452-A.640.01.08/2026.",
+   "summary": "",
+   "section": "V. Anuncios. - A. Contratación del Sector Público",
+   "subsection": "",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39834",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-B-2026-39834.pdf",
+   "identifier": "BOE-B-2026-39834",
+   "score": 5.4,
+   "topics": [
+    "agua"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "confederacion hidrografica",
+     "field": "title",
+     "topic": "agua",
+     "weight": 3.0
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-03T08:02:13Z"
+  },
+  {
+   "id": "boe-7a58a0b8b436ad9d",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-02",
+   "title": "Anuncio de la Confederación Hidrográfica del Guadalquivir, O.A., de información pública de procedimiento de transmutación de derechos de aguas privadas a públicas para riego y un volumen de 17.150 m³/año a captar de aguas subterráneas en el término municipal de Bollullos Par del Condado (Huelva). Expediente A-4762/2024-ing.",
+   "summary": "",
+   "section": "V. Anuncios. - B. Otros anuncios oficiales",
+   "subsection": "",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39862",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-B-2026-39862.pdf",
+   "identifier": "BOE-B-2026-39862",
+   "score": 5.4,
+   "topics": [
+    "agua"
+   ],
+   "doc_types": [
+    "consulta-publica"
+   ],
+   "matches": [
+    {
+     "term": "confederacion hidrografica",
+     "field": "title",
+     "topic": "agua",
+     "weight": 3.0
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-03T08:02:13Z"
+  },
+  {
+   "id": "boe-a26db05bbe33c28f",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-02",
+   "title": "Anuncio de la Demarcación de Costas en Valencia sobre la solicitud de concesión de ocupación del dominio público marítimo-terrestre en el término municipal de Alboraya (Valencia), presentada por el Ayuntamiento de Alboraya.",
+   "summary": "",
+   "section": "V. Anuncios. - B. Otros anuncios oficiales",
+   "subsection": "",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39864",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-B-2026-39864.pdf",
+   "identifier": "BOE-B-2026-39864",
+   "score": 5.4,
+   "topics": [
+    "costas-mar"
+   ],
+   "doc_types": [
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "dominio publico maritimo-terrestre",
+     "field": "title",
+     "topic": "costas-mar",
+     "weight": 3.0
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-03T08:02:13Z"
+  },
+  {
+   "id": "boe-101dfc54c41ca243",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-02",
+   "title": "Anuncio de la Confederación Hidrográfica del Guadalquivir de inicio de procedimiento para el deslinde de los terrenos sitos en referencia catastral 0952008VF2905S0001WA t.m. de Arenas del Rey (Granada).",
+   "summary": "",
+   "section": "V. Anuncios. - B. Otros anuncios oficiales",
+   "subsection": "",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39874",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-B-2026-39874.pdf",
+   "identifier": "BOE-B-2026-39874",
+   "score": 5.4,
+   "topics": [
+    "agua"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "confederacion hidrografica",
+     "field": "title",
+     "topic": "agua",
+     "weight": 3.0
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-03T08:02:13Z"
+  },
+  {
+   "id": "boe-02779e6bef378b2e",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-02",
+   "title": "Anuncio de formalización de contratos de: Dirección General del Agua. Objeto: Contratación de obra para construcción depuradoras de aguas residuales de los núcleos urbanos del entorno de la presa de Castrovido en el río Arlanza (Burgos). Expediente: 02.309-0273/2111.",
+   "summary": "",
+   "section": "V. Anuncios. - A. Contratación del Sector Público",
+   "subsection": "",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39831",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-B-2026-39831.pdf",
+   "identifier": "BOE-B-2026-39831",
+   "score": 4.9,
+   "topics": [
+    "agua"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "aguas residuales",
+     "field": "title",
+     "topic": "agua",
+     "weight": 2.5
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-03T08:02:13Z"
+  },
+  {
+   "id": "bocyl-680de8781ea78630",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-02",
+   "title": "ORDEN AGR/1299/2026, de 26 de noviembre, por la que se formula la declaración de impacto ambiental del proyecto de transformación en regadío de 161,3335 ha, en los términos municipales de Brazacorta (Burgos) y Langa de Duero (Soria), promovido por «Señorío de Avellaneda, S.L.». Expte.: EIAO/2025/BU/014.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "url": "http://bocyl.jcyl.es/html/2026/12/02/html/BOCYL-D-02122026-233-25.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/02/pdf/BOCYL-D-02122026-233-25.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/02/pdf/BOCYL-D-02122026-233-25.pdf",
+   "score": 4.5,
+   "topics": [
+    "evaluacion-ambiental",
+    "general"
+   ],
+   "doc_types": [
+    "normativa",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "declaracion de impacto ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    }
+   ],
+   "first_seen": "2026-12-03T08:02:13Z"
+  },
+  {
+   "id": "boe-aba60025b2dc7a36",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-02",
+   "title": "Resolución de la Delegación del Gobierno en Andalucía por la que se convoca el levantamiento de actas previas a la ocupación de determinadas fincas afectadas por para la instalación fotovoltaica \"PFV Volateo Solar\", de 138,23 MW de potencia instalada, y su infraestructura de evacuación, ubicados en los términos municipales de Antequera, Campillos, Valle de Abdalajís y Álora, en la provincia de Málaga. (PFot-188).",
+   "summary": "",
+   "section": "V. Anuncios. - B. Otros anuncios oficiales",
+   "subsection": "",
+   "department": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39861",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-B-2026-39861.pdf",
+   "identifier": "BOE-B-2026-39861",
+   "score": 4.5,
+   "topics": [
+    "clima-energia"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "instalacion fotovoltaica",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 2.5
+    },
+    {
+     "term": "fotovoltaica",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 2.0
+    }
+   ],
+   "first_seen": "2026-12-03T08:02:13Z"
+  },
+  {
+   "id": "boe-cdd16776c6dc5e62",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-02",
+   "title": "Anuncio de la Dirección General de Energía de la Consejería de Transición Ecológica y Energía del Gobierno de Canarias sobre la concesión a Iberdrola Renovables Canarias, S.A.U., de Autorización Administrativa y Declaración, en concreto, de Utilidad Pública de la \"Planta Fotovoltaica La Estrella\" de 4,576 MW, en el término municipal de Arona, isla de Tenerife. Expediente ER224785.",
+   "summary": "",
+   "section": "V. Anuncios. - B. Otros anuncios oficiales",
+   "subsection": "",
+   "department": "COMUNIDAD AUTÓNOMA DE CANARIAS",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39879",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-B-2026-39879.pdf",
+   "identifier": "BOE-B-2026-39879",
+   "score": 4.5,
+   "topics": [
+    "clima-energia"
+   ],
+   "doc_types": [
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "transicion ecologica",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 2.5
+    },
+    {
+     "term": "fotovoltaica",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 2.0
+    }
+   ],
+   "first_seen": "2026-12-03T08:02:13Z"
+  },
+  {
+   "id": "bocyl-71253f22ccbfd8e9",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-02",
+   "title": "ORDEN AGR/1297/2026, de 27 de noviembre, por la que se modifica la Orden MAV/421/2024, de 8 de mayo, relativa a la concesión de la autorización ambiental para una planta de valorización de residuos no peligrosos, en el término municipal de Portillo (Valladolid), promovido por «Traryc, S.L.». Expte.: 040-22-AAVA, como consecuencia de la modificación no sustancial MNS 1. Expte.: 092-25-MNSVA.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "url": "http://bocyl.jcyl.es/html/2026/12/02/html/BOCYL-D-02122026-233-24.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/02/pdf/BOCYL-D-02122026-233-24.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/02/pdf/BOCYL-D-02122026-233-24.pdf",
+   "score": 4.0,
+   "topics": [
+    "residuos",
+    "general"
+   ],
+   "doc_types": [
+    "normativa",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "residuos",
+     "field": "title",
+     "topic": "residuos",
+     "weight": 2.5
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    }
+   ],
+   "first_seen": "2026-12-03T08:02:13Z"
+  },
+  {
+   "id": "bocyl-3cf859147ae2d77f",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-02",
+   "title": "ORDEN AGR/1296/2026, de 26 de noviembre, por la que se modifica la Orden de 23 de agosto de 2005, de la Consejería de Medio Ambiente, por la que se concede autorización ambiental para la explotación porcina de cebo ubicada en el término municipal de Cuéllar (Segovia), titularidad de un particular, como consecuencia de la revisión de oficio para su adaptación a las mejores técnicas disponibles (MTD) respecto a la cría intensiva de cerdos. Expte.: 036-20 ROSG.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "url": "http://bocyl.jcyl.es/html/2026/12/02/html/BOCYL-D-02122026-233-23.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/02/pdf/BOCYL-D-02122026-233-23.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/02/pdf/BOCYL-D-02122026-233-23.pdf",
+   "score": 4.0,
+   "topics": [
+    "general"
+   ],
+   "doc_types": [
+    "normativa",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "title",
+     "topic": "general",
+     "weight": 2.5
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    }
+   ],
+   "first_seen": "2026-12-03T08:02:13Z"
+  },
+  {
+   "id": "bocyl-c72c46f62eeae998",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-02",
+   "title": "ANUNCIO del Servicio Territorial de Industria, Comercio y Economía de Valladolid, por el que se somete a información pública la solicitud de autorización administrativa previa y autorización administrativa de construcción de una instalación de distribución eléctrica, en el término municipal de Sardón de Duero (Valladolid). Expte.: AT-51836 ATCT-3003.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "E. ANUNCIOS",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/02/html/BOCYL-D-02122026-233-31.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/02/pdf/BOCYL-D-02122026-233-31.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/02/pdf/BOCYL-D-02122026-233-31.pdf",
+   "score": 3.2,
+   "topics": [],
+   "doc_types": [
+    "consulta-publica",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-03T08:02:13Z"
+  },
+  {
+   "id": "bocyl-3a0fe5f691b42b3d",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-02",
+   "title": "INFORMACIÓN pública relativa a la solicitud de autorización administrativa previa y de construcción del proyecto de hibridación, mediante un sistema de almacenamiento con baterías «BESS Cambuyero», en el término municipal de Monfarracinos (Zamora). Expte. Energía: 260498. N.º planta: 9159.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "E. ANUNCIOS",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/02/html/BOCYL-D-02122026-233-32.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/02/pdf/BOCYL-D-02122026-233-32.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/02/pdf/BOCYL-D-02122026-233-32.pdf",
+   "score": 3.2,
+   "topics": [],
+   "doc_types": [
+    "consulta-publica",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-03T08:02:13Z"
+  },
+  {
+   "id": "bocyl-3fbc35c28fb93f98",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-02",
+   "title": "INFORMACIÓN pública relativa a la solicitud de autorización administrativa previa y de construcción del proyecto de hibridación, mediante un sistema de almacenamiento con baterías «BESS Arrives», y la modificación del proyecto de ejecución de la línea eléctrica de alta tensión 30 kV «CSF Arrives Solar» a centro de seccionamiento «CSF Cambuyero Solar», en el término municipal de Cubillos (Zamora). Expte. Energía: 260502. N.º planta: 9161.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "E. ANUNCIOS",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/02/html/BOCYL-D-02122026-233-33.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/02/pdf/BOCYL-D-02122026-233-33.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/02/pdf/BOCYL-D-02122026-233-33.pdf",
+   "score": 3.2,
+   "topics": [],
+   "doc_types": [
+    "consulta-publica",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-03T08:02:13Z"
+  },
+  {
+   "id": "bocyl-25c7d8a5bd570313",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-02",
+   "title": "RESOLUCIÓN de 20 de noviembre de 2026, del Servicio Territorial de Industria, Comercio y Economía de Valladolid, relativa a la autorización administrativa de construcción de la modificación de la instalación de producción de energía eléctrica, por tecnología eólica denominada «PE Navabuena Norte», y ampliación de reconocimiento de utilidad pública, en concreto, en el término municipal de Valladolid y Villalba de los Alcores (Valladolid). Expte.: PE-3; RI-48626.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/02/html/BOCYL-D-02122026-233-22.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/02/pdf/BOCYL-D-02122026-233-22.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/02/pdf/BOCYL-D-02122026-233-22.pdf",
+   "score": 3.2,
+   "topics": [],
+   "doc_types": [
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-03T08:02:13Z"
+  },
+  {
+   "id": "bocyl-ccb09a69825c7e63",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-02",
+   "title": "RESOLUCIÓN de 27 de noviembre de 2026, del Servicio Territorial de Medio Ambiente de León, de emplazamiento en el procedimiento ordinario 0000277/2026, seguido ante la Sección de lo Contencioso-Administrativo, Plaza n.º 3 del Tribunal de Instancia de León.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "E. ANUNCIOS",
+   "department": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "url": "http://bocyl.jcyl.es/html/2026/12/02/html/BOCYL-D-02122026-233-34.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/02/pdf/BOCYL-D-02122026-233-34.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/02/pdf/BOCYL-D-02122026-233-34.pdf",
+   "score": 2.5,
+   "topics": [
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "title",
+     "topic": "general",
+     "weight": 2.5
+    }
+   ],
+   "first_seen": "2026-12-03T08:02:13Z"
+  },
+  {
+   "id": "boe-e57bce7364061fb4",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-02",
+   "title": "Anuncio de licitación de: Dirección del Instituto Nacional de Gestión Sanitaria (INGESA). Objeto: Acuerdo Marco para el suministro, respetuoso con el medio ambiente, de equipos de resonancia magnética (RM), para varias comunidades autónomas, centros del Instituto Nacional de Gestión Sanitaria en Ceuta y Melilla y organismos del Sector Público Estatal. Expediente: AM 2026/031.",
+   "summary": "",
+   "section": "V. Anuncios. - A. Contratación del Sector Público",
+   "subsection": "",
+   "department": "MINISTERIO DE SANIDAD",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39838",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-B-2026-39838.pdf",
+   "identifier": "BOE-B-2026-39838",
+   "score": 2.5,
+   "topics": [
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "title",
+     "topic": "general",
+     "weight": 2.5
+    }
+   ],
+   "first_seen": "2026-12-03T08:02:13Z"
   },
   {
    "id": "dog-70fdb475fac0a2a7",

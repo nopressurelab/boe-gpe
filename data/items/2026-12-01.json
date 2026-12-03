@@ -1,8 +1,74 @@
 {
  "date": "2026-12-01",
- "generated_at": "2026-12-02T03:21:06Z",
- "count": 26,
+ "generated_at": "2026-12-03T08:02:27Z",
+ "count": 41,
  "items": [
+  {
+   "id": "bocyl-03f78e45d18ad6c9",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-01",
+   "title": "INFORMACIÓN pública relativa a la solicitud de autorización administrativa previa y evaluación de impacto ambiental del proyecto de repotenciación del parque eólico «PE Hedroso-Aciberos», en el término municipal de Lubián (Zamora). N.º planta 70. Expte. Energía: 260521.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "E. ANUNCIOS",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/01/html/BOCYL-D-01122026-232-34.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/01/pdf/BOCYL-D-01122026-232-34.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/01/pdf/BOCYL-D-01122026-232-34.pdf",
+   "score": 11.7,
+   "topics": [
+    "evaluacion-ambiental",
+    "clima-energia",
+    "general"
+   ],
+   "doc_types": [
+    "consulta-publica",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "evaluacion de impacto ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "parque eolico",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 2.5
+    },
+    {
+     "term": "eolico",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 1.5
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    },
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-03T08:02:13Z"
+  },
   {
    "id": "boe-19ea7818a3824d03",
    "source": "boe",
@@ -875,6 +941,55 @@
    "first_seen": "2026-12-02T03:20:55Z"
   },
   {
+   "id": "bocyl-1b04ff9bffc2b574",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-01",
+   "title": "RESOLUCIÓN de 23 de noviembre de 2026, del Servicio Territorial de Industria, Comercio y Economía de Palencia, por la que se declara, en concreto, la utilidad pública respecto de la instalación de generación eléctrica de origen eólico denominada «Perales», a ubicar en los términos municipal de Perales y Becerril de Campos (Palencia), promovido por «Parque Eólico La Pera, S.L.». Expte.: 34/ATCE/24.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/01/html/BOCYL-D-01122026-232-20.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/01/pdf/BOCYL-D-01122026-232-20.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/01/pdf/BOCYL-D-01122026-232-20.pdf",
+   "score": 7.2,
+   "topics": [
+    "clima-energia"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "parque eolico",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 2.5
+    },
+    {
+     "term": "eolico",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 1.5
+    },
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-03T08:02:13Z"
+  },
+  {
    "id": "boe-fd3abccbdc7ed0d2",
    "source": "boe",
    "source_name": "Boletín Oficial del Estado",
@@ -920,6 +1035,51 @@
    "first_seen": "2026-12-02T03:20:55Z"
   },
   {
+   "id": "bocyl-f0d7a83279485ef8",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-01",
+   "title": "ANUNCIO del Servicio Territorial de Medio Ambiente de Burgos, relativo al trámite de audiencia y vista del expediente de deslinde parcial, en su segunda fase, del monte «Dehesa Chabartún» n.º 44 del catálogo de utilidad pública de la provincia de Burgos, de la pertenencia de la Junta Administrativa de Espinosa del Monte, en el término municipal de San Vicente del Valle (Burgos).",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "E. ANUNCIOS",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/01/html/BOCYL-D-01122026-232-27.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/01/pdf/BOCYL-D-01122026-232-27.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/01/pdf/BOCYL-D-01122026-232-27.pdf",
+   "score": 5.7,
+   "topics": [
+    "general"
+   ],
+   "doc_types": [
+    "consulta-publica"
+   ],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "title",
+     "topic": "general",
+     "weight": 2.5
+    },
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-03T08:02:13Z"
+  },
+  {
    "id": "boe-cb8d3dfbb37b77eb",
    "source": "boe",
    "source_name": "Boletín Oficial del Estado",
@@ -960,6 +1120,414 @@
    "first_seen": "2026-12-02T03:20:55Z"
   },
   {
+   "id": "bocyl-731baef86dda060a",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-01",
+   "title": "INFORMACIÓN pública relativa a la solicitud de autorización administrativa previa y autorización administrativa de construcción para el proyecto de la línea de media tensión a 13.2 kV y el centro de transformación para la urbanización del sector SUD-09A «Vega del Ucero», en el término municipal de El Burgo de Osma (Soria), titularidad de «i-DE Redes Eléctricas Inteligentes, S.A.U.». Expte.: IE/AT/37-2026.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "E. ANUNCIOS",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/01/html/BOCYL-D-01122026-232-33.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/01/pdf/BOCYL-D-01122026-232-33.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/01/pdf/BOCYL-D-01122026-232-33.pdf",
+   "score": 3.2,
+   "topics": [],
+   "doc_types": [
+    "consulta-publica",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-03T08:02:13Z"
+  },
+  {
+   "id": "bocyl-e6eb2eeee8b80462",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-01",
+   "title": "RESOLUCIÓN de 19 de noviembre de 2026, del Servicio Territorial de Industria, Comercio y Economía de Palencia, por la que se otorga autorización administrativa previa y autorización administrativa de construcción a la instalación eléctrica denominada «Nuevo C.T. \"Huertas Aguilar\" en local y sus L.A.T. 12/20 kV \"Aguilar_Paguila_Sur\"», en el término municipal de Aguilar de Campoo (Palencia), titularidad «Viesgo Distribución Eléctrica, S.L.». Expte.: 34/ATCT/2213.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/01/html/BOCYL-D-01122026-232-19.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/01/pdf/BOCYL-D-01122026-232-19.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/01/pdf/BOCYL-D-01122026-232-19.pdf",
+   "score": 3.2,
+   "topics": [],
+   "doc_types": [
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-03T08:02:13Z"
+  },
+  {
+   "id": "bocyl-ebd2668c9e1a264e",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-01",
+   "title": "RESOLUCIÓN de 17 de agosto de 2026, del Servicio Territorial de Industria, Comercio y Economía de Valladolid, relativa a la autorización administrativa previa y autorización administrativa de construcción de una instalación de distribución de energía eléctrica, en el término municipal de Villanubla (Valladolid). Expte.: AT-51779; ATSB-190.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/01/html/BOCYL-D-01122026-232-21.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/01/pdf/BOCYL-D-01122026-232-21.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/01/pdf/BOCYL-D-01122026-232-21.pdf",
+   "score": 3.2,
+   "topics": [],
+   "doc_types": [
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-03T08:02:13Z"
+  },
+  {
+   "id": "bocyl-617c319883b0d01b",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-01",
+   "title": "INFORMACIÓN pública relativa a la ocupación temporal de terrenos del monte de utilidad pública n.º 59 «Boca de Cega», en el término municipal de Viana de Cega (Valladolid). Expte.: VA-M-251099-O.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "E. ANUNCIOS",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/01/html/BOCYL-D-01122026-232-28.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/01/pdf/BOCYL-D-01122026-232-28.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/01/pdf/BOCYL-D-01122026-232-28.pdf",
+   "score": 3.2,
+   "topics": [],
+   "doc_types": [
+    "consulta-publica"
+   ],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-03T08:02:13Z"
+  },
+  {
+   "id": "bocyl-2d7a84fd309b2dd7",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-01",
+   "title": "ANUNCIO del Servicio Territorial de Industria, Comercio y Economía de Burgos, relativo a la autorización de la ejecución de un sondeo de captación de aguas subterráneas, promovido por «Bodegas Matarromera, S.L.», en el término municipal de Villanueva de Gumiel (Burgos). Expte.: BU/20/2026/SND-EIA.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "E. ANUNCIOS",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/01/html/BOCYL-D-01122026-232-29.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/01/pdf/BOCYL-D-01122026-232-29.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/01/pdf/BOCYL-D-01122026-232-29.pdf",
+   "score": 3.2,
+   "topics": [],
+   "doc_types": [
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-03T08:02:13Z"
+  },
+  {
+   "id": "bocyl-03d67e0d28e146ca",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-01",
+   "title": "INFORMACIÓN pública relativa a la solicitud de autorización administrativa previa y autorización administrativa de construcción para el proyecto de renovación de la L.S.A.T. a 13,2 kV (3.ª categoría) «05 - Las Casas» de la S.T. «Soria» (3027), entre los CC.TT. «El Cubillo» (100605430), «Fernández Pacheco» (100605410), «Caja de Ahorros» (100605380), «Autobuses Soria» (902514986) y «Hdez de la Iglesia» (902512739) y entre los CC.TT. «Avenida Valladolid» (100603210) y «Edificio Princesa» (100602240), en el término municipal de Soria, titularidad de «i-DE Redes Eléctricas Inteligentes, S.A.U.». Expte.: IE/AT/26-2026.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "E. ANUNCIOS",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/01/html/BOCYL-D-01122026-232-30.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/01/pdf/BOCYL-D-01122026-232-30.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/01/pdf/BOCYL-D-01122026-232-30.pdf",
+   "score": 3.2,
+   "topics": [],
+   "doc_types": [
+    "consulta-publica",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-03T08:02:13Z"
+  },
+  {
+   "id": "bocyl-4d22b58c7bbdbbf1",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-01",
+   "title": "RESOLUCIÓN de 24 de noviembre de 2026, del Servicio Territorial de Industria, Comercio y Economía de Burgos, por la que se otorga autorización administrativa previa y de construcción de los nuevos centros de transformación «CT 149 Puentenuevo I» y «CT 150 Puentenuevo II» y nueva red subterránea de media tensión a 13,2 kV de interconexión y redes de baja tensión, en el término municipal de Medina de Pomar (Burgos). Expte.: ATCT/4069.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/01/html/BOCYL-D-01122026-232-18.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/01/pdf/BOCYL-D-01122026-232-18.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/01/pdf/BOCYL-D-01122026-232-18.pdf",
+   "score": 3.2,
+   "topics": [],
+   "doc_types": [
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-03T08:02:13Z"
+  },
+  {
+   "id": "bocyl-b53fd395e02d45c3",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-01",
+   "title": "RESOLUCIÓN de 12 de noviembre de 2026, del Servicio Territorial de Industria, Comercio y Economía de Valladolid, dictada por Delegación, por la que se concede la autorización administrativa previa y autorización administrativa de construcción del proyecto de ejecución de una instalación de distribución eléctrica, en el término municipal de Valladolid. Expte.: AT-51811.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/01/html/BOCYL-D-01122026-232-22.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/01/pdf/BOCYL-D-01122026-232-22.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/01/pdf/BOCYL-D-01122026-232-22.pdf",
+   "score": 3.2,
+   "topics": [],
+   "doc_types": [
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-03T08:02:13Z"
+  },
+  {
+   "id": "bocyl-8559081888098ae8",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-01",
+   "title": "INFORMACIÓN pública relativa a la solicitud de autorización administrativa previa y autorización administrativa de construcción para el proyecto de renovación de varios tramos de conductor y canalización de la LSAT a 13,2 kV (3.ª categoría) «16-Urbión» de la STR «Soria Este» (4785), en el término municipal de Soria, titularidad de «i-DE Redes Eléctricas Inteligentes, S.A.U.». Expte.: IE/AT/30-2026.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "E. ANUNCIOS",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/01/html/BOCYL-D-01122026-232-31.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/01/pdf/BOCYL-D-01122026-232-31.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/01/pdf/BOCYL-D-01122026-232-31.pdf",
+   "score": 3.2,
+   "topics": [],
+   "doc_types": [
+    "consulta-publica",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-03T08:02:13Z"
+  },
+  {
+   "id": "bocyl-caf57b92f0a68617",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-01",
+   "title": "INFORMACIÓN pública relativa a la solicitud de autorización administrativa previa y autorización administrativa de construcción para el proyecto de soterramiento de la LAAT «04-Yague» a 13,2 kV (3.ª categoría) de la ST «Soria» (3027), entre los apoyos n.º 20 y n.º 24 y sustitución del cable existente hasta el CT «Camino La Verguilla» (902510127), en el término municipal de Soria, titularidad de «i-DE Redes Eléctricas Inteligentes, S.A.U.». Expte.: IE/AT/35-2026.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "E. ANUNCIOS",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/01/html/BOCYL-D-01122026-232-32.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/01/pdf/BOCYL-D-01122026-232-32.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/01/pdf/BOCYL-D-01122026-232-32.pdf",
+   "score": 3.2,
+   "topics": [],
+   "doc_types": [
+    "consulta-publica",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-03T08:02:13Z"
+  },
+  {
+   "id": "bocyl-08bd40ba60c206ca",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-01",
+   "title": "ANUNCIO de la Dirección General de Política Agraria Comunitaria, por el que se da publicidad a la relación de personas beneficiarias incluidas en la Resolución de 30 de octubre de 2026, por la que se concede el pago de las solicitudes 2025 de la medida agroambiental y climática de apicultura para la mejora de la biodiversidad, Resolución n.º 6/2025, ayuda cofinanciada por el FEADER en el marco del Plan Estratégico de la Política Agrícola Común del Reino de España, para el período 2023-2027, convocada por la Orden de 27 de enero de 2025, de la Consejería de Agricultura, Ganadería y Desarrollo Rural, con BDNS 810706.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "C. SUBVENCIONES",
+   "department": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "url": "http://bocyl.jcyl.es/html/2026/12/01/html/BOCYL-D-01122026-232-13.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/01/pdf/BOCYL-D-01122026-232-13.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/01/pdf/BOCYL-D-01122026-232-13.pdf",
+   "score": 3.0,
+   "topics": [
+    "biodiversidad"
+   ],
+   "doc_types": [
+    "normativa",
+    "ayudas"
+   ],
+   "matches": [
+    {
+     "term": "biodiversidad",
+     "field": "title",
+     "topic": "biodiversidad",
+     "weight": 3.0
+    }
+   ],
+   "first_seen": "2026-12-03T08:02:13Z"
+  },
+  {
    "id": "boe-8d9972e173a3abfb",
    "source": "boe",
    "source_name": "Boletín Oficial del Estado",
@@ -992,6 +1560,40 @@
     }
    ],
    "first_seen": "2026-12-02T03:20:55Z"
+  },
+  {
+   "id": "bocyl-9f509c61f3732116",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-01",
+   "title": "ANUNCIO de la Dirección General de Política Agraria Comunitaria, por el que se da publicidad a la relación de personas beneficiarias incluidas en la Resolución de 30 de octubre de 2026, por la que se concede el pago de las solicitudes 2025 de la medida agroambiental y climática de agroecosistemas extensivos de secano en humedales de importancia internacional, Resolución n.º 4/2025, ayuda cofinanciada por el FEADER en el marco del Plan Estratégico de la Política Agrícola Común del Reino de España, para el período 2023-2027, convocada por la Orden de 27 de enero de 2025, de la Consejería de Agricultura, Ganadería y Desarrollo Rural, con BDNS 810706.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "C. SUBVENCIONES",
+   "department": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "url": "http://bocyl.jcyl.es/html/2026/12/01/html/BOCYL-D-01122026-232-11.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/01/pdf/BOCYL-D-01122026-232-11.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/01/pdf/BOCYL-D-01122026-232-11.pdf",
+   "score": 2.5,
+   "topics": [
+    "biodiversidad"
+   ],
+   "doc_types": [
+    "normativa",
+    "ayudas"
+   ],
+   "matches": [
+    {
+     "term": "humedales",
+     "field": "title",
+     "topic": "biodiversidad",
+     "weight": 2.5
+    }
+   ],
+   "first_seen": "2026-12-03T08:02:13Z"
   },
   {
    "id": "boe-67478a8aab16eb03",
