@@ -1,14 +1,14 @@
 {
- "last_run": "2026-12-05T15:51:58Z",
- "finished_at": "2026-12-05T15:52:13Z",
+ "last_run": "2026-12-06T15:53:42Z",
+ "finished_at": "2026-12-06T15:53:56Z",
  "range": {
-  "from": "2026-12-02",
-  "to": "2026-12-05"
+  "from": "2026-12-03",
+  "to": "2026-12-06"
  },
  "sources": {
   "boe": {
-   "seen": 831,
-   "relevant": 80
+   "seen": 671,
+   "relevant": 58
   },
   "dog": {
    "seen": 50,
@@ -23,19 +23,15 @@
    "relevant": 0
   },
   "bocyl": {
-   "seen": 100,
-   "relevant": 26
+   "seen": 54,
+   "relevant": 16
   }
  },
  "totals": {
-  "seen": 995,
-  "relevant": 111
+  "seen": 789,
+  "relevant": 79
  },
  "days_written": {
-  "2026-12-02": {
-   "nuevas": 0,
-   "total": 39
-  },
   "2026-12-03": {
    "nuevas": 0,
    "total": 54
@@ -45,7 +41,7 @@
    "total": 29
   },
   "2026-12-05": {
-   "nuevas": 2,
+   "nuevas": 0,
    "total": 2
   }
  },
