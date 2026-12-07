@@ -1,0 +1,962 @@
+{
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07T20:03:57Z",
+ "count": 19,
+ "items": [
+  {
+   "id": "dog-678c236c7eef9c39",
+   "source": "dog",
+   "source_name": "Diario Oficial de Galicia",
+   "source_short": "DOG",
+   "region": "Galicia",
+   "scope": "autonomica",
+   "date": "2026-12-07",
+   "title": "EXTRACTO de la Resolución de 24 de noviembre de 2026, de la Dirección General de Energías Renovables y Cambio Climático, por la que se archiva el expediente instruido para el parque eólico Nao 19, emplazado en el ayuntamiento de Oia (Pontevedra) y promovido por Savanna Power Solar 22, S.L. (expediente IN408A/2024/011).",
+   "summary": "a) Administración autonómica Consellería de Medio Ambiente y Cambio Climático",
+   "section": "a) Administración autonómica",
+   "subsection": "",
+   "department": "Consellería de Medio Ambiente y Cambio Climático",
+   "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioG0760-251126-0007_es.html",
+   "pdf_url": "",
+   "identifier": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioG0760-251126-0007_es.html",
+   "score": 18.1,
+   "topics": [
+    "clima-energia",
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "cambio climatico",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 3.0
+    },
+    {
+     "term": "cambio climatico",
+     "field": "summary",
+     "topic": "clima-energia",
+     "weight": 1.8
+    },
+    {
+     "term": "energias renovables",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 3.0
+    },
+    {
+     "term": "parque eolico",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 2.5
+    },
+    {
+     "term": "eolico",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 1.5
+    },
+    {
+     "term": "medio ambiente",
+     "field": "summary",
+     "topic": "general",
+     "weight": 1.5
+    },
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "cambio climatico",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-07T20:03:46Z"
+  },
+  {
+   "id": "dog-80a0e5c38f9b9a0a",
+   "source": "dog",
+   "source_name": "Diario Oficial de Galicia",
+   "source_short": "DOG",
+   "region": "Galicia",
+   "scope": "autonomica",
+   "date": "2026-12-07",
+   "title": "EXTRACTO de la Resolución de 24 de noviembre de 2026, de la Dirección General de Energías Renovables y Cambio Climático, por la que se archiva el expediente instruido para el parque eólico Cote 25, emplazado en el ayuntamiento de Oia (Pontevedra) y promovido por Arena Power Solar 9, S.L.U. (expediente IN408A 2024/013).",
+   "summary": "a) Administración autonómica Consellería de Medio Ambiente y Cambio Climático",
+   "section": "a) Administración autonómica",
+   "subsection": "",
+   "department": "Consellería de Medio Ambiente y Cambio Climático",
+   "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioG0760-251126-0006_es.html",
+   "pdf_url": "",
+   "identifier": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioG0760-251126-0006_es.html",
+   "score": 18.1,
+   "topics": [
+    "clima-energia",
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "cambio climatico",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 3.0
+    },
+    {
+     "term": "cambio climatico",
+     "field": "summary",
+     "topic": "clima-energia",
+     "weight": 1.8
+    },
+    {
+     "term": "energias renovables",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 3.0
+    },
+    {
+     "term": "parque eolico",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 2.5
+    },
+    {
+     "term": "eolico",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 1.5
+    },
+    {
+     "term": "medio ambiente",
+     "field": "summary",
+     "topic": "general",
+     "weight": 1.5
+    },
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "cambio climatico",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-07T20:03:46Z"
+  },
+  {
+   "id": "dog-4bffee01c27e897c",
+   "source": "dog",
+   "source_name": "Diario Oficial de Galicia",
+   "source_short": "DOG",
+   "region": "Galicia",
+   "scope": "autonomica",
+   "date": "2026-12-07",
+   "title": "EXTRACTO de la Resolución de 24 de noviembre de 2026, de la Dirección General de Energías Renovables y Cambio Climático, por la que se archiva el expediente instruido para el parque eólico Galera 25, emplazado en el ayuntamiento de Oia (Pontevedra) y promovido por Arena Power Solar 9, S.L.U. (expediente IN408A 2024/014).",
+   "summary": "a) Administración autonómica Consellería de Medio Ambiente y Cambio Climático",
+   "section": "a) Administración autonómica",
+   "subsection": "",
+   "department": "Consellería de Medio Ambiente y Cambio Climático",
+   "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioG0760-251126-0005_es.html",
+   "pdf_url": "",
+   "identifier": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioG0760-251126-0005_es.html",
+   "score": 18.1,
+   "topics": [
+    "clima-energia",
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "cambio climatico",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 3.0
+    },
+    {
+     "term": "cambio climatico",
+     "field": "summary",
+     "topic": "clima-energia",
+     "weight": 1.8
+    },
+    {
+     "term": "energias renovables",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 3.0
+    },
+    {
+     "term": "parque eolico",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 2.5
+    },
+    {
+     "term": "eolico",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 1.5
+    },
+    {
+     "term": "medio ambiente",
+     "field": "summary",
+     "topic": "general",
+     "weight": 1.5
+    },
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "cambio climatico",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-07T20:03:46Z"
+  },
+  {
+   "id": "dog-a91cd569b25d54ec",
+   "source": "dog",
+   "source_name": "Diario Oficial de Galicia",
+   "source_short": "DOG",
+   "region": "Galicia",
+   "scope": "autonomica",
+   "date": "2026-12-07",
+   "title": "EXTRACTO de la Resolución de 24 de noviembre de 2026, de la Dirección General de Energías Renovables y Cambio Climático, por la que se archiva el expediente instruido para el parque eólico Margarita 18, emplazado en el ayuntamiento de Oia (Pontevedra) y promovido por Savanna Power Solar 21, S.L. (expediente IN408A/2024/012).",
+   "summary": "a) Administración autonómica Consellería de Medio Ambiente y Cambio Climático",
+   "section": "a) Administración autonómica",
+   "subsection": "",
+   "department": "Consellería de Medio Ambiente y Cambio Climático",
+   "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioG0760-251126-0004_es.html",
+   "pdf_url": "",
+   "identifier": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioG0760-251126-0004_es.html",
+   "score": 18.1,
+   "topics": [
+    "clima-energia",
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "cambio climatico",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 3.0
+    },
+    {
+     "term": "cambio climatico",
+     "field": "summary",
+     "topic": "clima-energia",
+     "weight": 1.8
+    },
+    {
+     "term": "energias renovables",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 3.0
+    },
+    {
+     "term": "parque eolico",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 2.5
+    },
+    {
+     "term": "eolico",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 1.5
+    },
+    {
+     "term": "medio ambiente",
+     "field": "summary",
+     "topic": "general",
+     "weight": 1.5
+    },
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "cambio climatico",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-07T20:03:46Z"
+  },
+  {
+   "id": "dog-317e44bf7b523a7a",
+   "source": "dog",
+   "source_name": "Diario Oficial de Galicia",
+   "source_short": "DOG",
+   "region": "Galicia",
+   "scope": "autonomica",
+   "date": "2026-12-07",
+   "title": "ANUNCIO de 23 de noviembre de 2026, de la Dirección General de Calidad Ambiental y Sostenibilidad, por el que se da publicidad a la resolución de caducidad de la autorización ambiental integrada otorgada a Ganadería Federico, S.C., para la explotación de ceba de cerdos en Pazos, en el municipio de Rodeiro (Pontevedra).",
+   "summary": "a) Administración autonómica Consellería de Medio Ambiente y Cambio Climático",
+   "section": "a) Administración autonómica",
+   "subsection": "",
+   "department": "Consellería de Medio Ambiente y Cambio Climático",
+   "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioG0760-251126-0002_es.html",
+   "pdf_url": "",
+   "identifier": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioG0760-251126-0002_es.html",
+   "score": 14.6,
+   "topics": [
+    "evaluacion-ambiental",
+    "clima-energia",
+    "general"
+   ],
+   "doc_types": [
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "autorizacion ambiental integrada",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "cambio climatico",
+     "field": "summary",
+     "topic": "clima-energia",
+     "weight": 1.8
+    },
+    {
+     "term": "medio ambiente",
+     "field": "summary",
+     "topic": "general",
+     "weight": 1.5
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    },
+    {
+     "term": "sostenibilidad",
+     "field": "title",
+     "topic": "general",
+     "weight": 2.0
+    },
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "cambio climatico",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-07T20:03:46Z"
+  },
+  {
+   "id": "boc-canarias-0a37b308b33041c5",
+   "source": "boc-canarias",
+   "source_name": "Boletín Oficial de Canarias",
+   "source_short": "BOC Canarias",
+   "region": "Canarias",
+   "scope": "autonomica",
+   "date": "2026-12-07",
+   "title": "Dirección General de Calidad Ambiental.- Resolución de 19 de noviembre de 2026, por la que se formula el Informe de Impacto Ambiental del proyecto de instalación de almacenamiento de electricidad mediante baterías (BESS) de 15 MW (4 horas) “Los Olivos BESS 1”, promovido por Merak Storage 5, S.L., en el término municipal de Adeje, Tenerife.- Expte. 2/2026-0126122101.",
+   "summary": "III. Otras Resoluciones - Consejería de Transición Ecológica y Energía 4271 Dirección General de Calidad Ambiental.- Resolución de 19 de noviembre de 2026, por la que se formula el Informe de Impacto Ambiental del proyecto de instalación de almacenamiento de electricidad mediante baterías (BESS) de 15 MW (4 horas) “Los Olivos BESS 1”, promovido por Merak Storage 5, S.L., en el término municipal…",
+   "section": "III. Otras Resoluciones",
+   "subsection": "",
+   "department": "Consejería de Transición Ecológica y Energía",
+   "url": "https://www.gobiernodecanarias.org/boc/2026/245/019.html",
+   "pdf_url": "",
+   "identifier": "BOC-A-2026-245-4271",
+   "score": 11.9,
+   "topics": [
+    "evaluacion-ambiental",
+    "clima-energia",
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "informe de impacto ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "informe de impacto ambiental",
+     "field": "summary",
+     "topic": "evaluacion-ambiental",
+     "weight": 1.8
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "summary",
+     "topic": "clima-energia",
+     "weight": 1.5
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    },
+    {
+     "term": "ambiental",
+     "field": "summary",
+     "topic": "general",
+     "weight": 0.9
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-07T20:03:46Z"
+  },
+  {
+   "id": "boe-3e17bc225f01f89c",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-07",
+   "title": "Resolución de 10 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Solaria Promoción y Desarrollo Fotovoltaico, SLU, autorización administrativa previa para el parque eólico Agrupación Maira Delta, de 14 MW de potencia instalada, y su infraestructura de evacuación, para su hibridación con la instalación solar fotovoltaica FV Agrupación Maira Delta, de 114,976 MW de potencia instalada, situado en Quintanilla San García, Vallarta de Bureba, Valluércanes y Cerezo de Río Tirón (Burgos).",
+   "summary": "",
+   "section": "III. Otras disposiciones",
+   "subsection": "Instalaciones eléctricas",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25715",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/07/pdfs/BOE-A-2026-25715.pdf",
+   "identifier": "BOE-A-2026-25715",
+   "score": 8.4,
+   "topics": [
+    "clima-energia"
+   ],
+   "doc_types": [
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "fotovoltaica",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 2.0
+    },
+    {
+     "term": "parque eolico",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 2.5
+    },
+    {
+     "term": "eolico",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 1.5
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-07T20:03:46Z"
+  },
+  {
+   "id": "boe-cd2df47f55ef9345",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-07",
+   "title": "Resolución de 10 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Solaria Promoción y Desarrollo Fotovoltaico, SLU, autorización administrativa previa para el parque eólico Agrupación Maira Gamma, de 63 MW de potencia instalada, y su infraestructura de evacuación, para su hibridación con la instalación solar fotovoltaica FV Agrupación Maira Gamma, de 140,127 MW de potencia instalada, situado en Quintanilla San García, Vallarta de Bureba y Briviesca (Burgos).",
+   "summary": "",
+   "section": "III. Otras disposiciones",
+   "subsection": "Instalaciones eléctricas",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25716",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/07/pdfs/BOE-A-2026-25716.pdf",
+   "identifier": "BOE-A-2026-25716",
+   "score": 8.4,
+   "topics": [
+    "clima-energia"
+   ],
+   "doc_types": [
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "fotovoltaica",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 2.0
+    },
+    {
+     "term": "parque eolico",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 2.5
+    },
+    {
+     "term": "eolico",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 1.5
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-07T20:03:46Z"
+  },
+  {
+   "id": "dog-2672a5e8dac8fec4",
+   "source": "dog",
+   "source_name": "Diario Oficial de Galicia",
+   "source_short": "DOG",
+   "region": "Galicia",
+   "scope": "autonomica",
+   "date": "2026-12-07",
+   "title": "ORDEN de 3 de diciembre de 2026 por la que se nombra director territorial en la provincia de Ourense a Juan José Gómez Fernández.",
+   "summary": "b) Nombramientos Consellería de Medio Ambiente y Cambio Climático",
+   "section": "b) Nombramientos",
+   "subsection": "",
+   "department": "Consellería de Medio Ambiente y Cambio Climático",
+   "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioG0760-031226-0002_es.html",
+   "pdf_url": "",
+   "identifier": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioG0760-031226-0002_es.html",
+   "score": 8.1,
+   "topics": [
+    "clima-energia",
+    "general"
+   ],
+   "doc_types": [
+    "normativa"
+   ],
+   "matches": [
+    {
+     "term": "cambio climatico",
+     "field": "summary",
+     "topic": "clima-energia",
+     "weight": 1.8
+    },
+    {
+     "term": "medio ambiente",
+     "field": "summary",
+     "topic": "general",
+     "weight": 1.5
+    },
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "cambio climatico",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-07T20:03:46Z"
+  },
+  {
+   "id": "boe-762a9e71bdafaaa5",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-07",
+   "title": "Resolución de 10 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Energía Inagotable de Canopus, SL, de autorización administrativa previa de la instalación fotovoltaica Canopus, de 49,5 MW de potencia instalada, y de su infraestructura de evacuación, en la provincia de Huesca.",
+   "summary": "",
+   "section": "III. Otras disposiciones",
+   "subsection": "Instalaciones eléctricas",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25714",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/07/pdfs/BOE-A-2026-25714.pdf",
+   "identifier": "BOE-A-2026-25714",
+   "score": 6.9,
+   "topics": [
+    "clima-energia"
+   ],
+   "doc_types": [
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "instalacion fotovoltaica",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 2.5
+    },
+    {
+     "term": "fotovoltaica",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 2.0
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-07T20:03:46Z"
+  },
+  {
+   "id": "boe-ad9effd64132494b",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-07",
+   "title": "Resolución de 5 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Energía Inagotable de Octante, SL, de autorización administrativa previa de las modificaciones, autorización administrativa de construcción y declaración, en concreto, de utilidad pública para el parque eólico Octante y sus infraestructuras de evacuación, en la provincia de Huesca.",
+   "summary": "",
+   "section": "III. Otras disposiciones",
+   "subsection": "Instalaciones eléctricas",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25713",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/07/pdfs/BOE-A-2026-25713.pdf",
+   "identifier": "BOE-A-2026-25713",
+   "score": 6.4,
+   "topics": [
+    "clima-energia"
+   ],
+   "doc_types": [
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "parque eolico",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 2.5
+    },
+    {
+     "term": "eolico",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 1.5
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-07T20:03:46Z"
+  },
+  {
+   "id": "boc-canarias-50ed453f6049f1f1",
+   "source": "boc-canarias",
+   "source_name": "Boletín Oficial de Canarias",
+   "source_short": "BOC Canarias",
+   "region": "Canarias",
+   "scope": "autonomica",
+   "date": "2026-12-07",
+   "title": "Dirección General de Pesca.- Resolución de 23 de noviembre de 2026, por la que se aprueba la relación definitiva de solicitudes de autorización para la práctica de la pesca marítima de recreo desde embarcación prevista en el artículo 4.3, letra b), del Decreto 62/1995, de 24 de marzo, por el que se establece una reserva marina de interés pesquero en el entorno de la isla de La Graciosa y de los islotes del norte de Lanzarote, con carácter previo al inicio de la actividad en 2027, y se señala lugar, día y hora de sorteo público.",
+   "summary": "III. Otras Resoluciones - Consejería de Agricultura, Ganadería, Pesca y Soberanía Alimentaria 4263 Dirección General de Pesca.- Resolución de 23 de noviembre de 2026, por la que se aprueba la relación definitiva de solicitudes de autorización para la práctica de la pesca marítima de recreo desde embarcación prevista en el artículo 4.3, letra b), del Decreto 62/1995, de 24 de marzo, por el que se…",
+   "section": "III. Otras Resoluciones",
+   "subsection": "",
+   "department": "Consejería de Agricultura, Ganadería, Pesca y Soberanía Alimentaria",
+   "url": "https://www.gobiernodecanarias.org/boc/2026/245/011.html",
+   "pdf_url": "",
+   "identifier": "BOC-A-2026-245-4263",
+   "score": 4.8,
+   "topics": [
+    "costas-mar"
+   ],
+   "doc_types": [
+    "normativa",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "reserva marina",
+     "field": "title",
+     "topic": "costas-mar",
+     "weight": 3.0
+    },
+    {
+     "term": "reserva marina",
+     "field": "summary",
+     "topic": "costas-mar",
+     "weight": 1.8
+    }
+   ],
+   "first_seen": "2026-12-07T20:03:46Z"
+  },
+  {
+   "id": "boc-canarias-594e3344a92f94c6",
+   "source": "boc-canarias",
+   "source_name": "Boletín Oficial de Canarias",
+   "source_short": "BOC Canarias",
+   "region": "Canarias",
+   "scope": "autonomica",
+   "date": "2026-12-07",
+   "title": "Secretaría General.- Resolución de 25 de noviembre de 2026, por la que se dispone la publicación de la Adenda de prórroga al Convenio de Cooperación entre la Administración Pública de la Comunidad Autónoma de Canarias, a través de la Viceconsejería de la Presidencia, y la Fundación Canaria Universitaria de Las Palmas para la ejecución de acciones de sostenibilidad en el marco de la Agenda 2030 del Gobierno de Canarias, 2025-2026.",
+   "summary": "III. Otras Resoluciones - Presidencia del Gobierno 4261 Secretaría General.- Resolución de 25 de noviembre de 2026, por la que se dispone la publicación de la Adenda de prórroga al Convenio de Cooperación entre la Administración Pública de la Comunidad Autónoma de Canarias, a través de la Viceconsejería de la Presidencia, y la Fundación Canaria Universitaria de Las Palmas para la ejecución de…",
+   "section": "III. Otras Resoluciones",
+   "subsection": "",
+   "department": "Presidencia del Gobierno",
+   "url": "https://www.gobiernodecanarias.org/boc/2026/245/009.html",
+   "pdf_url": "",
+   "identifier": "BOC-A-2026-245-4261",
+   "score": 3.2,
+   "topics": [
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "sostenibilidad",
+     "field": "title",
+     "topic": "general",
+     "weight": 2.0
+    },
+    {
+     "term": "sostenibilidad",
+     "field": "summary",
+     "topic": "general",
+     "weight": 1.2
+    }
+   ],
+   "first_seen": "2026-12-07T20:03:46Z"
+  },
+  {
+   "id": "boe-2a65f0fe2e12566d",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-07",
+   "title": "Resolución de 16 de noviembre de 2026, de la Universidad Europea de Canarias, por la que se publica la modificación del plan de Máster Universitario en Energías Renovables.",
+   "summary": "",
+   "section": "III. Otras disposiciones",
+   "subsection": "Planes de estudios",
+   "department": "UNIVERSIDADES",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25749",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/07/pdfs/BOE-A-2026-25749.pdf",
+   "identifier": "BOE-A-2026-25749",
+   "score": 3.0,
+   "topics": [
+    "clima-energia"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "energias renovables",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 3.0
+    }
+   ],
+   "first_seen": "2026-12-07T20:03:46Z"
+  },
+  {
+   "id": "boe-ed130a5ba68e4c6e",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-07",
+   "title": "Resolución de 26 de noviembre de 2026, de la Secretaría General Técnica, por la que se publica la Adenda del Convenio entre la Secretaría de Estado de Cooperación Internacional y la Universidad Politécnica de Madrid, para la colaboración en la realización de acciones sobre financiación del desarrollo sostenible.",
+   "summary": "",
+   "section": "III. Otras disposiciones",
+   "subsection": "Comunidad de Madrid. Convenio",
+   "department": "MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25700",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/07/pdfs/BOE-A-2026-25700.pdf",
+   "identifier": "BOE-A-2026-25700",
+   "score": 2.5,
+   "topics": [
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "desarrollo sostenible",
+     "field": "title",
+     "topic": "general",
+     "weight": 2.5
+    }
+   ],
+   "first_seen": "2026-12-07T20:03:46Z"
+  },
+  {
+   "id": "dog-591fe3e2d878c2b2",
+   "source": "dog",
+   "source_name": "Diario Oficial de Galicia",
+   "source_short": "DOG",
+   "region": "Galicia",
+   "scope": "autonomica",
+   "date": "2026-12-07",
+   "title": "ANUNCIO de 18 de noviembre de 2026 por el que se publica la resolución de las ayudas concedidas y desestimadas al amparo de la Orden de 19 de diciembre de 2025 por la que se establecen las bases reguladoras de las ayudas, en concurrencia competitiva, para la silvicultura productiva de coníferas y para las actuaciones silvícolas con objetivos medioambientales y no productivos en frondosas y en la rehabilitación de sotos de castaños, cofinanciadas por el Fondo Europeo Agrícola de Desarrollo Rural (Feader) en el marco del Plan estratégico de la política agrícola común de España para el período 2023-2027, y se convocan para el año 2026 (código de procedimiento MR605C).",
+   "summary": "a) Administración autonómica Consellería del Medio Rural",
+   "section": "a) Administración autonómica",
+   "subsection": "",
+   "department": "Consellería del Medio Rural",
+   "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioG0426-201126-0001_es.html",
+   "pdf_url": "",
+   "identifier": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioG0426-201126-0001_es.html",
+   "score": 2.5,
+   "topics": [
+    "general"
+   ],
+   "doc_types": [
+    "normativa",
+    "ayudas"
+   ],
+   "matches": [
+    {
+     "term": "medioambientales",
+     "field": "title",
+     "topic": "general",
+     "weight": 2.5
+    }
+   ],
+   "first_seen": "2026-12-07T20:03:46Z"
+  },
+  {
+   "id": "dog-8a076033c973f9bd",
+   "source": "dog",
+   "source_name": "Diario Oficial de Galicia",
+   "source_short": "DOG",
+   "region": "Galicia",
+   "scope": "autonomica",
+   "date": "2026-12-07",
+   "title": "ANUNCIO de 20 de noviembre de 2026, del Servicio de Tramitación de Autorizaciones y Concesiones, por el que se notifica el trámite de audiencia de expediente de extinción de concesión de aguas (expediente E-53-456-C).",
+   "summary": "a) Administración autonómica Augas de Galicia",
+   "section": "a) Administración autonómica",
+   "subsection": "",
+   "department": "Augas de Galicia",
+   "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioO143-251126-0004_es.html",
+   "pdf_url": "",
+   "identifier": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioO143-251126-0004_es.html",
+   "score": 2.5,
+   "topics": [
+    "agua"
+   ],
+   "doc_types": [
+    "consulta-publica",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "concesion de aguas",
+     "field": "title",
+     "topic": "agua",
+     "weight": 2.5
+    }
+   ],
+   "first_seen": "2026-12-07T20:03:46Z"
+  },
+  {
+   "id": "dog-94b2813aa776408b",
+   "source": "dog",
+   "source_name": "Diario Oficial de Galicia",
+   "source_short": "DOG",
+   "region": "Galicia",
+   "scope": "autonomica",
+   "date": "2026-12-07",
+   "title": "ANUNCIO de 23 de noviembre de 2026, del Servicio de Tramitación de Autorizaciones y Concesiones, por el que se somete a información pública el expediente de extinción por caducidad de concesión de aguas correspondiente al expediente E-159-C (DH.T15.8467).",
+   "summary": "a) Administración autonómica Augas de Galicia",
+   "section": "a) Administración autonómica",
+   "subsection": "",
+   "department": "Augas de Galicia",
+   "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioO143-251126-0007_es.html",
+   "pdf_url": "",
+   "identifier": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioO143-251126-0007_es.html",
+   "score": 2.5,
+   "topics": [
+    "agua"
+   ],
+   "doc_types": [
+    "consulta-publica",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "concesion de aguas",
+     "field": "title",
+     "topic": "agua",
+     "weight": 2.5
+    }
+   ],
+   "first_seen": "2026-12-07T20:03:46Z"
+  },
+  {
+   "id": "dog-15052ae06e9c518d",
+   "source": "dog",
+   "source_name": "Diario Oficial de Galicia",
+   "source_short": "DOG",
+   "region": "Galicia",
+   "scope": "autonomica",
+   "date": "2026-12-07",
+   "title": "ANUNCIO de 23 de noviembre de 2026, del Servicio de Tramitación de Autorizaciones y Concesiones, por el que se somete a información pública el expediente de extinción por la caducidad de la concesión de aguas (expediente 1894-F-341).",
+   "summary": "a) Administración autonómica Augas de Galicia",
+   "section": "a) Administración autonómica",
+   "subsection": "",
+   "department": "Augas de Galicia",
+   "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioO143-251126-0006_es.html",
+   "pdf_url": "",
+   "identifier": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioO143-251126-0006_es.html",
+   "score": 2.5,
+   "topics": [
+    "agua"
+   ],
+   "doc_types": [
+    "consulta-publica",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "concesion de aguas",
+     "field": "title",
+     "topic": "agua",
+     "weight": 2.5
+    }
+   ],
+   "first_seen": "2026-12-07T20:03:46Z"
+  }
+ ]
+}

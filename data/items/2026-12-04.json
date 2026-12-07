@@ -1,7 +1,7 @@
 {
  "date": "2026-12-04",
- "generated_at": "2026-12-06T15:53:56Z",
- "count": 29,
+ "generated_at": "2026-12-07T20:03:57Z",
+ "count": 40,
  "items": [
   {
    "id": "boe-cb5a2a3fd07b2477",
@@ -67,6 +67,72 @@
     }
    ],
    "first_seen": "2026-12-04T15:13:38Z"
+  },
+  {
+   "id": "bocyl-ac0f2f4b97714cb1",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-04",
+   "title": "INFORMACIÓN pública relativa a la solicitud de autorización administrativa previa y evaluación de impacto ambiental del proyecto de repotenciación del parque eólico «PE Padornelo», en el término municipal de Lubián (Zamora). N.º planta 71. Expte. Energía: 260523.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "E. ANUNCIOS",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/04/html/BOCYL-D-04122026-235-43.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/04/pdf/BOCYL-D-04122026-235-43.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/04/pdf/BOCYL-D-04122026-235-43.pdf",
+   "score": 11.7,
+   "topics": [
+    "evaluacion-ambiental",
+    "clima-energia",
+    "general"
+   ],
+   "doc_types": [
+    "consulta-publica",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "evaluacion de impacto ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "parque eolico",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 2.5
+    },
+    {
+     "term": "eolico",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 1.5
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    },
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-07T20:03:46Z"
   },
   {
    "id": "boe-900987eb19f6daeb",
@@ -402,6 +468,57 @@
    "first_seen": "2026-12-04T15:13:38Z"
   },
   {
+   "id": "bocyl-f8aa4ba602cc310c",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-04",
+   "title": "INFORMACIÓN pública relativa a la solicitud de utilidad pública y reconocimiento, en concreto, de utilidad pública de la instalación fotovoltaica «FV Hibridación Parideras» e infraestructura de evacuación, en el término municipal de Medinaceli (Soria), titularidad de «Eólica de Parideras, S.L.». Expte.: IE/FV/84-2024.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "E. ANUNCIOS",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/04/html/BOCYL-D-04122026-235-42.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/04/pdf/BOCYL-D-04122026-235-42.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/04/pdf/BOCYL-D-04122026-235-42.pdf",
+   "score": 7.7,
+   "topics": [
+    "clima-energia"
+   ],
+   "doc_types": [
+    "consulta-publica"
+   ],
+   "matches": [
+    {
+     "term": "instalacion fotovoltaica",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 2.5
+    },
+    {
+     "term": "fotovoltaica",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 2.0
+    },
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-07T20:03:46Z"
+  },
+  {
    "id": "doe-31d7f6af957ddf1e",
    "source": "doe",
    "source_name": "Diario Oficial de Extremadura",
@@ -545,6 +662,142 @@
     }
    ],
    "first_seen": "2026-12-04T15:13:38Z"
+  },
+  {
+   "id": "bocyl-1ef30760929b2251",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-04",
+   "title": "CORRECCIÓN de errores de la Resolución de 30 de abril de 2026, de la Dirección General de Infraestructuras y Sostenibilidad Ambiental, por la que se formula la declaración de impacto ambiental del proyecto básico de ampliación de una explotación de aves de puesta de 31.000 a 90.930 plazas, en la parcela 5.298 del polígono 25 y parcelas 5168 y 5138 del polígono 23, en el término municipal de Cuéllar (Segovia), promovido por «Granjas Repal, S.L.». Expte.: EIAO/2024/SG/013.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "url": "http://bocyl.jcyl.es/html/2026/12/04/html/BOCYL-D-04122026-235-36.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/04/pdf/BOCYL-D-04122026-235-36.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/04/pdf/BOCYL-D-04122026-235-36.pdf",
+   "score": 6.5,
+   "topics": [
+    "evaluacion-ambiental",
+    "general"
+   ],
+   "doc_types": [
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "declaracion de impacto ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    },
+    {
+     "term": "sostenibilidad",
+     "field": "title",
+     "topic": "general",
+     "weight": 2.0
+    }
+   ],
+   "first_seen": "2026-12-07T20:03:46Z"
+  },
+  {
+   "id": "bocyl-6f7137caa70c2e35",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-04",
+   "title": "RESOLUCIÓN de 1 de diciembre de 2026, de la Dirección General de Patrimonio Natural y Política Forestal, de emplazamiento en el procedimiento ordinario 1087/2026, seguido ante la Sala de lo Contencioso Administrativo, Sección 001 - Valladolid, del Tribunal Superior de Justicia de Castilla y León.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "E. ANUNCIOS",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/04/html/BOCYL-D-04122026-235-41.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/04/pdf/BOCYL-D-04122026-235-41.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/04/pdf/BOCYL-D-04122026-235-41.pdf",
+   "score": 5.7,
+   "topics": [
+    "biodiversidad"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "patrimonio natural",
+     "field": "title",
+     "topic": "biodiversidad",
+     "weight": 2.5
+    },
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-07T20:03:46Z"
+  },
+  {
+   "id": "bocyl-644ab9a953ba53ba",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-04",
+   "title": "ORDEN AGR/1330/2026, de 27 de noviembre, por la que se deniega modificar la Orden de 2 de diciembre de 2008, de la Consejería de Medio Ambiente, por la que se concede autorización ambiental a «Servcor Logistics, S.L.U.» (inicialmente «Fernando Corral e Hijos, S.L.») para la industria de transformación de subproductos de animales de categoría 3, en el término municipal de Doñinos de Salamanca (Salamanca), como consecuencia de la modificación no sustancial 9 (MNS 9). Expte.: 165-26-MNSSA.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "url": "http://bocyl.jcyl.es/html/2026/12/04/html/BOCYL-D-04122026-235-33.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/04/pdf/BOCYL-D-04122026-235-33.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/04/pdf/BOCYL-D-04122026-235-33.pdf",
+   "score": 5.5,
+   "topics": [
+    "residuos",
+    "general"
+   ],
+   "doc_types": [
+    "normativa",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "subproductos",
+     "field": "title",
+     "topic": "residuos",
+     "weight": 1.5
+    },
+    {
+     "term": "medio ambiente",
+     "field": "title",
+     "topic": "general",
+     "weight": 2.5
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    }
+   ],
+   "first_seen": "2026-12-07T20:03:46Z"
   },
   {
    "id": "boe-95d873d2d43b75e3",
@@ -971,6 +1224,208 @@
    "first_seen": "2026-12-04T15:13:38Z"
   },
   {
+   "id": "bocyl-6fb0af130668b667",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-04",
+   "title": "ORDEN AGR/1329/2026, de 27 de noviembre, por la que se formula la declaración ambiental estratégica del plan parcial de ordenación detallada del sector de suelo urbanizable SUZ 4.AE del Plan General de Ordenación Urbana de Palencia. Expte.: EAEO/2026/PA/011.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "url": "http://bocyl.jcyl.es/html/2026/12/04/html/BOCYL-D-04122026-235-32.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/04/pdf/BOCYL-D-04122026-235-32.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/04/pdf/BOCYL-D-04122026-235-32.pdf",
+   "score": 4.5,
+   "topics": [
+    "evaluacion-ambiental",
+    "general"
+   ],
+   "doc_types": [
+    "normativa"
+   ],
+   "matches": [
+    {
+     "term": "declaracion ambiental estrategica",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    }
+   ],
+   "first_seen": "2026-12-07T20:03:46Z"
+  },
+  {
+   "id": "bocyl-d8eca3404d2565a5",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-04",
+   "title": "ORDEN AGR/1332/2026, de 30 de noviembre, por la que se concede autorización ambiental al proyecto de una planta de valorización de residuos para la producción de biometano, ubicada en el término municipal de El Cubo de Tierra del Vino (Zamora), promovido por «Biorig Energy Cubo del Vino - Zamora, S.L.U.». Expte.: 005-24-AAZA.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "url": "http://bocyl.jcyl.es/html/2026/12/04/html/BOCYL-D-04122026-235-35.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/04/pdf/BOCYL-D-04122026-235-35.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/04/pdf/BOCYL-D-04122026-235-35.pdf",
+   "score": 4.0,
+   "topics": [
+    "residuos",
+    "general"
+   ],
+   "doc_types": [
+    "normativa",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "residuos",
+     "field": "title",
+     "topic": "residuos",
+     "weight": 2.5
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    }
+   ],
+   "first_seen": "2026-12-07T20:03:46Z"
+  },
+  {
+   "id": "bocyl-ac4b3678ebd87223",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-04",
+   "title": "ORDEN AGR/1326/2026, de 27 de noviembre, por la que se modifica la Orden de 24 de abril de 2009, de la Consejería de Medio Ambiente, por la que se concede autorización ambiental a la explotación porcina ubicada en el término municipal de Espinosa de los Caballeros (Ávila), titularidad de «Nilasa, S.A.», como consecuencia de la revisión de oficio para su adaptación a las conclusiones sobre las mejores técnicas disponibles (MTD) y de la modificación no sustancial n.º 1 (MNS1). Exptes.: 009-21-ROAV y 054-26-MNSAV.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "url": "http://bocyl.jcyl.es/html/2026/12/04/html/BOCYL-D-04122026-235-29.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/04/pdf/BOCYL-D-04122026-235-29.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/04/pdf/BOCYL-D-04122026-235-29.pdf",
+   "score": 4.0,
+   "topics": [
+    "general"
+   ],
+   "doc_types": [
+    "normativa",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "title",
+     "topic": "general",
+     "weight": 2.5
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    }
+   ],
+   "first_seen": "2026-12-07T20:03:46Z"
+  },
+  {
+   "id": "bocyl-78651ae8f131eaf1",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-04",
+   "title": "INFORMACIÓN pública relativa a la revisión de la autorización ambiental concedida por Orden de 23 de junio de 2006, de la Consejería de Medio Ambiente, a «Cayo Rodríguez, S.L.» (anteriormente de «Cárnicas Santiago García, S.L.» e inicialmente de «Ventura Cenzual Luquero»), para una explotación porcina de 5.000 plazas de cebo, ubicada en el término municipal de Nava de Arévalo (Ávila), para su adaptación a las MTD. Expte.: 039-21-ROAV.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "E. ANUNCIOS",
+   "department": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "url": "http://bocyl.jcyl.es/html/2026/12/04/html/BOCYL-D-04122026-235-44.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/04/pdf/BOCYL-D-04122026-235-44.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/04/pdf/BOCYL-D-04122026-235-44.pdf",
+   "score": 4.0,
+   "topics": [
+    "general"
+   ],
+   "doc_types": [
+    "normativa",
+    "consulta-publica",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "title",
+     "topic": "general",
+     "weight": 2.5
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    }
+   ],
+   "first_seen": "2026-12-07T20:03:46Z"
+  },
+  {
+   "id": "bocyl-c2adbb841bd1ce7e",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-04",
+   "title": "INFORMACIÓN pública relativa a la solicitud de autorización de uso provisional de suelo urbanizable residencial sin ordenación detallada, sector UBZ-28 de las Normas Urbanísticas Municipales, promovida por «Dialgasa, S.L.», para una instalación solar fotovoltaica de autoconsumo, en el término municipal de Pelabravo (Salamanca). Expte.: 1068/2026.",
+   "summary": "",
+   "section": "III. ADMINISTRACIÓN LOCAL",
+   "subsection": "C. ANUNCIOS",
+   "department": "AYUNTAMIENTO DE PELABRAVO (SALAMANCA)",
+   "url": "http://bocyl.jcyl.es/html/2026/12/04/html/BOCYL-D-04122026-235-51.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/04/pdf/BOCYL-D-04122026-235-51.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/04/pdf/BOCYL-D-04122026-235-51.pdf",
+   "score": 4.0,
+   "topics": [
+    "clima-energia"
+   ],
+   "doc_types": [
+    "consulta-publica",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "fotovoltaica",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 2.0
+    },
+    {
+     "term": "autoconsumo",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 2.0
+    }
+   ],
+   "first_seen": "2026-12-07T20:03:46Z"
+  },
+  {
    "id": "boe-e458a29e673f595f",
    "source": "boe",
    "source_name": "Boletín Oficial del Estado",
@@ -1006,6 +1461,43 @@
     }
    ],
    "first_seen": "2026-12-04T15:13:38Z"
+  },
+  {
+   "id": "bocyl-5375e3e1cc738302",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-04",
+   "title": "RESOLUCIÓN de 17 de noviembre de 2026, del Servicio Territorial de Industria, Comercio y Economía de Zamora, relativa a la solicitud de autorización administrativa, aprobación de proyecto de ejecución y declaración, en concreto, de utilidad pública del proyecto reforma de la línea aérea de 13,2/20 kV «Formariz» entre STR «Cibanal» y apoyo n.º 86 a sustituir, en los términos municipales de Villar del Buey y Fariza (Zamora). Expte.: ATLI 12902.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/04/html/BOCYL-D-04122026-235-28.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/04/pdf/BOCYL-D-04122026-235-28.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/04/pdf/BOCYL-D-04122026-235-28.pdf",
+   "score": 3.2,
+   "topics": [],
+   "doc_types": [
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-07T20:03:46Z"
   },
   {
    "id": "dog-8215141c6b068d57",
