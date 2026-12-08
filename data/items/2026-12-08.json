@@ -1,0 +1,268 @@
+{
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08T18:56:45Z",
+ "count": 6,
+ "items": [
+  {
+   "id": "boe-946f5b39c1aad7a3",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-08",
+   "title": "Resolución de 26 de noviembre de 2026, de la Confederación Hidrográfica del Guadiana, por la que se publica el Convenio con el Consorcio para la Gestión de Servicios Medioambientales Promedio, para la gestión de infraestructuras hidráulicas declaradas de interés general para el saneamiento y depuración de aguas en La Morera y La Parra (Badajoz).",
+   "summary": "",
+   "section": "III. Otras disposiciones",
+   "subsection": "Convenios",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25810",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25810.pdf",
+   "identifier": "BOE-A-2026-25810",
+   "score": 12.9,
+   "topics": [
+    "agua",
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "confederacion hidrografica",
+     "field": "title",
+     "topic": "agua",
+     "weight": 3.0
+    },
+    {
+     "term": "depuracion de aguas",
+     "field": "title",
+     "topic": "agua",
+     "weight": 2.5
+    },
+    {
+     "term": "saneamiento y depuracion",
+     "field": "title",
+     "topic": "agua",
+     "weight": 2.5
+    },
+    {
+     "term": "medioambientales",
+     "field": "title",
+     "topic": "general",
+     "weight": 2.5
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-08T18:56:31Z"
+  },
+  {
+   "id": "boe-4018e413eea71868",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-08",
+   "title": "Resolución de 26 de noviembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se formula informe de impacto ambiental del proyecto «Módulos de generación fotovoltaica FV Lucero Fotovoltaicas I, FV Lucero Fotovoltaicas II y FV Lucero Fotovoltaicas III, en la provincia de Toledo y en la Comunidad de Madrid».",
+   "summary": "",
+   "section": "III. Otras disposiciones",
+   "subsection": "Impacto ambiental",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25812",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25812.pdf",
+   "identifier": "BOE-A-2026-25812",
+   "score": 11.85,
+   "topics": [
+    "evaluacion-ambiental",
+    "clima-energia",
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "informe de impacto ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "evaluacion ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 2.5
+    },
+    {
+     "term": "fotovoltaica",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 2.0
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    },
+    {
+     "term": "ambiental",
+     "field": "subsection",
+     "topic": "general",
+     "weight": 0.45
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-08T18:56:31Z"
+  },
+  {
+   "id": "boe-851826bdcc192bf5",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-08",
+   "title": "Resolución de 20 de noviembre de 2026, de la Confederación Hidrográfica del Tajo, O.A., sobre revisión de los cánones de ocupación, utilización y aprovechamiento de los bienes del dominio público hidráulico.",
+   "summary": "",
+   "section": "III. Otras disposiciones",
+   "subsection": "Dominio público hidráulico",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25811",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25811.pdf",
+   "identifier": "BOE-A-2026-25811",
+   "score": 9.3,
+   "topics": [
+    "agua"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "dominio publico hidraulico",
+     "field": "title",
+     "topic": "agua",
+     "weight": 3.0
+    },
+    {
+     "term": "dominio publico hidraulico",
+     "field": "subsection",
+     "topic": "agua",
+     "weight": 0.9
+    },
+    {
+     "term": "confederacion hidrografica",
+     "field": "title",
+     "topic": "agua",
+     "weight": 3.0
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-08T18:56:31Z"
+  },
+  {
+   "id": "boe-d5d8ed53e82284cd",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-08",
+   "title": "Resolución de 1 de diciembre de 2026, del Instituto Nacional de Estadística, por la que se publica el Convenio con el Eustat-Instituto Vasco de Estadística, para la realización de la Encuesta sobre la Estructura de las Explotaciones Agrícolas y colaborar en la recogida de información necesaria para la Estadística sobre Generación de Residuos en la Agricultura.",
+   "summary": "",
+   "section": "III. Otras disposiciones",
+   "subsection": "Comunidad Autónoma del País Vasco. Convenio",
+   "department": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25814",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25814.pdf",
+   "identifier": "BOE-A-2026-25814",
+   "score": 2.5,
+   "topics": [
+    "residuos"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "residuos",
+     "field": "title",
+     "topic": "residuos",
+     "weight": 2.5
+    }
+   ],
+   "first_seen": "2026-12-08T18:56:31Z"
+  },
+  {
+   "id": "boe-14c89c5f11f66ff5",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-08",
+   "title": "Resolución de 30 de noviembre de 2026, del Centro de Investigaciones Energéticas, Medioambientales y Tecnológicas, O.A., M.P., por la que se publica el Convenio con la Comunidad de Madrid, para la realización de la fase de formación en empresa u organismo equiparado de los alumnos de los grados D y E de Formación Profesional.",
+   "summary": "",
+   "section": "III. Otras disposiciones",
+   "subsection": "Comunidad de Madrid. Convenio",
+   "department": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25817",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25817.pdf",
+   "identifier": "BOE-A-2026-25817",
+   "score": 2.5,
+   "topics": [
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "medioambientales",
+     "field": "title",
+     "topic": "general",
+     "weight": 2.5
+    }
+   ],
+   "first_seen": "2026-12-08T18:56:31Z"
+  },
+  {
+   "id": "boe-b53ac59cee911eb8",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-08",
+   "title": "Resolución de 30 de noviembre de 2026, del Consejo de Seguridad Nuclear, por la que se publica la Adenda de modificación y prórroga del Convenio con el Centro de Investigaciones Energéticas, Medioambientales y Tecnológicas, O.A., M.P., Enusa Industrias Avanzadas, Universidad de Sevilla y Tecnatom, para el desarrollo del proyecto de I+D «Estudio de Técnicas Analíticas para la determinación de emisores alfa por espectrometría de masas y otros métodos de ensayo. Aplicación a la dosimetría de la exposición interna mediante bioensayos y a la vigilancia de área en el lugar de trabajo» (ALMAS).",
+   "summary": "",
+   "section": "III. Otras disposiciones",
+   "subsection": "Comunidad Autónoma de Andalucía. Convenio",
+   "department": "CONSEJO DE SEGURIDAD NUCLEAR",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25822",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25822.pdf",
+   "identifier": "BOE-A-2026-25822",
+   "score": 2.5,
+   "topics": [
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "medioambientales",
+     "field": "title",
+     "topic": "general",
+     "weight": 2.5
+    }
+   ],
+   "first_seen": "2026-12-08T18:56:31Z"
+  }
+ ]
+}
