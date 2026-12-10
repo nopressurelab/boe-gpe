@@ -1,0 +1,1078 @@
+{
+ "date": "2026-12-10",
+ "generated_at": "2026-12-10T23:20:23Z",
+ "count": 24,
+ "items": [
+  {
+   "id": "boe-2935b9321affa7dd",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-10",
+   "title": "Resolución de 10 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Energías Renovables de la Región de Murcia, SA, de autorización administrativa previa y autorización administrativa de construcción de la instalación fotovoltaica Reventones, de 22,918 MW de potencia instalada, para su hibridación con el parque eólico existente Reventones, de 34 MW, y para su infraestructura de evacuación, en la provincia de Murcia.",
+   "summary": "",
+   "section": "III. Otras disposiciones",
+   "subsection": "Instalaciones eléctricas",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25985",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/10/pdfs/BOE-A-2026-25985.pdf",
+   "identifier": "BOE-A-2026-25985",
+   "score": 13.9,
+   "topics": [
+    "clima-energia"
+   ],
+   "doc_types": [
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "energias renovables",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 3.0
+    },
+    {
+     "term": "instalacion fotovoltaica",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 2.5
+    },
+    {
+     "term": "fotovoltaica",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 2.0
+    },
+    {
+     "term": "parque eolico",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 2.5
+    },
+    {
+     "term": "eolico",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 1.5
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-10T23:20:08Z"
+  },
+  {
+   "id": "boc-canarias-aff4bd30aee69b47",
+   "source": "boc-canarias",
+   "source_name": "Boletín Oficial de Canarias",
+   "source_short": "BOC Canarias",
+   "region": "Canarias",
+   "scope": "autonomica",
+   "date": "2026-12-10",
+   "title": "Dirección General de Calidad Ambiental.- Resolución de 12 de junio de 2026, por la que se formula la Declaración de Impacto Ambiental del Proyecto de ejecución “Línea aéreo-subterránea media tensión 20 KV simple circuito, cierre anillo Valle Gran Rey”, promovido por E-Distribución Redes Digitales, S.L.U., sito en los términos municipales de Valle Gran Rey y Vallehermoso, La Gomera.- Expte. n.º 2/2025-0303074930.",
+   "summary": "III. Otras Resoluciones - Consejería de Transición Ecológica y Energía 4321 Dirección General de Calidad Ambiental.- Resolución de 12 de junio de 2026, por la que se formula la Declaración de Impacto Ambiental del Proyecto de ejecución “Línea aéreo-subterránea media tensión 20 KV simple circuito, cierre anillo Valle Gran Rey”, promovido por E-Distribución Redes Digitales, S.L.U., sito en los…",
+   "section": "III. Otras Resoluciones",
+   "subsection": "",
+   "department": "Consejería de Transición Ecológica y Energía",
+   "url": "https://www.gobiernodecanarias.org/boc/2026/247/016.html",
+   "pdf_url": "",
+   "identifier": "BOC-A-2026-247-4321",
+   "score": 11.9,
+   "topics": [
+    "evaluacion-ambiental",
+    "clima-energia",
+    "general"
+   ],
+   "doc_types": [
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "declaracion de impacto ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "declaracion de impacto ambiental",
+     "field": "summary",
+     "topic": "evaluacion-ambiental",
+     "weight": 1.8
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "summary",
+     "topic": "clima-energia",
+     "weight": 1.5
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    },
+    {
+     "term": "ambiental",
+     "field": "summary",
+     "topic": "general",
+     "weight": 0.9
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-10T23:20:08Z"
+  },
+  {
+   "id": "boe-5d77879cc2e573f8",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-10",
+   "title": "Anuncio de la Confederación Hidrográfica del Segura relativo a la Información Pública de la solicitud de modificación de características de la concesión de aguas superficiales inscrita en el Registro de Aguas. T.M. Calasparra y Cehegín (Murcia) ASM-0022/2023.",
+   "summary": "",
+   "section": "V. Anuncios. - B. Otros anuncios oficiales",
+   "subsection": "",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40465",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/10/pdfs/BOE-B-2026-40465.pdf",
+   "identifier": "BOE-B-2026-40465",
+   "score": 7.9,
+   "topics": [
+    "agua"
+   ],
+   "doc_types": [
+    "consulta-publica",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "confederacion hidrografica",
+     "field": "title",
+     "topic": "agua",
+     "weight": 3.0
+    },
+    {
+     "term": "concesion de aguas",
+     "field": "title",
+     "topic": "agua",
+     "weight": 2.5
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-10T23:20:08Z"
+  },
+  {
+   "id": "boe-f81614b35e5b3311",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-10",
+   "title": "Anuncio de la Confederación Hidrográfica del Tajo O.A. de la información pública de la solicitud de la modificación de características de una concesión de aguas en el término municipal de Villanueva de Bogas (Toledo). Referencia M-0096/2025.",
+   "summary": "",
+   "section": "V. Anuncios. - B. Otros anuncios oficiales",
+   "subsection": "",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40467",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/10/pdfs/BOE-B-2026-40467.pdf",
+   "identifier": "BOE-B-2026-40467",
+   "score": 7.9,
+   "topics": [
+    "agua"
+   ],
+   "doc_types": [
+    "consulta-publica",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "confederacion hidrografica",
+     "field": "title",
+     "topic": "agua",
+     "weight": 3.0
+    },
+    {
+     "term": "concesion de aguas",
+     "field": "title",
+     "topic": "agua",
+     "weight": 2.5
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-10T23:20:08Z"
+  },
+  {
+   "id": "boe-5234b37a55af4474",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-10",
+   "title": "Anuncio de la Confederación Hidrográfica del Tajo O.A. de la información pública de la solicitud de una concesión de aguas en el término municipal de Hervás (Cáceres). Referencia C-0247/2022.",
+   "summary": "",
+   "section": "V. Anuncios. - B. Otros anuncios oficiales",
+   "subsection": "",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40470",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/10/pdfs/BOE-B-2026-40470.pdf",
+   "identifier": "BOE-B-2026-40470",
+   "score": 7.9,
+   "topics": [
+    "agua"
+   ],
+   "doc_types": [
+    "consulta-publica",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "confederacion hidrografica",
+     "field": "title",
+     "topic": "agua",
+     "weight": 3.0
+    },
+    {
+     "term": "concesion de aguas",
+     "field": "title",
+     "topic": "agua",
+     "weight": 2.5
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-10T23:20:08Z"
+  },
+  {
+   "id": "boe-d5efff9900230f92",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-10",
+   "title": "Anuncio de la Confederación Hidrográfica del Tajo O.A. de la información pública de la solicitud de la modificación de características de una concesión de aguas en el término municipal de Villatobas (Toledo). Referencia M-0073/2025.",
+   "summary": "",
+   "section": "V. Anuncios. - B. Otros anuncios oficiales",
+   "subsection": "",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40472",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/10/pdfs/BOE-B-2026-40472.pdf",
+   "identifier": "BOE-B-2026-40472",
+   "score": 7.9,
+   "topics": [
+    "agua"
+   ],
+   "doc_types": [
+    "consulta-publica",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "confederacion hidrografica",
+     "field": "title",
+     "topic": "agua",
+     "weight": 3.0
+    },
+    {
+     "term": "concesion de aguas",
+     "field": "title",
+     "topic": "agua",
+     "weight": 2.5
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-10T23:20:08Z"
+  },
+  {
+   "id": "boe-1e90078a44bf0cb4",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-10",
+   "title": "Anuncio de la Confederación Hidrográfica del Júcar O.A. de la resolución de concesión de aguas superficiales en el término municipal de Rubielos de Mora (Teruel), expediente 2023CR0007.",
+   "summary": "",
+   "section": "V. Anuncios. - B. Otros anuncios oficiales",
+   "subsection": "",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40473",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/10/pdfs/BOE-B-2026-40473.pdf",
+   "identifier": "BOE-B-2026-40473",
+   "score": 7.9,
+   "topics": [
+    "agua"
+   ],
+   "doc_types": [
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "confederacion hidrografica",
+     "field": "title",
+     "topic": "agua",
+     "weight": 3.0
+    },
+    {
+     "term": "concesion de aguas",
+     "field": "title",
+     "topic": "agua",
+     "weight": 2.5
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-10T23:20:08Z"
+  },
+  {
+   "id": "boe-7d8ccc436ced472b",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-10",
+   "title": "Anuncio de la Confederación Hidrográfica del Tajo O.A. de la resolución de la solicitud de la modificación de características de una concesión de aguas en el término municipal de Gálvez (Toledo). Referencia M-0113/2022.",
+   "summary": "",
+   "section": "V. Anuncios. - B. Otros anuncios oficiales",
+   "subsection": "",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40474",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/10/pdfs/BOE-B-2026-40474.pdf",
+   "identifier": "BOE-B-2026-40474",
+   "score": 7.9,
+   "topics": [
+    "agua"
+   ],
+   "doc_types": [
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "confederacion hidrografica",
+     "field": "title",
+     "topic": "agua",
+     "weight": 3.0
+    },
+    {
+     "term": "concesion de aguas",
+     "field": "title",
+     "topic": "agua",
+     "weight": 2.5
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-10T23:20:08Z"
+  },
+  {
+   "id": "boe-1dab1acc6b9bb97c",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-10",
+   "title": "Anuncio de la Confederación Hidrográfica del Guadalquivir, O.A., de información pública de procedimiento de concesión de aguas públicas para riego y un volumen de 14.308 m³/año a captar de Río Guadajoz en el término municipal de Baena (Córdoba). Expediente A-1351/2012-ing.",
+   "summary": "",
+   "section": "V. Anuncios. - B. Otros anuncios oficiales",
+   "subsection": "",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40476",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/10/pdfs/BOE-B-2026-40476.pdf",
+   "identifier": "BOE-B-2026-40476",
+   "score": 7.9,
+   "topics": [
+    "agua"
+   ],
+   "doc_types": [
+    "consulta-publica",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "confederacion hidrografica",
+     "field": "title",
+     "topic": "agua",
+     "weight": 3.0
+    },
+    {
+     "term": "concesion de aguas",
+     "field": "title",
+     "topic": "agua",
+     "weight": 2.5
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-10T23:20:08Z"
+  },
+  {
+   "id": "boe-70b8712462057f8b",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-10",
+   "title": "Anuncio de la Confederación Hidrográfica del Duero, O.A., de información pública de la concesión de un aprovechamiento de aguas subterráneas con destino a uso ganadero, en el término municipal de La Alberguería de Argañán (Salamanca). Ref. Expte.: C-0300/2026 (INTEGRA-AYE) SA.",
+   "summary": "",
+   "section": "V. Anuncios. - B. Otros anuncios oficiales",
+   "subsection": "",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40464",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/10/pdfs/BOE-B-2026-40464.pdf",
+   "identifier": "BOE-B-2026-40464",
+   "score": 7.4,
+   "topics": [
+    "agua"
+   ],
+   "doc_types": [
+    "consulta-publica",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "confederacion hidrografica",
+     "field": "title",
+     "topic": "agua",
+     "weight": 3.0
+    },
+    {
+     "term": "aprovechamiento de aguas",
+     "field": "title",
+     "topic": "agua",
+     "weight": 2.0
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-10T23:20:08Z"
+  },
+  {
+   "id": "boe-b3f7f33c26d0ad11",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-10",
+   "title": "Anuncio del Servicio de Régimen de Usuarios de la Confederación Hidrográfica del Duero, O.A. de información pública sobre la tramitación de un procedimiento de extinción del derecho a un aprovechamiento de aguas subterráneas en el término municipal de Sepúlveda (Segovia) Expediente ED-0085/2025).",
+   "summary": "",
+   "section": "V. Anuncios. - B. Otros anuncios oficiales",
+   "subsection": "",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40468",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/10/pdfs/BOE-B-2026-40468.pdf",
+   "identifier": "BOE-B-2026-40468",
+   "score": 7.4,
+   "topics": [
+    "agua"
+   ],
+   "doc_types": [
+    "consulta-publica"
+   ],
+   "matches": [
+    {
+     "term": "confederacion hidrografica",
+     "field": "title",
+     "topic": "agua",
+     "weight": 3.0
+    },
+    {
+     "term": "aprovechamiento de aguas",
+     "field": "title",
+     "topic": "agua",
+     "weight": 2.0
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-10T23:20:08Z"
+  },
+  {
+   "id": "boe-84a730fc1b70b4dc",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-10",
+   "title": "Anuncio de la Confederación Hidrográfica del Duero, O.A., de información pública de la modificación de características de la concesión de un aprovechamiento de aguas subterráneas con destino a riego, en el término municipal de Cogeces de Íscar (Valladolid). Ref. Expte.: MC-0189/2026 (INTEGRA-AYE) VA.",
+   "summary": "",
+   "section": "V. Anuncios. - B. Otros anuncios oficiales",
+   "subsection": "",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40469",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/10/pdfs/BOE-B-2026-40469.pdf",
+   "identifier": "BOE-B-2026-40469",
+   "score": 7.4,
+   "topics": [
+    "agua"
+   ],
+   "doc_types": [
+    "consulta-publica",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "confederacion hidrografica",
+     "field": "title",
+     "topic": "agua",
+     "weight": 3.0
+    },
+    {
+     "term": "aprovechamiento de aguas",
+     "field": "title",
+     "topic": "agua",
+     "weight": 2.0
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-10T23:20:08Z"
+  },
+  {
+   "id": "boe-a1bd57af203f39b4",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-10",
+   "title": "Resolución de 10 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Global Shaula, SLU, de autorización administrativa previa del parque eólico Las Viñas, de 85,18 MW, y su infraestructura de evacuación, en las provincias de Palencia y Burgos.",
+   "summary": "",
+   "section": "III. Otras disposiciones",
+   "subsection": "Instalaciones eléctricas",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25986",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/10/pdfs/BOE-A-2026-25986.pdf",
+   "identifier": "BOE-A-2026-25986",
+   "score": 6.4,
+   "topics": [
+    "clima-energia"
+   ],
+   "doc_types": [
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "parque eolico",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 2.5
+    },
+    {
+     "term": "eolico",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 1.5
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-10T23:20:08Z"
+  },
+  {
+   "id": "boe-5ad12cf9d7cce5b8",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-10",
+   "title": "Resolución de 16 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Energía Inagotable de Menkar, SL, de autorización administrativa previa de las modificaciones y autorización administrativa de construcción para el parque eólico Menkar, de 28 MW de potencia instalada, y sus infraestructuras de evacuación, en Lanaja y Sariñena (Huesca), y la declaración en concreto de utilidad pública.",
+   "summary": "",
+   "section": "III. Otras disposiciones",
+   "subsection": "Instalaciones eléctricas",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25987",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/10/pdfs/BOE-A-2026-25987.pdf",
+   "identifier": "BOE-A-2026-25987",
+   "score": 6.4,
+   "topics": [
+    "clima-energia"
+   ],
+   "doc_types": [
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "parque eolico",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 2.5
+    },
+    {
+     "term": "eolico",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 1.5
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-10T23:20:08Z"
+  },
+  {
+   "id": "boe-684a8b2d5cb03345",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-10",
+   "title": "Resolución de 16 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Energía Inagotable de Mensa, SL, de autorización administrativa previa de las modificaciones y autorización administrativa de construcción para el parque eólico Mensa, de 35 MW de potencia instalada, y sus infraestructuras de evacuación, en Lanaja (Huesca), y la declaración en concreto de utilidad pública.",
+   "summary": "",
+   "section": "III. Otras disposiciones",
+   "subsection": "Instalaciones eléctricas",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25988",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/10/pdfs/BOE-A-2026-25988.pdf",
+   "identifier": "BOE-A-2026-25988",
+   "score": 6.4,
+   "topics": [
+    "clima-energia"
+   ],
+   "doc_types": [
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "parque eolico",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 2.5
+    },
+    {
+     "term": "eolico",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 1.5
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-10T23:20:08Z"
+  },
+  {
+   "id": "boe-8ce186a51b5ac81e",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-10",
+   "title": "Resolución de 16 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Energía Inagotable de Segin, SL, de autorización administrativa previa de las modificaciones y autorización administrativa de construcción para parque eólico Segin, de 35 MW de potencia instalada, y sus infraestructuras de evacuación, en las provincias de Huesca y Barcelona, y la declaración en concreto de utilidad pública.",
+   "summary": "",
+   "section": "III. Otras disposiciones",
+   "subsection": "Instalaciones eléctricas",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25989",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/10/pdfs/BOE-A-2026-25989.pdf",
+   "identifier": "BOE-A-2026-25989",
+   "score": 6.4,
+   "topics": [
+    "clima-energia"
+   ],
+   "doc_types": [
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "parque eolico",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 2.5
+    },
+    {
+     "term": "eolico",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 1.5
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-10T23:20:08Z"
+  },
+  {
+   "id": "boe-0abd7e6c34b61b90",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-10",
+   "title": "Anuncio de formalización de contratos de: Dirección General del Agua. Objeto: Contratacion de servicios para revisión, actualización y trabajos para la implantación de los planes de emergencia de las presas de titularidad estatal explotadas por la Confederación Hidrográfica del Júcar. Expediente: 08.963-0042/0211.",
+   "summary": "",
+   "section": "V. Anuncios. - A. Contratación del Sector Público",
+   "subsection": "",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40439",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/10/pdfs/BOE-B-2026-40439.pdf",
+   "identifier": "BOE-B-2026-40439",
+   "score": 5.4,
+   "topics": [
+    "agua"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "confederacion hidrografica",
+     "field": "title",
+     "topic": "agua",
+     "weight": 3.0
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-10T23:20:08Z"
+  },
+  {
+   "id": "boe-21f196243baf46a3",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-10",
+   "title": "Anuncio de la Comisaría de Aguas de la Confederación Hidrográfica del Ebro sobre información pública de una solicitud de autorización en el término municipal de Noain - Noáin (Valle de Elorz)/Noain (Elortzibar) (Navarra), Torres - Noáin (Valle de Elorz)/Noain (Elortzibar) (Navarra), Zabalegui - Noáin (Valle de Elorz)/Noain (Elortzibar) (Navarra). Expediente: 2026-O-24.",
+   "summary": "",
+   "section": "V. Anuncios. - B. Otros anuncios oficiales",
+   "subsection": "",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40466",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/10/pdfs/BOE-B-2026-40466.pdf",
+   "identifier": "BOE-B-2026-40466",
+   "score": 5.4,
+   "topics": [
+    "agua"
+   ],
+   "doc_types": [
+    "consulta-publica",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "confederacion hidrografica",
+     "field": "title",
+     "topic": "agua",
+     "weight": 3.0
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-10T23:20:08Z"
+  },
+  {
+   "id": "boe-29ea9b93c256401b",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-10",
+   "title": "Anuncio de la Confederación Hidrográfica del Miño-Sil, O.A. por el que se hace público el otorgamiento de la concesión para aprovechamiento de 0,158 l/s de agua de un manantial en Villar de Otero, T.M. de Vega de Espinareda (León), con destino a abastecimiento de Villar de Otero. Expediente: A/24/14104.",
+   "summary": "",
+   "section": "V. Anuncios. - B. Otros anuncios oficiales",
+   "subsection": "",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40471",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/10/pdfs/BOE-B-2026-40471.pdf",
+   "identifier": "BOE-B-2026-40471",
+   "score": 5.4,
+   "topics": [
+    "agua"
+   ],
+   "doc_types": [
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "confederacion hidrografica",
+     "field": "title",
+     "topic": "agua",
+     "weight": 3.0
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-10T23:20:08Z"
+  },
+  {
+   "id": "boe-5b4ecb8ff42e8bf1",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-10",
+   "title": "Anuncio de la Demarcación de Costas en Illes Balears, en procedimiento de información pública sobre expedientes de concesión administrativa de bienes de dominio público marítimo-terrestre en tramos de costa de las Islas Baleares.",
+   "summary": "",
+   "section": "V. Anuncios. - B. Otros anuncios oficiales",
+   "subsection": "",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40475",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/10/pdfs/BOE-B-2026-40475.pdf",
+   "identifier": "BOE-B-2026-40475",
+   "score": 5.4,
+   "topics": [
+    "costas-mar"
+   ],
+   "doc_types": [
+    "consulta-publica",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "dominio publico maritimo-terrestre",
+     "field": "title",
+     "topic": "costas-mar",
+     "weight": 3.0
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-10T23:20:08Z"
+  },
+  {
+   "id": "boe-b3f04ea0d92f41c1",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-10",
+   "title": "Anuncio de licitación de: Dirección General del Instituto para la Diversificación y Ahorro de la Energía (IDAE). Objeto: Servicio de formación y apoyo a agentes cualificados en la atención a la pobreza energética y del transporte en el marco de la RED-ACTÚA. Expediente: CONTR/2026/042.",
+   "summary": "",
+   "section": "V. Anuncios. - A. Contratación del Sector Público",
+   "subsection": "",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40444",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/10/pdfs/BOE-B-2026-40444.pdf",
+   "identifier": "BOE-B-2026-40444",
+   "score": 4.4,
+   "topics": [
+    "clima-energia"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "pobreza energetica",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 2.0
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-10T23:20:08Z"
+  },
+  {
+   "id": "boc-canarias-12ad59992b548a2f",
+   "source": "boc-canarias",
+   "source_name": "Boletín Oficial de Canarias",
+   "source_short": "BOC Canarias",
+   "region": "Canarias",
+   "scope": "autonomica",
+   "date": "2026-12-10",
+   "title": "Viceconsejería de Industria, Comercio y Consumo.- Resolución 23 de octubre de 2026, por la que se aprueba la modificación de las tarifas del servicio público de abastecimiento de agua a poblaciones, para su aplicación en el municipio de Tegueste.",
+   "summary": "III. Otras Resoluciones - Consejería de Economía, Industria, Comercio y Autónomos 4317 Viceconsejería de Industria, Comercio y Consumo.- Resolución 23 de octubre de 2026, por la que se aprueba la modificación de las tarifas del servicio público de abastecimiento de agua a poblaciones, para su aplicación en el municipio de Tegueste. CVE: BOC-A-2026-247-4317 Firma electrónica: Descargar",
+   "section": "III. Otras Resoluciones",
+   "subsection": "",
+   "department": "Consejería de Economía, Industria, Comercio y Autónomos",
+   "url": "https://www.gobiernodecanarias.org/boc/2026/247/012.html",
+   "pdf_url": "",
+   "identifier": "BOC-A-2026-247-4317",
+   "score": 3.2,
+   "topics": [
+    "agua"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "abastecimiento de agua",
+     "field": "title",
+     "topic": "agua",
+     "weight": 2.0
+    },
+    {
+     "term": "abastecimiento de agua",
+     "field": "summary",
+     "topic": "agua",
+     "weight": 1.2
+    }
+   ],
+   "first_seen": "2026-12-10T23:20:08Z"
+  },
+  {
+   "id": "boc-canarias-ddb82fcd0e3b4380",
+   "source": "boc-canarias",
+   "source_name": "Boletín Oficial de Canarias",
+   "source_short": "BOC Canarias",
+   "region": "Canarias",
+   "scope": "autonomica",
+   "date": "2026-12-10",
+   "title": "Viceconsejería de Industria, Comercio y Consumo.- Resolución de 18 de noviembre de 2026, por la que se aprueba la modificación de las tarifas del servicio público de abastecimiento de agua a poblaciones, para su aplicación en el municipio de Valsequillo.",
+   "summary": "III. Otras Resoluciones - Consejería de Economía, Industria, Comercio y Autónomos 4318 Viceconsejería de Industria, Comercio y Consumo.- Resolución de 18 de noviembre de 2026, por la que se aprueba la modificación de las tarifas del servicio público de abastecimiento de agua a poblaciones, para su aplicación en el municipio de Valsequillo. CVE: BOC-A-2026-247-4318 Firma electrónica: Descargar",
+   "section": "III. Otras Resoluciones",
+   "subsection": "",
+   "department": "Consejería de Economía, Industria, Comercio y Autónomos",
+   "url": "https://www.gobiernodecanarias.org/boc/2026/247/013.html",
+   "pdf_url": "",
+   "identifier": "BOC-A-2026-247-4318",
+   "score": 3.2,
+   "topics": [
+    "agua"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "abastecimiento de agua",
+     "field": "title",
+     "topic": "agua",
+     "weight": 2.0
+    },
+    {
+     "term": "abastecimiento de agua",
+     "field": "summary",
+     "topic": "agua",
+     "weight": 1.2
+    }
+   ],
+   "first_seen": "2026-12-10T23:20:08Z"
+  },
+  {
+   "id": "boe-fe38fcd8207a3303",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-10",
+   "title": "Anuncio de la Demarcación de Carreteras del Estado en Madrid sobre Resolución del Ministerio de Transportes y Movilidad Sostenible por la que se aprueba el expediente de información pública y definitivamente el Proyecto de Trazado: \"Actuaciones para el desarrollo del plan de acción contra el ruido de la fase II en la autovía M -40 P.K. 23+350 a 46+150. Provincia de Madrid\". de clave 39-M-15090.",
+   "summary": "",
+   "section": "V. Anuncios. - B. Otros anuncios oficiales",
+   "subsection": "",
+   "department": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40458",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/10/pdfs/BOE-B-2026-40458.pdf",
+   "identifier": "BOE-B-2026-40458",
+   "score": 2.5,
+   "topics": [
+    "clima-energia"
+   ],
+   "doc_types": [
+    "consulta-publica"
+   ],
+   "matches": [
+    {
+     "term": "movilidad sostenible",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 2.5
+    }
+   ],
+   "first_seen": "2026-12-10T23:20:08Z"
+  }
+ ]
+}
