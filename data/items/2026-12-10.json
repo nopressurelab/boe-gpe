@@ -1,7 +1,7 @@
 {
  "date": "2026-12-10",
- "generated_at": "2026-12-10T23:20:23Z",
- "count": 24,
+ "generated_at": "2026-12-11T23:50:19Z",
+ "count": 33,
  "items": [
   {
    "id": "boe-2935b9321affa7dd",
@@ -136,6 +136,56 @@
     }
    ],
    "first_seen": "2026-12-10T23:20:08Z"
+  },
+  {
+   "id": "bocyl-ac01447db2f84d54",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-10",
+   "title": "RESOLUCIÓN de 3 de diciembre de 2026, de la Secretaría General de la Consejería de Medio Ambiente y Energía, por la que se aprueba la relación definitiva de admitidos y excluidos del proceso selectivo para el ingreso, por el sistema de acceso libre, en la categoría profesional de Peón de Montes y Extinción del Operativo de Prevención y Extinción de Incendios Forestales de la Administración de la Comunidad de Castilla y León, convocado por Resolución de 7 de mayo de 2025.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "B. AUTORIDADES Y PERSONAL",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/10/html/BOCYL-D-10122026-237-10.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/10/pdf/BOCYL-D-10122026-237-10.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/10/pdf/BOCYL-D-10122026-237-10.pdf",
+   "score": 8.7,
+   "topics": [
+    "montes-incendios",
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "incendios forestales",
+     "field": "title",
+     "topic": "montes-incendios",
+     "weight": 3.0
+    },
+    {
+     "term": "medio ambiente",
+     "field": "title",
+     "topic": "general",
+     "weight": 2.5
+    },
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-11T23:50:06Z"
   },
   {
    "id": "boe-5d77879cc2e573f8",
@@ -458,6 +508,58 @@
    "first_seen": "2026-12-10T23:20:08Z"
   },
   {
+   "id": "bocyl-cb3c758e5adccf02",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-10",
+   "title": "ANUNCIO del Servicio Territorial de Industria, Comercio y Economía de Valladolid, relativa al proyecto de explotación, plan de restauración y estudio de impacto ambiental, de la autorización de explotación de recursos de la sección A), áridos, denominada «Las Cruces IV» n.º 529, en el término municipal de Serrada (Valladolid).",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "E. ANUNCIOS",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/10/html/BOCYL-D-10122026-237-31.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/10/pdf/BOCYL-D-10122026-237-31.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/10/pdf/BOCYL-D-10122026-237-31.pdf",
+   "score": 7.7,
+   "topics": [
+    "evaluacion-ambiental",
+    "general"
+   ],
+   "doc_types": [
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "estudio de impacto ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    },
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-11T23:50:06Z"
+  },
+  {
    "id": "boe-70b8712462057f8b",
    "source": "boe",
    "source_name": "Boletín Oficial del Estado",
@@ -775,6 +877,94 @@
    "first_seen": "2026-12-10T23:20:08Z"
   },
   {
+   "id": "bocyl-2c8d541e21d35ae5",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-10",
+   "title": "RESOLUCIÓN de 3 de diciembre de 2026, de la Secretaría General de la Consejería de Medio Ambiente y Energía, por la que se aprueba la relación provisional de admitidos y excluidos del proceso selectivo para el ingreso, por el sistema de acceso libre, en la categoría profesional de Operador-a de Centro de Mando de la Administración de la Comunidad de Castilla y León, convocado por Resolución de 7 de mayo de 2025.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "B. AUTORIDADES Y PERSONAL",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/10/html/BOCYL-D-10122026-237-9.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/10/pdf/BOCYL-D-10122026-237-9.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/10/pdf/BOCYL-D-10122026-237-9.pdf",
+   "score": 5.7,
+   "topics": [
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "title",
+     "topic": "general",
+     "weight": 2.5
+    },
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-11T23:50:06Z"
+  },
+  {
+   "id": "bocyl-b00c47def2793821",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-10",
+   "title": "INFORMACIÓN pública relativa a la ocupación temporal de terrenos en la vía pecuaria «Colada Real de las Merinas», en el término municipal de Valladolid. Expte.: VA-VP-26719-O.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "E. ANUNCIOS",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/10/html/BOCYL-D-10122026-237-29.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/10/pdf/BOCYL-D-10122026-237-29.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/10/pdf/BOCYL-D-10122026-237-29.pdf",
+   "score": 5.7,
+   "topics": [
+    "montes-incendios"
+   ],
+   "doc_types": [
+    "consulta-publica"
+   ],
+   "matches": [
+    {
+     "term": "via pecuaria",
+     "field": "title",
+     "topic": "montes-incendios",
+     "weight": 2.5
+    },
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-11T23:50:06Z"
+  },
+  {
    "id": "boe-0abd7e6c34b61b90",
    "source": "boe",
    "source_name": "Boletín Oficial del Estado",
@@ -1040,6 +1230,172 @@
     }
    ],
    "first_seen": "2026-12-10T23:20:08Z"
+  },
+  {
+   "id": "bocyl-0df0622c2f0c04f4",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-10",
+   "title": "ANUNCIO del Servicio Territorial de Industria, Comercio y Economía de Segovia, por el que se somete a información pública la solicitud de autorización administrativa previa y autorización administrativa de construcción del proyecto denominado «Desmontaje de centro de transformación en caseta CT SAM-001 y nueva ubicación en edificio prefabricado y actuación en líneas de alta tensión y baja tensión», a desarrollar en el entorno de la iglesia de San Baudilio, en el término municipal de Samboal (Segovia). Expte.: 40-AT-15145.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "E. ANUNCIOS",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/10/html/BOCYL-D-10122026-237-30.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/10/pdf/BOCYL-D-10122026-237-30.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/10/pdf/BOCYL-D-10122026-237-30.pdf",
+   "score": 3.2,
+   "topics": [],
+   "doc_types": [
+    "consulta-publica",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-11T23:50:06Z"
+  },
+  {
+   "id": "bocyl-c44649898255882c",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-10",
+   "title": "RESOLUCIÓN de 27 de noviembre de 2026, de la Dirección General de Energía y Minas, relativa a la declaración de la condición minero-medicinal, recurso de la sección B), de las aguas procedentes del sondeo denominado «Balneario 2», ubicado en el término municipal de Valle de Sedano (Burgos), promovida por la «Congregación de San Vicente de Paúl». Expte.: 2016/608.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/10/html/BOCYL-D-10122026-237-25.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/10/pdf/BOCYL-D-10122026-237-25.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/10/pdf/BOCYL-D-10122026-237-25.pdf",
+   "score": 3.2,
+   "topics": [],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-11T23:50:06Z"
+  },
+  {
+   "id": "bocyl-9ed13c59b5040a10",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-10",
+   "title": "ACUERDO de 1 de diciembre de 2026, de la Comisión Territorial de Medio Ambiente y Urbanismo de Palencia, por el que se aprueba definitivamente la modificación puntual del Plan General de Ordenación Urbana de Aguilar de Campoo (Palencia), en Menaza. Expte.: 1 U.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE LA PRESIDENCIA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/10/html/BOCYL-D-10122026-237-22.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/10/pdf/BOCYL-D-10122026-237-22.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/10/pdf/BOCYL-D-10122026-237-22.pdf",
+   "score": 2.5,
+   "topics": [
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "title",
+     "topic": "general",
+     "weight": 2.5
+    }
+   ],
+   "first_seen": "2026-12-11T23:50:06Z"
+  },
+  {
+   "id": "bocyl-26e71aa61637e00a",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-10",
+   "title": "ACUERDO de 29 de octubre de 2026, de la Comisión Territorial de Medio Ambiente y Urbanismo de Burgos, por el que se aprueba definitivamente la revisión de las Normas Urbanísticas Municipales (revisión de las vigentes NUM) de Caleruega (Burgos). Expte.: 25/21W3.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE LA PRESIDENCIA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/10/html/BOCYL-D-10122026-237-21.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/10/pdf/BOCYL-D-10122026-237-21.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/10/pdf/BOCYL-D-10122026-237-21.pdf",
+   "score": 2.5,
+   "topics": [
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "title",
+     "topic": "general",
+     "weight": 2.5
+    }
+   ],
+   "first_seen": "2026-12-11T23:50:06Z"
+  },
+  {
+   "id": "bocyl-555f752b14231b5e",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-10",
+   "title": "ACUERDO de 1 de diciembre de 2026, de la Comisión Territorial de Medio Ambiente y Urbanismo de Palencia, por el que se aprueba definitivamente la modificación puntual de las Normas Urbanísticas Municipales de Saldaña (Palencia). Expte.: 2 U.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE LA PRESIDENCIA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/10/html/BOCYL-D-10122026-237-23.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/10/pdf/BOCYL-D-10122026-237-23.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/10/pdf/BOCYL-D-10122026-237-23.pdf",
+   "score": 2.5,
+   "topics": [
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "title",
+     "topic": "general",
+     "weight": 2.5
+    }
+   ],
+   "first_seen": "2026-12-11T23:50:06Z"
   },
   {
    "id": "boe-fe38fcd8207a3303",
