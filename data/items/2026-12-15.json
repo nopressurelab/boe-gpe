@@ -1,0 +1,777 @@
+{
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T02:27:59Z",
+ "count": 14,
+ "items": [
+  {
+   "id": "boc-canarias-6394938eea32df7a",
+   "source": "boc-canarias",
+   "source_name": "Boletín Oficial de Canarias",
+   "source_short": "BOC Canarias",
+   "region": "Canarias",
+   "scope": "autonomica",
+   "date": "2026-12-15",
+   "title": "Dirección General de Calidad Ambiental.- Resolución de 29 de julio de 2026, por la que se formula el Informe de Impacto Ambiental del proyecto denominado «Proyecto de ejecución de cierre de anillo de los centros de transformación C404392 “Edificio Nirgua”, C401656 “Depuradora Garachico” y C401632 “El Cementerio”, sito en el término municipal de Garachico, isla de Tenerife», promovido por E-Distribución, Redes Digitales, S.L.U.- Expte. 61/2025-1016105408.",
+   "summary": "III. Otras Resoluciones - Consejería de Transición Ecológica y Energía 4393 Dirección General de Calidad Ambiental.- Resolución de 29 de julio de 2026, por la que se formula el Informe de Impacto Ambiental del proyecto denominado «Proyecto de ejecución de cierre de anillo de los centros de transformación C404392 “Edificio Nirgua”, C401656 “Depuradora Garachico” y C401632 “El Cementerio”, sito en…",
+   "section": "III. Otras Resoluciones",
+   "subsection": "",
+   "department": "Consejería de Transición Ecológica y Energía",
+   "url": "https://www.gobiernodecanarias.org/boc/2026/250/024.html",
+   "pdf_url": "",
+   "identifier": "BOC-A-2026-250-4393",
+   "score": 11.9,
+   "topics": [
+    "evaluacion-ambiental",
+    "clima-energia",
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "informe de impacto ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "informe de impacto ambiental",
+     "field": "summary",
+     "topic": "evaluacion-ambiental",
+     "weight": 1.8
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "summary",
+     "topic": "clima-energia",
+     "weight": 1.5
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    },
+    {
+     "term": "ambiental",
+     "field": "summary",
+     "topic": "general",
+     "weight": 0.9
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-15T02:27:43Z"
+  },
+  {
+   "id": "boc-canarias-c5ae6cc571a63571",
+   "source": "boc-canarias",
+   "source_name": "Boletín Oficial de Canarias",
+   "source_short": "BOC Canarias",
+   "region": "Canarias",
+   "scope": "autonomica",
+   "date": "2026-12-15",
+   "title": "Dirección General de Calidad Ambiental.- Resolución de 18 de agosto de 2026, por la que se formula el Informe de Impacto Ambiental del proyecto denominado “Instalación de Almacenamiento de Electricidad Baterías (BESS) Villa BESS y Villa BESS 2”, promovido por Merak Storage 4, S.L., en el término municipal de Santa Úrsula, Tenerife.- Expte. 33/2025-0630123518.",
+   "summary": "III. Otras Resoluciones - Consejería de Transición Ecológica y Energía 4394 Dirección General de Calidad Ambiental.- Resolución de 18 de agosto de 2026, por la que se formula el Informe de Impacto Ambiental del proyecto denominado “Instalación de Almacenamiento de Electricidad Baterías (BESS) Villa BESS y Villa BESS 2”, promovido por Merak Storage 4, S.L., en el término municipal de Santa…",
+   "section": "III. Otras Resoluciones",
+   "subsection": "",
+   "department": "Consejería de Transición Ecológica y Energía",
+   "url": "https://www.gobiernodecanarias.org/boc/2026/250/025.html",
+   "pdf_url": "",
+   "identifier": "BOC-A-2026-250-4394",
+   "score": 11.9,
+   "topics": [
+    "evaluacion-ambiental",
+    "clima-energia",
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "informe de impacto ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "informe de impacto ambiental",
+     "field": "summary",
+     "topic": "evaluacion-ambiental",
+     "weight": 1.8
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "summary",
+     "topic": "clima-energia",
+     "weight": 1.5
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    },
+    {
+     "term": "ambiental",
+     "field": "summary",
+     "topic": "general",
+     "weight": 0.9
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-15T02:27:43Z"
+  },
+  {
+   "id": "boc-canarias-12a934450b1ada00",
+   "source": "boc-canarias",
+   "source_name": "Boletín Oficial de Canarias",
+   "source_short": "BOC Canarias",
+   "region": "Canarias",
+   "scope": "autonomica",
+   "date": "2026-12-15",
+   "title": "Dirección General de Calidad Ambiental.- Resolución de 30 de octubre de 2026, por la que se corrige error en la Resolución de 14 de octubre de 2026, que formula el Informe de Impacto Ambiental de los proyectos denominados “Proyecto de planta para sistema de almacenamiento de energía con baterías Muelle Grande BESS I” y “Proyecto de planta para sistema de almacenamiento de energía con baterías Muelle Grande BESS II”, promovidos por Solar Joint Venture 7, S.L., en el término municipal de Las Palmas de Gran Canaria.- Expte. 39/2025-0731100754 (BOC n.º 249, de 14.12.2026).",
+   "summary": "III. Otras Resoluciones - Consejería de Transición Ecológica y Energía 4395 Dirección General de Calidad Ambiental.- Resolución de 30 de octubre de 2026, por la que se corrige error en la Resolución de 14 de octubre de 2026, que formula el Informe de Impacto Ambiental de los proyectos denominados “Proyecto de planta para sistema de almacenamiento de energía con baterías Muelle Grande BESS I” y…",
+   "section": "III. Otras Resoluciones",
+   "subsection": "",
+   "department": "Consejería de Transición Ecológica y Energía",
+   "url": "https://www.gobiernodecanarias.org/boc/2026/250/026.html",
+   "pdf_url": "",
+   "identifier": "BOC-A-2026-250-4395",
+   "score": 11.9,
+   "topics": [
+    "evaluacion-ambiental",
+    "clima-energia",
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "informe de impacto ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "informe de impacto ambiental",
+     "field": "summary",
+     "topic": "evaluacion-ambiental",
+     "weight": 1.8
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "summary",
+     "topic": "clima-energia",
+     "weight": 1.5
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    },
+    {
+     "term": "ambiental",
+     "field": "summary",
+     "topic": "general",
+     "weight": 0.9
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-15T02:27:43Z"
+  },
+  {
+   "id": "doe-b257f5c106d06a93",
+   "source": "doe",
+   "source_name": "Diario Oficial de Extremadura",
+   "source_short": "DOE",
+   "region": "Extremadura",
+   "scope": "autonomica",
+   "date": "2026-12-15",
+   "title": "ResoluciÃ³n de 30 de noviembre de 2026, de la DirecciÃ³n General de GestiÃ³n Sostenible y PolÃ­tica Forestal, por la que se formula informe de impacto ambiental del proyecto de implantaciÃ³n de balsas de evaporaciÃ³n de aguas residuales agroindustriales, en el tÃ©rmino municipal de Los Santos de Maimona (Badajoz), promovido por NUSESA. Expte.: IA25/1091.",
+   "summary": "CONSEJERÃA DE INDUSTRIA, ENERGÃA, CIENCIA Y TERRITORIO . Impacto ambiental.- ResoluciÃ³n de 30 de noviembre de 2026, de la DirecciÃ³n General de GestiÃ³n Sostenible y PolÃ­tica Forestal, por la que se formula informe de impacto ambiental del proyecto de implantaciÃ³n de balsas de evaporaciÃ³n de aguas residuales agroindustriales, en el tÃ©rmino municipal de Los Santos de Maimona (Badajoz),…",
+   "section": "III.OTRAS RESOLUCIONES",
+   "subsection": "Impacto ambiental",
+   "department": "CONSEJERÃA DE INDUSTRIA, ENERGÃA, CIENCIA Y TERRITORIO",
+   "url": "http://doe.juntaex.es/pdfs/doe/2026/2390o/26063183.pdf",
+   "pdf_url": "",
+   "identifier": "",
+   "score": 11.65,
+   "topics": [
+    "agua",
+    "evaluacion-ambiental",
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "aguas residuales",
+     "field": "title",
+     "topic": "agua",
+     "weight": 2.5
+    },
+    {
+     "term": "aguas residuales",
+     "field": "summary",
+     "topic": "agua",
+     "weight": 1.5
+    },
+    {
+     "term": "informe de impacto ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "informe de impacto ambiental",
+     "field": "summary",
+     "topic": "evaluacion-ambiental",
+     "weight": 1.8
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    },
+    {
+     "term": "ambiental",
+     "field": "summary",
+     "topic": "general",
+     "weight": 0.9
+    },
+    {
+     "term": "ambiental",
+     "field": "subsection",
+     "topic": "general",
+     "weight": 0.45
+    }
+   ],
+   "first_seen": "2026-12-15T02:27:43Z"
+  },
+  {
+   "id": "doe-85ef3258d0b473c8",
+   "source": "doe",
+   "source_name": "Diario Oficial de Extremadura",
+   "source_short": "DOE",
+   "region": "Extremadura",
+   "scope": "autonomica",
+   "date": "2026-12-15",
+   "title": "ResoluciÃ³n de 30 de noviembre de 2026, de la DirecciÃ³n General de GestiÃ³n Sostenible y PolÃ­tica, por la que se formula informe de impacto ambiental del proyecto de puesta en riego por goteo de 33,45 hectÃ¡reas de olivar en la parcela 15 del polÃ­gono 98 y en la parcela 5048 del polÃ­gono 26, pertenecientes a los tÃ©rminos municipales de MÃ©rida y Montijo (Badajoz), consistente en el aprovechamiento de aguas subterrÃ¡neas mediante un pozo, cuyo promotor es Juan Antonio Baquero RodrÃ­guez. Expte.: IA23/1942.",
+   "summary": "CONSEJERÃA DE INDUSTRIA, ENERGÃA, CIENCIA Y TERRITORIO . Impacto ambiental.- ResoluciÃ³n de 30 de noviembre de 2026, de la DirecciÃ³n General de GestiÃ³n Sostenible y PolÃ­tica, por la que se formula informe de impacto ambiental del proyecto de puesta en riego por goteo de 33,45 hectÃ¡reas de olivar en la parcela 15 del polÃ­gono 98 y en la parcela 5048 del polÃ­gono 26, pertenecientes a los…",
+   "section": "III.OTRAS RESOLUCIONES",
+   "subsection": "Impacto ambiental",
+   "department": "CONSEJERÃA DE INDUSTRIA, ENERGÃA, CIENCIA Y TERRITORIO",
+   "url": "http://doe.juntaex.es/pdfs/doe/2026/2390o/26063178.pdf",
+   "pdf_url": "",
+   "identifier": "",
+   "score": 10.85,
+   "topics": [
+    "agua",
+    "evaluacion-ambiental",
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "aprovechamiento de aguas",
+     "field": "title",
+     "topic": "agua",
+     "weight": 2.0
+    },
+    {
+     "term": "aprovechamiento de aguas",
+     "field": "summary",
+     "topic": "agua",
+     "weight": 1.2
+    },
+    {
+     "term": "informe de impacto ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "informe de impacto ambiental",
+     "field": "summary",
+     "topic": "evaluacion-ambiental",
+     "weight": 1.8
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    },
+    {
+     "term": "ambiental",
+     "field": "summary",
+     "topic": "general",
+     "weight": 0.9
+    },
+    {
+     "term": "ambiental",
+     "field": "subsection",
+     "topic": "general",
+     "weight": 0.45
+    }
+   ],
+   "first_seen": "2026-12-15T02:27:43Z"
+  },
+  {
+   "id": "doe-c64410b06f3adf80",
+   "source": "doe",
+   "source_name": "Diario Oficial de Extremadura",
+   "source_short": "DOE",
+   "region": "Extremadura",
+   "scope": "autonomica",
+   "date": "2026-12-15",
+   "title": "ResoluciÃ³n de 30 de noviembre de 2026, de la DirecciÃ³n General de GestiÃ³n Sostenible y PolÃ­tica Forestal, por la que se formula informe de impacto ambiental del proyecto de construcciÃ³n de apartamento turÃ­stico en el polÃ­gono 7, en las parcelas 784, 785 y 778, del tÃ©rmino municipal de Cabeza la Vaca (Badajoz), cuya promotora es MarÃ­a Inmaculada Macarro Lavado. Expte.: IA26/0391.",
+   "summary": "CONSEJERÃA DE INDUSTRIA, ENERGÃA, CIENCIA Y TERRITORIO . Impacto ambiental.- ResoluciÃ³n de 30 de noviembre de 2026, de la DirecciÃ³n General de GestiÃ³n Sostenible y PolÃ­tica Forestal, por la que se formula informe de impacto ambiental del proyecto de construcciÃ³n de apartamento turÃ­stico en el polÃ­gono 7, en las parcelas 784, 785 y 778, del tÃ©rmino municipal de Cabeza la Vaca (Badajoz),…",
+   "section": "III.OTRAS RESOLUCIONES",
+   "subsection": "Impacto ambiental",
+   "department": "CONSEJERÃA DE INDUSTRIA, ENERGÃA, CIENCIA Y TERRITORIO",
+   "url": "http://doe.juntaex.es/pdfs/doe/2026/2390o/26063175.pdf",
+   "pdf_url": "",
+   "identifier": "",
+   "score": 7.65,
+   "topics": [
+    "evaluacion-ambiental",
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "informe de impacto ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "informe de impacto ambiental",
+     "field": "summary",
+     "topic": "evaluacion-ambiental",
+     "weight": 1.8
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    },
+    {
+     "term": "ambiental",
+     "field": "summary",
+     "topic": "general",
+     "weight": 0.9
+    },
+    {
+     "term": "ambiental",
+     "field": "subsection",
+     "topic": "general",
+     "weight": 0.45
+    }
+   ],
+   "first_seen": "2026-12-15T02:27:43Z"
+  },
+  {
+   "id": "doe-37b7e52a7887a060",
+   "source": "doe",
+   "source_name": "Diario Oficial de Extremadura",
+   "source_short": "DOE",
+   "region": "Extremadura",
+   "scope": "autonomica",
+   "date": "2026-12-15",
+   "title": "ResoluciÃ³n de 30 de noviembre de 2026, de la DirecciÃ³n General de GestiÃ³n Sostenible y PolÃ­tica Forestal, por la que se formula informe de impacto ambiental del proyecto de alojamientos turÃ­sticos \"Puro Valle\", en el paraje Vega del Salobral, polÃ­gono 3, parcela 7, en el tÃ©rmino municipal de Valdastillas (CÃ¡ceres), cuya promotora es Olea Grupo Empresarial, SL. Expte.: IA25/0915.",
+   "summary": "CONSEJERÃA DE INDUSTRIA, ENERGÃA, CIENCIA Y TERRITORIO . Impacto ambiental.- ResoluciÃ³n de 30 de noviembre de 2026, de la DirecciÃ³n General de GestiÃ³n Sostenible y PolÃ­tica Forestal, por la que se formula informe de impacto ambiental del proyecto de alojamientos turÃ­sticos \"Puro Valle\", en el paraje Vega del Salobral, polÃ­gono 3, parcela 7, en el tÃ©rmino municipal de Valdastillas…",
+   "section": "III.OTRAS RESOLUCIONES",
+   "subsection": "Impacto ambiental",
+   "department": "CONSEJERÃA DE INDUSTRIA, ENERGÃA, CIENCIA Y TERRITORIO",
+   "url": "http://doe.juntaex.es/pdfs/doe/2026/2390o/26063176.pdf",
+   "pdf_url": "",
+   "identifier": "",
+   "score": 7.65,
+   "topics": [
+    "evaluacion-ambiental",
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "informe de impacto ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "informe de impacto ambiental",
+     "field": "summary",
+     "topic": "evaluacion-ambiental",
+     "weight": 1.8
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    },
+    {
+     "term": "ambiental",
+     "field": "summary",
+     "topic": "general",
+     "weight": 0.9
+    },
+    {
+     "term": "ambiental",
+     "field": "subsection",
+     "topic": "general",
+     "weight": 0.45
+    }
+   ],
+   "first_seen": "2026-12-15T02:27:43Z"
+  },
+  {
+   "id": "doe-faebc2713c2507cc",
+   "source": "doe",
+   "source_name": "Diario Oficial de Extremadura",
+   "source_short": "DOE",
+   "region": "Extremadura",
+   "scope": "autonomica",
+   "date": "2026-12-15",
+   "title": "ResoluciÃ³n de 30 de noviembre de 2026, de la DirecciÃ³n General de GestiÃ³n Sostenible y PolÃ­tica Forestal, por la que se formula informe de impacto ambiental del proyecto de complejo rural \"Vista Hermosa\", cuyo promotor es JuliÃ¡n Mayo PÃ©rez, en el tÃ©rmino municipal de San Vicente de AlcÃ¡ntara. Expte.: IA25/1900.",
+   "summary": "CONSEJERÃA DE INDUSTRIA, ENERGÃA, CIENCIA Y TERRITORIO . Impacto ambiental.- ResoluciÃ³n de 30 de noviembre de 2026, de la DirecciÃ³n General de GestiÃ³n Sostenible y PolÃ­tica Forestal, por la que se formula informe de impacto ambiental del proyecto de complejo rural \"Vista Hermosa\", cuyo promotor es JuliÃ¡n Mayo PÃ©rez, en el tÃ©rmino municipal de San Vicente de AlcÃ¡ntara. Expte.: IA25/1900.",
+   "section": "III.OTRAS RESOLUCIONES",
+   "subsection": "Impacto ambiental",
+   "department": "CONSEJERÃA DE INDUSTRIA, ENERGÃA, CIENCIA Y TERRITORIO",
+   "url": "http://doe.juntaex.es/pdfs/doe/2026/2390o/26063179.pdf",
+   "pdf_url": "",
+   "identifier": "",
+   "score": 7.65,
+   "topics": [
+    "evaluacion-ambiental",
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "informe de impacto ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "informe de impacto ambiental",
+     "field": "summary",
+     "topic": "evaluacion-ambiental",
+     "weight": 1.8
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    },
+    {
+     "term": "ambiental",
+     "field": "summary",
+     "topic": "general",
+     "weight": 0.9
+    },
+    {
+     "term": "ambiental",
+     "field": "subsection",
+     "topic": "general",
+     "weight": 0.45
+    }
+   ],
+   "first_seen": "2026-12-15T02:27:43Z"
+  },
+  {
+   "id": "doe-d423a09ac2a1db6c",
+   "source": "doe",
+   "source_name": "Diario Oficial de Extremadura",
+   "source_short": "DOE",
+   "region": "Extremadura",
+   "scope": "autonomica",
+   "date": "2026-12-15",
+   "title": "ResoluciÃ³n de 30 de noviembre de 2026, de la DirecciÃ³n General de GestiÃ³n Sostenible y PolÃ­tica Forestal, por la que se formula informe de impacto ambiental del proyecto de puesta en riego por goteo de olivar en 4,9 hectÃ¡reas ubicadas el paraje \"Esparteras\" del polÃ­gono 5, parcela 123, del tÃ©rmino municipal de Maguilla (Badajoz), cuyo promotor es Miguel Grueso LÃ³pez. Expte.: IA25/1629.",
+   "summary": "CONSEJERÃA DE INDUSTRIA, ENERGÃA, CIENCIA Y TERRITORIO . Impacto ambiental.- ResoluciÃ³n de 30 de noviembre de 2026, de la DirecciÃ³n General de GestiÃ³n Sostenible y PolÃ­tica Forestal, por la que se formula informe de impacto ambiental del proyecto de puesta en riego por goteo de olivar en 4,9 hectÃ¡reas ubicadas el paraje \"Esparteras\" del polÃ­gono 5, parcela 123, del tÃ©rmino municipal de…",
+   "section": "III.OTRAS RESOLUCIONES",
+   "subsection": "Impacto ambiental",
+   "department": "CONSEJERÃA DE INDUSTRIA, ENERGÃA, CIENCIA Y TERRITORIO",
+   "url": "http://doe.juntaex.es/pdfs/doe/2026/2390o/26063180.pdf",
+   "pdf_url": "",
+   "identifier": "",
+   "score": 7.65,
+   "topics": [
+    "evaluacion-ambiental",
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "informe de impacto ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "informe de impacto ambiental",
+     "field": "summary",
+     "topic": "evaluacion-ambiental",
+     "weight": 1.8
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    },
+    {
+     "term": "ambiental",
+     "field": "summary",
+     "topic": "general",
+     "weight": 0.9
+    },
+    {
+     "term": "ambiental",
+     "field": "subsection",
+     "topic": "general",
+     "weight": 0.45
+    }
+   ],
+   "first_seen": "2026-12-15T02:27:43Z"
+  },
+  {
+   "id": "doe-54389621c90caac5",
+   "source": "doe",
+   "source_name": "Diario Oficial de Extremadura",
+   "source_short": "DOE",
+   "region": "Extremadura",
+   "scope": "autonomica",
+   "date": "2026-12-15",
+   "title": "ResoluciÃ³n de 2 de diciembre de 2026, de la DirecciÃ³n General de GestiÃ³n Sostenible y PolÃ­tica Forestal, por la que se formula informe de impacto ambiental del proyecto \"Puesta en riego de higueras\", cuyo promotor es Alfredo Villares Barrado, en el tÃ©rmino municipal de La Roca de la Sierra (Badajoz). Expte.: IA25/0063.",
+   "summary": "CONSEJERÃA DE INDUSTRIA, ENERGÃA, CIENCIA Y TERRITORIO . Impacto ambiental.- ResoluciÃ³n de 2 de diciembre de 2026, de la DirecciÃ³n General de GestiÃ³n Sostenible y PolÃ­tica Forestal, por la que se formula informe de impacto ambiental del proyecto \"Puesta en riego de higueras\", cuyo promotor es Alfredo Villares Barrado, en el tÃ©rmino municipal de La Roca de la Sierra (Badajoz). Expte.:…",
+   "section": "III.OTRAS RESOLUCIONES",
+   "subsection": "Impacto ambiental",
+   "department": "CONSEJERÃA DE INDUSTRIA, ENERGÃA, CIENCIA Y TERRITORIO",
+   "url": "http://doe.juntaex.es/pdfs/doe/2026/2390o/26063182.pdf",
+   "pdf_url": "",
+   "identifier": "",
+   "score": 7.65,
+   "topics": [
+    "evaluacion-ambiental",
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "informe de impacto ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "informe de impacto ambiental",
+     "field": "summary",
+     "topic": "evaluacion-ambiental",
+     "weight": 1.8
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    },
+    {
+     "term": "ambiental",
+     "field": "summary",
+     "topic": "general",
+     "weight": 0.9
+    },
+    {
+     "term": "ambiental",
+     "field": "subsection",
+     "topic": "general",
+     "weight": 0.45
+    }
+   ],
+   "first_seen": "2026-12-15T02:27:43Z"
+  },
+  {
+   "id": "doe-3d45415276993693",
+   "source": "doe",
+   "source_name": "Diario Oficial de Extremadura",
+   "source_short": "DOE",
+   "region": "Extremadura",
+   "scope": "autonomica",
+   "date": "2026-12-15",
+   "title": "ResoluciÃ³n de 30 de noviembre de 2026, de la DirecciÃ³n General de GestiÃ³n Sostenible y PolÃ­tica Forestal, sobre modificaciÃ³n del proyecto de instalaciÃ³n solar fotovoltaica \"CS Badajoz 2\", en el tÃ©rmino municipal de Badajoz, cuyo promotor es Renopool 1, SL. Expte.: IA25/0022.",
+   "summary": "CONSEJERÃA DE INDUSTRIA, ENERGÃA, CIENCIA Y TERRITORIO . Impacto ambiental.- ResoluciÃ³n de 30 de noviembre de 2026, de la DirecciÃ³n General de GestiÃ³n Sostenible y PolÃ­tica Forestal, sobre modificaciÃ³n del proyecto de instalaciÃ³n solar fotovoltaica \"CS Badajoz 2\", en el tÃ©rmino municipal de Badajoz, cuyo promotor es Renopool 1, SL. Expte.: IA25/0022.",
+   "section": "III.OTRAS RESOLUCIONES",
+   "subsection": "Impacto ambiental",
+   "department": "CONSEJERÃA DE INDUSTRIA, ENERGÃA, CIENCIA Y TERRITORIO",
+   "url": "http://doe.juntaex.es/pdfs/doe/2026/2390o/26063181.pdf",
+   "pdf_url": "",
+   "identifier": "",
+   "score": 4.55,
+   "topics": [
+    "clima-energia"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "fotovoltaica",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 2.0
+    },
+    {
+     "term": "fotovoltaica",
+     "field": "summary",
+     "topic": "clima-energia",
+     "weight": 1.2
+    },
+    {
+     "term": "ambiental",
+     "field": "summary",
+     "topic": "general",
+     "weight": 0.9
+    },
+    {
+     "term": "ambiental",
+     "field": "subsection",
+     "topic": "general",
+     "weight": 0.45
+    }
+   ],
+   "first_seen": "2026-12-15T02:27:43Z"
+  },
+  {
+   "id": "dog-ce5a74ecae7afb38",
+   "source": "dog",
+   "source_name": "Diario Oficial de Galicia",
+   "source_short": "DOG",
+   "region": "Galicia",
+   "scope": "autonomica",
+   "date": "2026-12-15",
+   "title": "RESOLUCIÓN de 11 de diciembre de 2026 por la que se hace público el procedimiento para acreditar los méritos correspondientes a la fase de concurso de los procesos selectivos, mediante el sistema de concurso y de concurso-oposición, para el ingreso en escalas y categorías adscritas al Servicio de Prevención y Defensa contra Incendios Forestales, convocados por resoluciones de 27 de enero de 2026 (Diario Oficial de Galicia número 20, de 30 de enero).",
+   "summary": "IV. Oposiciones y concursos Consellería de Hacienda y Administración Pública",
+   "section": "IV. Oposiciones y concursos",
+   "subsection": "",
+   "department": "Consellería de Hacienda y Administración Pública",
+   "url": "https://www.xunta.gal/dog/Publicados/2026/20261215/AnuncioG0597-141226-0002_es.html",
+   "pdf_url": "",
+   "identifier": "https://www.xunta.gal/dog/Publicados/2026/20261215/AnuncioG0597-141226-0002_es.html",
+   "score": 3.0,
+   "topics": [
+    "montes-incendios"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "incendios forestales",
+     "field": "title",
+     "topic": "montes-incendios",
+     "weight": 3.0
+    }
+   ],
+   "first_seen": "2026-12-15T02:27:43Z"
+  },
+  {
+   "id": "dog-63ceb7bc80988ab4",
+   "source": "dog",
+   "source_name": "Diario Oficial de Galicia",
+   "source_short": "DOG",
+   "region": "Galicia",
+   "scope": "autonomica",
+   "date": "2026-12-15",
+   "title": "RESOLUCIÓN de 11 de diciembre de 2026 por la que se declara la urgencia y se reducen los plazos en los procesos selectivos para el ingreso en escalas y categorías adscritas al Servicio de Prevención y Defensa Contra Incendios Forestales, convocados por las resoluciones de 27 de enero de 2026 (Diario Oficial de Galicia número 20, de 30 de enero).",
+   "summary": "IV. Oposiciones y concursos Consellería de Hacienda y Administración Pública",
+   "section": "IV. Oposiciones y concursos",
+   "subsection": "",
+   "department": "Consellería de Hacienda y Administración Pública",
+   "url": "https://www.xunta.gal/dog/Publicados/2026/20261215/AnuncioG0597-141226-0001_es.html",
+   "pdf_url": "",
+   "identifier": "https://www.xunta.gal/dog/Publicados/2026/20261215/AnuncioG0597-141226-0001_es.html",
+   "score": 3.0,
+   "topics": [
+    "montes-incendios"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "incendios forestales",
+     "field": "title",
+     "topic": "montes-incendios",
+     "weight": 3.0
+    }
+   ],
+   "first_seen": "2026-12-15T02:27:43Z"
+  },
+  {
+   "id": "dog-a9e219cd1b4f5f8e",
+   "source": "dog",
+   "source_name": "Diario Oficial de Galicia",
+   "source_short": "DOG",
+   "region": "Galicia",
+   "scope": "autonomica",
+   "date": "2026-12-15",
+   "title": "ANUNCIO de 19 de noviembre de 2026, del Servicio Territorial de la Zona Hidrográfica de Galicia Sur, por el que se somete a información pública una solicitud de concesión de aguas en el ayuntamiento de Ponte Caldelas (expediente DH.A36.121283).",
+   "summary": "a) Administración autonómica Augas de Galicia",
+   "section": "a) Administración autonómica",
+   "subsection": "",
+   "department": "Augas de Galicia",
+   "url": "https://www.xunta.gal/dog/Publicados/2026/20261215/AnuncioO143-191126-0003_es.html",
+   "pdf_url": "",
+   "identifier": "https://www.xunta.gal/dog/Publicados/2026/20261215/AnuncioO143-191126-0003_es.html",
+   "score": 2.5,
+   "topics": [
+    "agua"
+   ],
+   "doc_types": [
+    "consulta-publica",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "concesion de aguas",
+     "field": "title",
+     "topic": "agua",
+     "weight": 2.5
+    }
+   ],
+   "first_seen": "2026-12-15T02:27:43Z"
+  }
+ ]
+}
