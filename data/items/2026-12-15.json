@@ -1,7 +1,7 @@
 {
  "date": "2026-12-15",
- "generated_at": "2026-12-16T02:32:24Z",
- "count": 42,
+ "generated_at": "2026-12-16T17:29:31Z",
+ "count": 48,
  "items": [
   {
    "id": "boc-canarias-6394938eea32df7a",
@@ -1138,6 +1138,94 @@
    "first_seen": "2026-12-16T02:32:13Z"
   },
   {
+   "id": "bocyl-e0eddffbe5343d12",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-15",
+   "title": "ANUNCIO del Servicio Territorial de Medio Ambiente de Segovia, relativo al expediente de declaración del parque micológico «Montes de Segovia». Expte.: SG/MICO/2026/01.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "E. ANUNCIOS",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/15/html/BOCYL-D-15122026-240-28.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/15/pdf/BOCYL-D-15122026-240-28.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/15/pdf/BOCYL-D-15122026-240-28.pdf",
+   "score": 5.7,
+   "topics": [
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "title",
+     "topic": "general",
+     "weight": 2.5
+    },
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-16T17:29:15Z"
+  },
+  {
+   "id": "bocyl-e56f5a0921dbe8d5",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-15",
+   "title": "ORDEN MAE/1386/2026, de 2 de diciembre, relativa a la aprobación de la modificación de trazado de las vías pecuarias afectadas por el proyecto «Mejora de capacidad y funcionalidad de la autovía de Castilla A-62, tramo Dueñas-Cigales p.k.-97,500 a p.k.-119,200», en la provincia de Valladolid.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/15/html/BOCYL-D-15122026-240-26.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/15/pdf/BOCYL-D-15122026-240-26.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/15/pdf/BOCYL-D-15122026-240-26.pdf",
+   "score": 5.7,
+   "topics": [
+    "montes-incendios"
+   ],
+   "doc_types": [
+    "normativa"
+   ],
+   "matches": [
+    {
+     "term": "vias pecuarias",
+     "field": "title",
+     "topic": "montes-incendios",
+     "weight": 2.5
+    },
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-16T17:29:15Z"
+  },
+  {
    "id": "boe-5c4c9b4e13333aed",
    "source": "boe",
    "source_name": "Boletín Oficial del Estado",
@@ -1719,6 +1807,51 @@
    "first_seen": "2026-12-16T02:32:13Z"
   },
   {
+   "id": "bocyl-e96c7ace1c06eac6",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-15",
+   "title": "ANUNCIO del Servicio Territorial de Industria, Comercio y Economía de Valladolid, por el que se somete a información pública la solicitud de su reconocimiento de utilidad pública, en concreto, de una instalación de producción de energía eléctrica por tecnología fotovoltaica denominada «FV Valdecarros», en el término municipal de Zaratán (Valladolid). Expte.: FV-2642.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "E. ANUNCIOS",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/15/html/BOCYL-D-15122026-240-30.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/15/pdf/BOCYL-D-15122026-240-30.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/15/pdf/BOCYL-D-15122026-240-30.pdf",
+   "score": 5.2,
+   "topics": [
+    "clima-energia"
+   ],
+   "doc_types": [
+    "consulta-publica"
+   ],
+   "matches": [
+    {
+     "term": "fotovoltaica",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 2.0
+    },
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-16T17:29:15Z"
+  },
+  {
    "id": "doe-3d45415276993693",
    "source": "doe",
    "source_name": "Diario Oficial de Extremadura",
@@ -1766,6 +1899,121 @@
     }
    ],
    "first_seen": "2026-12-15T02:27:43Z"
+  },
+  {
+   "id": "bocyl-d9a341db5f35095c",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-15",
+   "title": "INFORMACIÓN pública relativa a la solicitud de autorización de uso excepcional de suelo rústico, promovida por «Excelvid, S.L.», para la implantación de un establecimiento en modalidad de camping de turismo sostenible y educación ambiental vinculado a la producción de vino en las parcelas 147, 148, 149, 150 y 153 del polígono 7, en el término municipal de Villalba de Duero (Burgos). Expte.: 122/2025.",
+   "summary": "",
+   "section": "III. ADMINISTRACIÓN LOCAL",
+   "subsection": "C. ANUNCIOS",
+   "department": "AYUNTAMIENTO DE VILLALBA DE DUERO (BURGOS)",
+   "url": "http://bocyl.jcyl.es/html/2026/12/15/html/BOCYL-D-15122026-240-35.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/15/pdf/BOCYL-D-15122026-240-35.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/15/pdf/BOCYL-D-15122026-240-35.pdf",
+   "score": 4.0,
+   "topics": [
+    "general"
+   ],
+   "doc_types": [
+    "consulta-publica",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    },
+    {
+     "term": "educacion ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 2.5
+    }
+   ],
+   "first_seen": "2026-12-16T17:29:15Z"
+  },
+  {
+   "id": "bocyl-04a7056c6497958f",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-15",
+   "title": "CORRECCIÓN de errores de la Orden MAV/1329/2025, de 20 de noviembre, por la que se declara la utilidad pública y se incluye en el catálogo de los de utilidad pública de la provincia de Burgos el monte «Peña El Cinto», propiedad de la Entidad Local de Salazar de Amaya y sito en el término municipal de Sotresgudo (Burgos).",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/15/html/BOCYL-D-15122026-240-25.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/15/pdf/BOCYL-D-15122026-240-25.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/15/pdf/BOCYL-D-15122026-240-25.pdf",
+   "score": 3.2,
+   "topics": [],
+   "doc_types": [
+    "normativa"
+   ],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-16T17:29:15Z"
+  },
+  {
+   "id": "bocyl-888e7002923dc139",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-15",
+   "title": "INFORMACIÓN pública relativa a la autorización de uso privativo de terrenos del monte de utilidad pública n.º 134, denominado «Majada del Adil», en el término municipal de San Justo (Zamora). Expte.: 2026_07_UP_MUP134_STI.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "E. ANUNCIOS",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/15/html/BOCYL-D-15122026-240-29.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/15/pdf/BOCYL-D-15122026-240-29.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/15/pdf/BOCYL-D-15122026-240-29.pdf",
+   "score": 3.2,
+   "topics": [],
+   "doc_types": [
+    "consulta-publica",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-16T17:29:15Z"
   },
   {
    "id": "dog-ce5a74ecae7afb38",
