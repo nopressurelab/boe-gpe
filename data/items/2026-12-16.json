@@ -1,0 +1,374 @@
+{
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16T02:32:24Z",
+ "count": 7,
+ "items": [
+  {
+   "id": "boc-canarias-043d238eeb271327",
+   "source": "boc-canarias",
+   "source_name": "Boletín Oficial de Canarias",
+   "source_short": "BOC Canarias",
+   "region": "Canarias",
+   "scope": "autonomica",
+   "date": "2026-12-16",
+   "title": "Dirección General de Calidad Ambiental.- Resolución de 28 de agosto de 2026, por la que se formula el Informe de Impacto Ambiental del proyecto denominado “Planta de generación con grupos de emergencia 14,8 MW-Planta Tigaiga”, promovido por Disa Generación, S.L.U., en el término municipal de Los Realejos, Tenerife.- Expte. 39/2026-0515085654.",
+   "summary": "III. Otras Resoluciones - Consejería de Transición Ecológica y Energía 4418 Dirección General de Calidad Ambiental.- Resolución de 28 de agosto de 2026, por la que se formula el Informe de Impacto Ambiental del proyecto denominado “Planta de generación con grupos de emergencia 14,8 MW-Planta Tigaiga”, promovido por Disa Generación, S.L.U., en el término municipal de Los Realejos, Tenerife.-…",
+   "section": "III. Otras Resoluciones",
+   "subsection": "",
+   "department": "Consejería de Transición Ecológica y Energía",
+   "url": "https://www.gobiernodecanarias.org/boc/2026/251/015.html",
+   "pdf_url": "",
+   "identifier": "BOC-A-2026-251-4418",
+   "score": 11.9,
+   "topics": [
+    "evaluacion-ambiental",
+    "clima-energia",
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "informe de impacto ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "informe de impacto ambiental",
+     "field": "summary",
+     "topic": "evaluacion-ambiental",
+     "weight": 1.8
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "summary",
+     "topic": "clima-energia",
+     "weight": 1.5
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    },
+    {
+     "term": "ambiental",
+     "field": "summary",
+     "topic": "general",
+     "weight": 0.9
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-16T02:32:13Z"
+  },
+  {
+   "id": "boc-canarias-b827e116284625b5",
+   "source": "boc-canarias",
+   "source_name": "Boletín Oficial de Canarias",
+   "source_short": "BOC Canarias",
+   "region": "Canarias",
+   "scope": "autonomica",
+   "date": "2026-12-16",
+   "title": "Dirección General de Calidad Ambiental.- Resolución de 13 de octubre de 2026, por la que se formula el Informe de Impacto Ambiental del proyecto denominado “Instalación de almacenamiento de electricidad mediante baterías 18,9 MW nominales BESS Gracia”, sito en el término municipal de Los Realejos, Tenerife, promovido por Canillas Renovable, S.L.- Expte. 64/2025-1104104505.",
+   "summary": "III. Otras Resoluciones - Consejería de Transición Ecológica y Energía 4419 Dirección General de Calidad Ambiental.- Resolución de 13 de octubre de 2026, por la que se formula el Informe de Impacto Ambiental del proyecto denominado “Instalación de almacenamiento de electricidad mediante baterías 18,9 MW nominales BESS Gracia”, sito en el término municipal de Los Realejos, Tenerife, promovido por…",
+   "section": "III. Otras Resoluciones",
+   "subsection": "",
+   "department": "Consejería de Transición Ecológica y Energía",
+   "url": "https://www.gobiernodecanarias.org/boc/2026/251/016.html",
+   "pdf_url": "",
+   "identifier": "BOC-A-2026-251-4419",
+   "score": 11.9,
+   "topics": [
+    "evaluacion-ambiental",
+    "clima-energia",
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "informe de impacto ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "informe de impacto ambiental",
+     "field": "summary",
+     "topic": "evaluacion-ambiental",
+     "weight": 1.8
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "summary",
+     "topic": "clima-energia",
+     "weight": 1.5
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    },
+    {
+     "term": "ambiental",
+     "field": "summary",
+     "topic": "general",
+     "weight": 0.9
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-16T02:32:13Z"
+  },
+  {
+   "id": "dog-9a390b382aeba13f",
+   "source": "dog",
+   "source_name": "Diario Oficial de Galicia",
+   "source_short": "DOG",
+   "region": "Galicia",
+   "scope": "autonomica",
+   "date": "2026-12-16",
+   "title": "ANUNCIO de 1 de diciembre de 2026, de la Dirección General de Patrimonio Natural, por el que se notifica la resolución del expediente ANI-CO-188/2025 y diez más.",
+   "summary": "a) Administración autonómica Consellería de Medio Ambiente y Cambio Climático",
+   "section": "a) Administración autonómica",
+   "subsection": "",
+   "department": "Consellería de Medio Ambiente y Cambio Climático",
+   "url": "https://www.xunta.gal/dog/Publicados/2026/20261216/AnuncioG0760-011226-0003_es.html",
+   "pdf_url": "",
+   "identifier": "https://www.xunta.gal/dog/Publicados/2026/20261216/AnuncioG0760-011226-0003_es.html",
+   "score": 10.6,
+   "topics": [
+    "biodiversidad",
+    "clima-energia",
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "patrimonio natural",
+     "field": "title",
+     "topic": "biodiversidad",
+     "weight": 2.5
+    },
+    {
+     "term": "cambio climatico",
+     "field": "summary",
+     "topic": "clima-energia",
+     "weight": 1.8
+    },
+    {
+     "term": "medio ambiente",
+     "field": "summary",
+     "topic": "general",
+     "weight": 1.5
+    },
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "cambio climatico",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-16T02:32:13Z"
+  },
+  {
+   "id": "dog-2c56e64a41f86e30",
+   "source": "dog",
+   "source_name": "Diario Oficial de Galicia",
+   "source_short": "DOG",
+   "region": "Galicia",
+   "scope": "autonomica",
+   "date": "2026-12-16",
+   "title": "ANUNCIO de 1 de diciembre de 2026, de la Dirección General de Patrimonio Natural, por el que se notifica la resolución del expediente ANI-LU-106/2025 y diez más.",
+   "summary": "a) Administración autonómica Consellería de Medio Ambiente y Cambio Climático",
+   "section": "a) Administración autonómica",
+   "subsection": "",
+   "department": "Consellería de Medio Ambiente y Cambio Climático",
+   "url": "https://www.xunta.gal/dog/Publicados/2026/20261216/AnuncioG0760-011226-0001_es.html",
+   "pdf_url": "",
+   "identifier": "https://www.xunta.gal/dog/Publicados/2026/20261216/AnuncioG0760-011226-0001_es.html",
+   "score": 10.6,
+   "topics": [
+    "biodiversidad",
+    "clima-energia",
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "patrimonio natural",
+     "field": "title",
+     "topic": "biodiversidad",
+     "weight": 2.5
+    },
+    {
+     "term": "cambio climatico",
+     "field": "summary",
+     "topic": "clima-energia",
+     "weight": 1.8
+    },
+    {
+     "term": "medio ambiente",
+     "field": "summary",
+     "topic": "general",
+     "weight": 1.5
+    },
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "cambio climatico",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-16T02:32:13Z"
+  },
+  {
+   "id": "boc-canarias-ed0542d5582897d5",
+   "source": "boc-canarias",
+   "source_name": "Boletín Oficial de Canarias",
+   "source_short": "BOC Canarias",
+   "region": "Canarias",
+   "scope": "autonomica",
+   "date": "2026-12-16",
+   "title": "Dirección General de Energía.- Resolución de 24 de noviembre de 2026, por la que se concede la autorización administrativa de la instalación eléctrica de alta tensión denominada “Ampliación de la subestación Playa Blanca a 132 kV”, en el término municipal de Yaiza, Lanzarote.- Expte. AT26/001.",
+   "summary": "III. Otras Resoluciones - Consejería de Transición Ecológica y Energía 4420 Dirección General de Energía.- Resolución de 24 de noviembre de 2026, por la que se concede la autorización administrativa de la instalación eléctrica de alta tensión denominada “Ampliación de la subestación Playa Blanca a 132 kV”, en el término municipal de Yaiza, Lanzarote.- Expte. AT26/001. CVE: BOC-A-2026-251-4420…",
+   "section": "III. Otras Resoluciones",
+   "subsection": "",
+   "department": "Consejería de Transición Ecológica y Energía",
+   "url": "https://www.gobiernodecanarias.org/boc/2026/251/017.html",
+   "pdf_url": "",
+   "identifier": "BOC-A-2026-251-4420",
+   "score": 4.7,
+   "topics": [
+    "clima-energia"
+   ],
+   "doc_types": [
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "transicion ecologica",
+     "field": "summary",
+     "topic": "clima-energia",
+     "weight": 1.5
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-16T02:32:13Z"
+  },
+  {
+   "id": "boc-canarias-96d3e7d1eb14be23",
+   "source": "boc-canarias",
+   "source_name": "Boletín Oficial de Canarias",
+   "source_short": "BOC Canarias",
+   "region": "Canarias",
+   "scope": "autonomica",
+   "date": "2026-12-16",
+   "title": "ORDEN conjunta de 11 de diciembre de 2026, por la que se modifica la Orden conjunta de 9 de abril de 2025, que aprueba la constitución y dotación de la Unidad Administrativa de carácter Provisional de la Consejería de Política Territorial, Cohesión Territorial y Aguas, así como la materialización del traspaso de la UAP Unidad de Proyectos de Agua anteriormente adscrita a la Consejería de Transición Ecológica y Energía.",
+   "summary": "III. Otras Resoluciones - Consejerías de Presidencia, Administraciones Públicas, Justicia y Seguridad y de Hacienda y Relaciones con la Unión Europea 4416 ORDEN conjunta de 11 de diciembre de 2026, por la que se modifica la Orden conjunta de 9 de abril de 2025, que aprueba la constitución y dotación de la Unidad Administrativa de carácter Provisional de la Consejería de Política Territorial,…",
+   "section": "III. Otras Resoluciones",
+   "subsection": "",
+   "department": "Consejerías de Presidencia, Administraciones Públicas, Justicia y Seguridad y de Hacienda y Relaciones con la Unión Europea",
+   "url": "https://www.gobiernodecanarias.org/boc/2026/251/013.html",
+   "pdf_url": "",
+   "identifier": "BOC-A-2026-251-4416",
+   "score": 4.0,
+   "topics": [
+    "clima-energia"
+   ],
+   "doc_types": [
+    "normativa"
+   ],
+   "matches": [
+    {
+     "term": "transicion ecologica",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 2.5
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "summary",
+     "topic": "clima-energia",
+     "weight": 1.5
+    }
+   ],
+   "first_seen": "2026-12-16T02:32:13Z"
+  },
+  {
+   "id": "dog-67b6e08de1dd66a8",
+   "source": "dog",
+   "source_name": "Diario Oficial de Galicia",
+   "source_short": "DOG",
+   "region": "Galicia",
+   "scope": "autonomica",
+   "date": "2026-12-16",
+   "title": "RESOLUCIÓN de 11 de noviembre de 2026, conjunta de la Agencia para la Modernización Tecnológica de Galicia y de Augas de Galicia, por la que se declaran actuaciones administrativas automatizadas en el ámbito del Registro de Aguas de la Demarcación Hidrográfica de Galicia Costa.",
+   "summary": "III. Otras disposiciones Agencia para la Modernización Tecnológica de Galicia",
+   "section": "III. Otras disposiciones",
+   "subsection": "",
+   "department": "Agencia para la Modernización Tecnológica de Galicia",
+   "url": "https://www.xunta.gal/dog/Publicados/2026/20261216/AnuncioG0177-091226-0002_es.html",
+   "pdf_url": "",
+   "identifier": "https://www.xunta.gal/dog/Publicados/2026/20261216/AnuncioG0177-091226-0002_es.html",
+   "score": 3.0,
+   "topics": [
+    "agua"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "demarcacion hidrografica",
+     "field": "title",
+     "topic": "agua",
+     "weight": 3.0
+    }
+   ],
+   "first_seen": "2026-12-16T02:32:13Z"
+  }
+ ]
+}

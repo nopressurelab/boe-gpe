@@ -1,7 +1,7 @@
 {
  "date": "2026-12-14",
- "generated_at": "2026-12-15T02:27:59Z",
- "count": 34,
+ "generated_at": "2026-12-16T02:32:24Z",
+ "count": 41,
  "items": [
   {
    "id": "boe-afad263e4bb5fe0f",
@@ -1024,6 +1024,231 @@
    "first_seen": "2026-12-15T02:27:43Z"
   },
   {
+   "id": "bocyl-6cfa95ffa00faf6a",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-14",
+   "title": "ORDEN MAE/1367/2026, de 9 de diciembre, por la que se aprueba la clasificación de las vías pecuarias del término municipal de Ceinos de Campos (Valladolid).",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/14/html/BOCYL-D-14122026-239-30.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/14/pdf/BOCYL-D-14122026-239-30.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/14/pdf/BOCYL-D-14122026-239-30.pdf",
+   "score": 5.7,
+   "topics": [
+    "montes-incendios"
+   ],
+   "doc_types": [
+    "normativa"
+   ],
+   "matches": [
+    {
+     "term": "vias pecuarias",
+     "field": "title",
+     "topic": "montes-incendios",
+     "weight": 2.5
+    },
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-16T02:32:13Z"
+  },
+  {
+   "id": "bocyl-e85f86d69e2332d8",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-14",
+   "title": "ORDEN MAE/1370/2026, de 9 de diciembre, por la que se aprueba la clasificación de las vías pecuarias del término municipal de Piñel de Abajo (Valladolid).",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/14/html/BOCYL-D-14122026-239-33.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/14/pdf/BOCYL-D-14122026-239-33.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/14/pdf/BOCYL-D-14122026-239-33.pdf",
+   "score": 5.7,
+   "topics": [
+    "montes-incendios"
+   ],
+   "doc_types": [
+    "normativa"
+   ],
+   "matches": [
+    {
+     "term": "vias pecuarias",
+     "field": "title",
+     "topic": "montes-incendios",
+     "weight": 2.5
+    },
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-16T02:32:13Z"
+  },
+  {
+   "id": "bocyl-fffd9256a34e2d63",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-14",
+   "title": "INFORMACIÓN pública relativa al expediente de modificación de trazado de la vía pecuaria «Colada de El Hornillo y Arenal» en su tránsito por la parcela 375 del polígono 15, en el término municipal de Arenas de San Pedro (Ávila). Expte.: MOD-AV-2001-2026.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "E. ANUNCIOS",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/14/html/BOCYL-D-14122026-239-37.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/14/pdf/BOCYL-D-14122026-239-37.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/14/pdf/BOCYL-D-14122026-239-37.pdf",
+   "score": 5.7,
+   "topics": [
+    "montes-incendios"
+   ],
+   "doc_types": [
+    "consulta-publica"
+   ],
+   "matches": [
+    {
+     "term": "via pecuaria",
+     "field": "title",
+     "topic": "montes-incendios",
+     "weight": 2.5
+    },
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-16T02:32:13Z"
+  },
+  {
+   "id": "bocyl-41e58b8352e41ff4",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-14",
+   "title": "ORDEN MAE/1368/2026, de 9 de diciembre, por la que se aprueba la clasificación de las vías pecuarias del término municipal de Villafranca de Duero (Valladolid).",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/14/html/BOCYL-D-14122026-239-31.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/14/pdf/BOCYL-D-14122026-239-31.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/14/pdf/BOCYL-D-14122026-239-31.pdf",
+   "score": 5.7,
+   "topics": [
+    "montes-incendios"
+   ],
+   "doc_types": [
+    "normativa"
+   ],
+   "matches": [
+    {
+     "term": "vias pecuarias",
+     "field": "title",
+     "topic": "montes-incendios",
+     "weight": 2.5
+    },
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-16T02:32:13Z"
+  },
+  {
+   "id": "bocyl-0f10badffa16cc2f",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-14",
+   "title": "ORDEN MAE/1369/2026, de 9 de diciembre, por la que se aprueba la clasificación de las vías pecuarias del término municipal de Villalar de los Comuneros (Valladolid).",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/14/html/BOCYL-D-14122026-239-32.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/14/pdf/BOCYL-D-14122026-239-32.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/14/pdf/BOCYL-D-14122026-239-32.pdf",
+   "score": 5.7,
+   "topics": [
+    "montes-incendios"
+   ],
+   "doc_types": [
+    "normativa"
+   ],
+   "matches": [
+    {
+     "term": "vias pecuarias",
+     "field": "title",
+     "topic": "montes-incendios",
+     "weight": 2.5
+    },
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-16T02:32:13Z"
+  },
+  {
    "id": "boe-877899bf5c00afd1",
    "source": "boe",
    "source_name": "Boletín Oficial del Estado",
@@ -1405,6 +1630,88 @@
     }
    ],
    "first_seen": "2026-12-15T02:27:43Z"
+  },
+  {
+   "id": "bocyl-1424661e9b43e58d",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-14",
+   "title": "RESOLUCIÓN de 2 de diciembre de 2026, del Servicio Territorial de Industria, Comercio y Economía de Burgos, por la que se otorga autorización administrativa previa y autorización administrativa de construcción a la instalación de almacenamiento de energía eléctrica denominada «BESS Ambélica» de 4,35 MW de potencia de almacenamiento, como hibridación de la planta solar fotovoltaica existente denominada «PFV Ambélica» de 4,48 MW de potencia, en el término municipal de Melgar de Fernamental (Burgos). Expte.: FVH701.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/14/html/BOCYL-D-14122026-239-34.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/14/pdf/BOCYL-D-14122026-239-34.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/14/pdf/BOCYL-D-14122026-239-34.pdf",
+   "score": 5.2,
+   "topics": [
+    "clima-energia"
+   ],
+   "doc_types": [
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "fotovoltaica",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 2.0
+    },
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-16T02:32:13Z"
+  },
+  {
+   "id": "bocyl-cb40b37984c62370",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-14",
+   "title": "RESOLUCIÓN de 30 de noviembre de 2026, del Servicio Territorial de Industria, Comercio y Economía de Valladolid, dictada por delegación, por la que se concede la autorización administrativa previa y autorización administrativa de construcción de proyecto de ejecución de una instalación de distribución eléctrica, en el término municipal de Valladolid. Expte.: AT-51816.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/14/html/BOCYL-D-14122026-239-35.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/14/pdf/BOCYL-D-14122026-239-35.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/14/pdf/BOCYL-D-14122026-239-35.pdf",
+   "score": 3.2,
+   "topics": [],
+   "doc_types": [
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-16T02:32:13Z"
   },
   {
    "id": "boe-9630b2284c8749a3",
