@@ -1,7 +1,7 @@
 {
  "date": "2026-12-16",
- "generated_at": "2026-12-16T17:29:31Z",
- "count": 29,
+ "generated_at": "2026-12-17T13:39:03Z",
+ "count": 30,
  "items": [
   {
    "id": "boe-381352dac0b3398e",
@@ -1063,6 +1063,46 @@
     }
    ],
    "first_seen": "2026-12-16T02:32:13Z"
+  },
+  {
+   "id": "bocyl-187ea4507f99825c",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-16",
+   "title": "ORDEN AGR/1407/2026, de 4 de diciembre, por la que se modifica la Orden de 28 de febrero de 2008, de la Consejería de Medio Ambiente, por la que se concede autorización ambiental para la explotación porcina ubicada en el término municipal de Samboal (Segovia), titularidad de «Sancho del Río Agropecuaria, S.L.», como consecuencia de la revisión de oficio para su adaptación a las mejores técnicas disponibles (MTD) respecto a la cría intensiva de cerdos, y de la modificación no sustancial n.º 5 (MNS 5). Exptes.: 061-21-ROSG y 035-22-MNSSG.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "url": "http://bocyl.jcyl.es/html/2026/12/16/html/BOCYL-D-16122026-241-20.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/16/pdf/BOCYL-D-16122026-241-20.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/16/pdf/BOCYL-D-16122026-241-20.pdf",
+   "score": 4.0,
+   "topics": [
+    "general"
+   ],
+   "doc_types": [
+    "normativa",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "title",
+     "topic": "general",
+     "weight": 2.5
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    }
+   ],
+   "first_seen": "2026-12-17T13:38:46Z"
   },
   {
    "id": "dog-67b6e08de1dd66a8",
