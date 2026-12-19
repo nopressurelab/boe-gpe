@@ -1,0 +1,156 @@
+{
+ "date": "2026-12-19",
+ "generated_at": "2026-12-19T12:39:22Z",
+ "count": 3,
+ "items": [
+  {
+   "id": "boe-f5329c7fc53178f0",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-19",
+   "title": "Resolución de 3 de diciembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se formula informe de impacto ambiental del proyecto «Módulos de almacenamiento de energía \"BESS El Salt\" y \"BESS Helicón\", y parte de su infraestructura de evacuación, en la provincia de Castellón».",
+   "summary": "",
+   "section": "III. Otras disposiciones",
+   "subsection": "Impacto ambiental",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26649",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/19/pdfs/BOE-A-2026-26649.pdf",
+   "identifier": "BOE-A-2026-26649",
+   "score": 9.85,
+   "topics": [
+    "evaluacion-ambiental",
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "informe de impacto ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "evaluacion ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 2.5
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    },
+    {
+     "term": "ambiental",
+     "field": "subsection",
+     "topic": "general",
+     "weight": 0.45
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-19T12:39:09Z"
+  },
+  {
+   "id": "boe-eeea0c305caa86d0",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-19",
+   "title": "Resolución de 3 de diciembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se formula informe de impacto ambiental del proyecto «Nueva línea subterránea de media tensión 20 KV múltiple circuito de las líneas Raal-Beniel-Aparecida a CS Raiguero, en las provincias de Alicante y Murcia».",
+   "summary": "",
+   "section": "III. Otras disposiciones",
+   "subsection": "Impacto ambiental",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26650",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/19/pdfs/BOE-A-2026-26650.pdf",
+   "identifier": "BOE-A-2026-26650",
+   "score": 9.85,
+   "topics": [
+    "evaluacion-ambiental",
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "informe de impacto ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "evaluacion ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 2.5
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    },
+    {
+     "term": "ambiental",
+     "field": "subsection",
+     "topic": "general",
+     "weight": 0.45
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-19T12:39:09Z"
+  },
+  {
+   "id": "boe-d46fac20236ca861",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-19",
+   "title": "Resolución de 10 de diciembre de 2026, de la Presidencia de la Confederación Hidrográfica del Júcar, O. A., por la que se publica el Convenio con el Ayuntamiento de Benagéber, para la elaboración de material científico-divulgativo de caracterización de los municipios afectados por procesos de inundación en el ámbito territorial de la Confederación Hidrográfica del Júcar.",
+   "summary": "",
+   "section": "III. Otras disposiciones",
+   "subsection": "Convenios",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26648",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/19/pdfs/BOE-A-2026-26648.pdf",
+   "identifier": "BOE-A-2026-26648",
+   "score": 5.4,
+   "topics": [
+    "agua"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "confederacion hidrografica",
+     "field": "title",
+     "topic": "agua",
+     "weight": 3.0
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-19T12:39:09Z"
+  }
+ ]
+}
