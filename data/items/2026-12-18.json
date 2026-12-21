@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
- "generated_at": "2026-12-20T12:45:33Z",
- "count": 61,
+ "generated_at": "2026-12-21T15:58:04Z",
+ "count": 65,
  "items": [
   {
    "id": "dog-1316fc9affefde18",
@@ -1560,6 +1560,58 @@
    "first_seen": "2026-12-18T13:12:25Z"
   },
   {
+   "id": "bocyl-ebdb4785f553d691",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-18",
+   "title": "ANUNCIO del Servicio Territorial de Industria, Comercio y Economía de Valladolid, relativo al proyecto de explotación, plan de restauración y estudio de impacto ambiental de la concesión de explotación derivada de permiso de investigación para recursos de la sección C), caliza ornamental, denominada «Chacho 5» n.º 341-10, sobre diez cuadrículas mineras, en los términos municipales de Campaspero y Fompedraza (Valladolid).",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "E. ANUNCIOS",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/18/html/BOCYL-D-18122026-243-30.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/18/pdf/BOCYL-D-18122026-243-30.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/18/pdf/BOCYL-D-18122026-243-30.pdf",
+   "score": 7.7,
+   "topics": [
+    "evaluacion-ambiental",
+    "general"
+   ],
+   "doc_types": [
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "estudio de impacto ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    },
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-21T15:57:48Z"
+  },
+  {
    "id": "doe-261d8a2e000e3a98",
    "source": "doe",
    "source_name": "Diario Oficial de Extremadura",
@@ -2546,6 +2598,117 @@
     }
    ],
    "first_seen": "2026-12-18T13:12:25Z"
+  },
+  {
+   "id": "bocyl-648f464fc3ec9766",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-18",
+   "title": "INFORMACIÓN pública relativa a la autorización de uso privativo de terrenos del monte de utilidad pública n.º 211, en el término municipal de Puebla de Sanabria (Zamora). Expte.: 2026_10_UP_MUP211_STI.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "E. ANUNCIOS",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/18/html/BOCYL-D-18122026-243-27.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/18/pdf/BOCYL-D-18122026-243-27.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/18/pdf/BOCYL-D-18122026-243-27.pdf",
+   "score": 3.2,
+   "topics": [],
+   "doc_types": [
+    "consulta-publica",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-21T15:57:48Z"
+  },
+  {
+   "id": "bocyl-f3ef76caedfe2100",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-18",
+   "title": "RESOLUCIÓN de 2 de diciembre de 2026, del Servicio Territorial de Industria, Comercio y Economía de Soria, por la que se convoca el levantamiento de actas previas a la ocupación de las fincas afectadas por la construcción de la «Línea eléctrica a 132 kV, doble circuito, E/S en ST Zuzones de L/132 kV Aranda de Duero - Burgo de Osma SC», cuyo trazado discurre por las provincias de Burgos y Soria, titularidad de «i-DE Redes Eléctricas Inteligentes, S.A.U.». Expte.: IE/AT/94-2024.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "E. ANUNCIOS",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/18/html/BOCYL-D-18122026-243-29.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/18/pdf/BOCYL-D-18122026-243-29.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/18/pdf/BOCYL-D-18122026-243-29.pdf",
+   "score": 3.2,
+   "topics": [],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-21T15:57:48Z"
+  },
+  {
+   "id": "bocyl-bc2bcf8f6d425b10",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-18",
+   "title": "INFORMACIÓN pública relativa a la autorización de uso privativo de terrenos del monte de utilidad pública n.º 157, en el término municipal de Manzanal de Arriba (Zamora). Expte.: 2026_11_UP_MUP157_STI.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "E. ANUNCIOS",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/18/html/BOCYL-D-18122026-243-28.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/18/pdf/BOCYL-D-18122026-243-28.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/18/pdf/BOCYL-D-18122026-243-28.pdf",
+   "score": 3.2,
+   "topics": [],
+   "doc_types": [
+    "consulta-publica",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-21T15:57:48Z"
   },
   {
    "id": "boe-4423e61fd2492ee4",
