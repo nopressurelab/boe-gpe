@@ -1,7 +1,7 @@
 {
  "date": "2026-12-23",
- "generated_at": "2026-12-23T14:12:44Z",
- "count": 46,
+ "generated_at": "2026-12-24T14:14:43Z",
+ "count": 58,
  "items": [
   {
    "id": "dog-fc1ce591cc5661b7",
@@ -2030,6 +2030,161 @@
    "first_seen": "2026-12-23T14:12:30Z"
   },
   {
+   "id": "bocyl-d85a8d158f60a9b1",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-23",
+   "title": "RESOLUCIÓN de 17 de diciembre de 2026, de la Delegación Territorial de Salamanca, por la que se dicta el informe de impacto ambiental del proyecto de ocho plantas de almacenamiento energético, mediante baterías (BESS) integradas en el denominado «Clúster SET Stvlrino» con conexión a la SET «Villarino» por una línea subterránea de 45 kV, en el término municipal de Villarino de los Aires (Salamanca), promovido por «Grupo Savanna Power Solar, S.U.L.». Expte.: EIAS/2026/SA/007.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE AGRICULTURA, GANADERÍA,MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "url": "http://bocyl.jcyl.es/html/2026/12/23/html/BOCYL-D-23122026-246-5.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/23/pdf/BOCYL-D-23122026-246-5.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/23/pdf/BOCYL-D-23122026-246-5.pdf",
+   "score": 4.5,
+   "topics": [
+    "evaluacion-ambiental",
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "informe de impacto ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    }
+   ],
+   "first_seen": "2026-12-24T14:14:30Z"
+  },
+  {
+   "id": "bocyl-6c884c997234ed76",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-23",
+   "title": "INFORMACIÓN pública relativa a la solicitud de autorización ambiental y al estudio de impacto ambiental del proyecto de una planta de biometanización, en el término municipal de Valencia de Don Juan (León), promovido por «SPV BGR III, S.L.». Expte.: 067-25-AALE.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "E. ANUNCIOS",
+   "department": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "url": "http://bocyl.jcyl.es/html/2026/12/23/html/BOCYL-D-23122026-246-16.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/23/pdf/BOCYL-D-23122026-246-16.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/23/pdf/BOCYL-D-23122026-246-16.pdf",
+   "score": 4.5,
+   "topics": [
+    "evaluacion-ambiental",
+    "general"
+   ],
+   "doc_types": [
+    "consulta-publica",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "estudio de impacto ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    }
+   ],
+   "first_seen": "2026-12-24T14:14:30Z"
+  },
+  {
+   "id": "bocyl-71569e2768d83c9b",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-23",
+   "title": "RESOLUCIÓN de 17 de diciembre de 2026, de la Delegación Territorial de Salamanca, por la que se dicta el informe de impacto ambiental del proyecto de construcción de una balsa de almacenamiento de agua para uso ganadero y apoyo a la extinción de incendios, en el término municipal de Robleda (Salamanca), promovido por la Consejería de Agricultura, Ganadería, Medio Rural y Política Ambiental. Expte.: EIAS/2025/SA/035.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE AGRICULTURA, GANADERÍA,MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "url": "http://bocyl.jcyl.es/html/2026/12/23/html/BOCYL-D-23122026-246-4.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/23/pdf/BOCYL-D-23122026-246-4.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/23/pdf/BOCYL-D-23122026-246-4.pdf",
+   "score": 4.5,
+   "topics": [
+    "evaluacion-ambiental",
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "informe de impacto ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    }
+   ],
+   "first_seen": "2026-12-24T14:14:30Z"
+  },
+  {
+   "id": "bocyl-061203c606411111",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-23",
+   "title": "RESOLUCIÓN de 17 de diciembre de 2026, de la Delegación Territorial de Salamanca, por la que se dicta el informe de impacto ambiental del proyecto de transformación de secano en regadío (20 ha), en el término municipal de Aldeatejada (Salamanca), promovido por «Edificio España, S.L.U.». Expte.: EIAS/2026/SA/013.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE AGRICULTURA, GANADERÍA,MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "url": "http://bocyl.jcyl.es/html/2026/12/23/html/BOCYL-D-23122026-246-6.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/23/pdf/BOCYL-D-23122026-246-6.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/23/pdf/BOCYL-D-23122026-246-6.pdf",
+   "score": 4.5,
+   "topics": [
+    "evaluacion-ambiental",
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "informe de impacto ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    }
+   ],
+   "first_seen": "2026-12-24T14:14:30Z"
+  },
+  {
    "id": "boc-canarias-407c2560ef0caedc",
    "source": "boc-canarias",
    "source_name": "Boletín Oficial de Canarias",
@@ -2106,6 +2261,288 @@
     }
    ],
    "first_seen": "2026-12-23T14:12:30Z"
+  },
+  {
+   "id": "bocyl-78adf3be857575ae",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-23",
+   "title": "RESOLUCIÓN de 2 de diciembre de 2026, del Servicio Territorial de Industria, Comercio y Economía de Soria, por la que se convoca al levantamiento de las actas previas a la ocupación de las fincas afectadas por el proyecto de modificación de la L.A.A.T. a 13,2 kV «02-Almarza» de la S.T. «Soria» (3027), entre los apoyos n.º 9 y n.º 14, en el término municipal de Soria, titularidad de «i-DE Redes Eléctricas Inteligentes, S.A.U.». Expte.: IE/AT/23-2023.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "E. ANUNCIOS",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/23/html/BOCYL-D-23122026-246-14.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/23/pdf/BOCYL-D-23122026-246-14.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/23/pdf/BOCYL-D-23122026-246-14.pdf",
+   "score": 3.2,
+   "topics": [],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-24T14:14:30Z"
+  },
+  {
+   "id": "bocyl-502a46f0b3452585",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-23",
+   "title": "RESOLUCIÓN de 4 de diciembre de 2026, del Servicio Territorial de Industria, Comercio y Economía de Valladolid, dictada por delegación, por la que se concede la autorización administrativa previa y autorización administrativa de construcción del proyecto de ejecución de una instalación de distribución eléctrica, en el término municipal de Valladolid. Expte.: AT-51826.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/23/html/BOCYL-D-23122026-246-3.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/23/pdf/BOCYL-D-23122026-246-3.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/23/pdf/BOCYL-D-23122026-246-3.pdf",
+   "score": 3.2,
+   "topics": [],
+   "doc_types": [
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-24T14:14:30Z"
+  },
+  {
+   "id": "bocyl-db8a3b65480f212c",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-23",
+   "title": "RESOLUCIÓN de 2 de diciembre de 2026, del Servicio Territorial de Industria, Comercio y Economía de Soria, por la que se convoca al levantamiento de las actas previas a la ocupación de las fincas afectadas por el proyecto de enlace de la L.A.A.T. «45-Paones» a 13,2 kV con la L.A.A.T. «46-Berlanga» a 13,2 kV de la S.T.R. «Berlanga» (4789), en el término municipal de Berlanga de Duero (Soria), titularidad de «i-DE Redes Eléctricas Inteligentes, S.A.U.». Expte.: IE/AT/57-2021.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "E. ANUNCIOS",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/23/html/BOCYL-D-23122026-246-10.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/23/pdf/BOCYL-D-23122026-246-10.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/23/pdf/BOCYL-D-23122026-246-10.pdf",
+   "score": 3.2,
+   "topics": [],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-24T14:14:30Z"
+  },
+  {
+   "id": "bocyl-2bfc4709c240f019",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-23",
+   "title": "RESOLUCIÓN de 2 de diciembre de 2026, del Servicio Territorial de Industria, Comercio y Economía de Soria, por la que se convoca al levantamiento de las actas previas a la ocupación de las fincas afectadas por el proyecto de reforma de L.A.M.T. 13,2 kV «Herrera» (STR «San Leonardo Yag»), entre los apoyos n.º 15497 y n.º 27498 incluyendo sus derivaciones, en los términos municipales de San Leonardo de Yagüe, Casarejos, Herrera de Soria, Vadillo y Talveila (Soria), titularidad de «i-DE Redes Eléctricas Inteligentes, S.A.U.». Expte.: IE/AT/32-2022.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "E. ANUNCIOS",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/23/html/BOCYL-D-23122026-246-12.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/23/pdf/BOCYL-D-23122026-246-12.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/23/pdf/BOCYL-D-23122026-246-12.pdf",
+   "score": 3.2,
+   "topics": [],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-24T14:14:30Z"
+  },
+  {
+   "id": "bocyl-6a4271cc34ccf70e",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-23",
+   "title": "RESOLUCIÓN de 2 de diciembre de 2026, del Servicio Territorial de Industria, Comercio y Economía de Soria, por la que se convoca al levantamiento de las actas previas a la ocupación de las fincas afectadas por el proyecto de sustitución de C.T. «Liceras» (100622440), modificación de la L.A.A.T. «38-Soto» de la S.T.R. «San Esteban de Gormaz» (4787) para alimentación en subterráneo del nuevo C.T.S. y enlace con la R.B.T. existente, en el término municipal de Liceras (Soria), titularidad de «i-DE Redes Eléctricas Inteligentes, S.A.U.». Expte.: IE/AT/56-2022.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "E. ANUNCIOS",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/23/html/BOCYL-D-23122026-246-13.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/23/pdf/BOCYL-D-23122026-246-13.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/23/pdf/BOCYL-D-23122026-246-13.pdf",
+   "score": 3.2,
+   "topics": [],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-24T14:14:30Z"
+  },
+  {
+   "id": "bocyl-cdfdbed8c85344e1",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-23",
+   "title": "RESOLUCIÓN de 2 de diciembre de 2026, del Servicio Territorial de Industria, Comercio y Economía de Soria, por la que se convoca al levantamiento de las actas previas a la ocupación de las fincas afectadas por el proyecto de renovación y adecuación de apoyos de la L.A.A.T. «45-Paones» a 13,2 kV de la S.T.R. «Berlanga» (4789), derivación a C.T. «Torrevicente» (100624230), en el término municipal de Retortillo de Soria (Soria), titularidad de «i-DE Redes Eléctricas Inteligentes, S.A.U.». Expte.: IE/AT/80-2020.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "E. ANUNCIOS",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/23/html/BOCYL-D-23122026-246-8.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/23/pdf/BOCYL-D-23122026-246-8.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/23/pdf/BOCYL-D-23122026-246-8.pdf",
+   "score": 3.2,
+   "topics": [],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-24T14:14:30Z"
+  },
+  {
+   "id": "bocyl-6143fc59bbf31409",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-23",
+   "title": "RESOLUCIÓN de 2 de diciembre de 2026, del Servicio Territorial de Industria, Comercio y Economía de Soria, por la que se convoca al levantamiento de las actas previas a la ocupación de las fincas afectadas por el proyecto de renovación y adecuación de apoyos de un tramo de la L.A.A.T. «45-Paones» a 13,2 kV de la S.T.R. «Berlanga» (4789), entre los apoyos existentes n.º 594 y n.º 17927, en el término municipal de Retortillo de Soria (Soria), titularidad de «i-DE Redes Eléctricas Inteligentes, S.A.U.». Expte.: IE/AT/6-2021.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "E. ANUNCIOS",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/23/html/BOCYL-D-23122026-246-9.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/23/pdf/BOCYL-D-23122026-246-9.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/23/pdf/BOCYL-D-23122026-246-9.pdf",
+   "score": 3.2,
+   "topics": [],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-24T14:14:30Z"
+  },
+  {
+   "id": "bocyl-c4fb6d15df51cf25",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-23",
+   "title": "RESOLUCIÓN de 2 de diciembre de 2026, del Servicio Territorial de Industria, Comercio y Economía de Soria, por la que se convoca al levantamiento de las actas previas a la ocupación de las fincas afectadas por el proyecto para la renovación de la L.A.A.T. «66-Urbana» a 13,2 kV de la STR «Covaleda» (4792), en el término municipal de Covaleda (Soria), titularidad de «i-DE Redes Eléctricas Inteligentes, S.A.U.». Expte.: IE/AT/63-2021.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "E. ANUNCIOS",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/23/html/BOCYL-D-23122026-246-11.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/23/pdf/BOCYL-D-23122026-246-11.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/23/pdf/BOCYL-D-23122026-246-11.pdf",
+   "score": 3.2,
+   "topics": [],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-24T14:14:30Z"
   },
   {
    "id": "doe-09ca02d19ab61e2a",
