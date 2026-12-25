@@ -1,7 +1,7 @@
 {
  "date": "2026-12-24",
- "generated_at": "2026-12-24T14:14:43Z",
- "count": 73,
+ "generated_at": "2026-12-25T14:11:45Z",
+ "count": 75,
  "items": [
   {
    "id": "dog-9eb797a72bd978ab",
@@ -2415,6 +2415,52 @@
    "first_seen": "2026-12-24T14:14:30Z"
   },
   {
+   "id": "bocyl-8a8945622cc78d51",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-24",
+   "title": "INFORMACIÓN pública relativa a la solicitud de autorización de uso provisional de suelo urbanizable, residencial sector UBZ-5, parcela con referencia catastral 000802000TL83E0001YR, para la regularización de la reforma de una instalación eléctrica existente mediante instalación fotovoltaica de autoconsumo, en el término municipal de Pelabravo (Salamanca). Expte.: 1039/2026.",
+   "summary": "",
+   "section": "III. ADMINISTRACIÓN LOCAL",
+   "subsection": "C. ANUNCIOS",
+   "department": "AYUNTAMIENTO DE PELABRAVO (SALAMANCA)",
+   "url": "http://bocyl.jcyl.es/html/2026/12/24/html/BOCYL-D-24122026-247-28.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/24/pdf/BOCYL-D-24122026-247-28.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/24/pdf/BOCYL-D-24122026-247-28.pdf",
+   "score": 6.5,
+   "topics": [
+    "clima-energia"
+   ],
+   "doc_types": [
+    "consulta-publica",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "instalacion fotovoltaica",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 2.5
+    },
+    {
+     "term": "fotovoltaica",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 2.0
+    },
+    {
+     "term": "autoconsumo",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 2.0
+    }
+   ],
+   "first_seen": "2026-12-25T14:11:29Z"
+  },
+  {
    "id": "boe-4bcb4dfa5505aa09",
    "source": "boe",
    "source_name": "Boletín Oficial del Estado",
@@ -2961,6 +3007,44 @@
     }
    ],
    "first_seen": "2026-12-24T14:14:30Z"
+  },
+  {
+   "id": "bocyl-ea7a109ce2d7b158",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-24",
+   "title": "RESOLUCIÓN de 15 de diciembre de 2026, de la Delegación Territorial de León, relativa a la corrección de errores de la Resolución de 30 de noviembre de 2026, por la que se dicta el informe de impacto ambiental del proyecto de una planta de tratamiento de reutilización de asfalto recuperado, en el término municipal de Villamañán (León). Expte.: IA 57/2025-EIAS/2025/LE/045.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "url": "http://bocyl.jcyl.es/html/2026/12/24/html/BOCYL-D-24122026-247-15.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/24/pdf/BOCYL-D-24122026-247-15.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/24/pdf/BOCYL-D-24122026-247-15.pdf",
+   "score": 4.5,
+   "topics": [
+    "evaluacion-ambiental",
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "informe de impacto ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    }
+   ],
+   "first_seen": "2026-12-25T14:11:29Z"
   },
   {
    "id": "doe-27199bc2d73af987",
