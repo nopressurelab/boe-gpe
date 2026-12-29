@@ -1,7 +1,7 @@
 {
  "date": "2026-12-28",
- "generated_at": "2026-12-28T17:07:28Z",
- "count": 38,
+ "generated_at": "2026-12-29T15:20:26Z",
+ "count": 58,
  "items": [
   {
    "id": "dog-7d27979ce307099b",
@@ -1149,6 +1149,53 @@
    "first_seen": "2026-12-28T17:07:14Z"
   },
   {
+   "id": "bocyl-fb0cda8f564e0d70",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-28",
+   "title": "RESOLUCIÓN de 18 de diciembre de 2026, de la Delegación Territorial de Valladolid, por la que se hace público el informe de impacto ambiental del proyecto de modificación de la autorización de una instalación de tratamiento de residuos no peligroso, en el término municipal de Olmedo (Valladolid), promovido por «Makroplas, S.L.». Expte.: EIAS/2026/VA/013.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "url": "http://bocyl.jcyl.es/html/2026/12/28/html/BOCYL-D-28122026-248-30.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-30.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-30.pdf",
+   "score": 7.0,
+   "topics": [
+    "residuos",
+    "evaluacion-ambiental",
+    "general"
+   ],
+   "doc_types": [
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "residuos",
+     "field": "title",
+     "topic": "residuos",
+     "weight": 2.5
+    },
+    {
+     "term": "informe de impacto ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    }
+   ],
+   "first_seen": "2026-12-29T15:20:11Z"
+  },
+  {
    "id": "boe-4ba3e2e46f891d54",
    "source": "boe",
    "source_name": "Boletín Oficial del Estado",
@@ -1245,6 +1292,51 @@
     }
    ],
    "first_seen": "2026-12-28T17:07:14Z"
+  },
+  {
+   "id": "bocyl-4bc3c2a02fb6adcc",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-28",
+   "title": "INFORMACIÓN pública relativa a la ocupación de la vía pecuaria «Vereda de Castro», situada en el término municipal de Cobreros (Zamora). Expte.: 2026_02_VVPP_ST 1ª.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "E. ANUNCIOS",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/28/html/BOCYL-D-28122026-248-38.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-38.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-38.pdf",
+   "score": 5.7,
+   "topics": [
+    "montes-incendios"
+   ],
+   "doc_types": [
+    "consulta-publica"
+   ],
+   "matches": [
+    {
+     "term": "via pecuaria",
+     "field": "title",
+     "topic": "montes-incendios",
+     "weight": 2.5
+    },
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-29T15:20:11Z"
   },
   {
    "id": "boe-50a838cd471d974b",
@@ -1405,6 +1497,44 @@
    "first_seen": "2026-12-28T17:07:14Z"
   },
   {
+   "id": "bocyl-2313b5d53116165e",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-28",
+   "title": "ANUNCIO de la Diputación Provincial de Palencia, relativo al Acuerdo de 26 de noviembre de 2026, de aceptación y formalización en convenio de la delegación, a favor de la Diputación, de las facultades de recaudación en periodo ejecutivo, en vía de apremio, de determinados recursos de derecho público del Consorcio para la Gestión Medioambiental y Tratamiento de Residuos Sólidos Urbanos de la provincia de Palencia.",
+   "summary": "",
+   "section": "III. ADMINISTRACIÓN LOCAL",
+   "subsection": "C. ANUNCIOS",
+   "department": "DIPUTACIÓN PROVINCIAL DE PALENCIA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/28/html/BOCYL-D-28122026-248-48.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-48.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-48.pdf",
+   "score": 5.0,
+   "topics": [
+    "residuos",
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "residuos",
+     "field": "title",
+     "topic": "residuos",
+     "weight": 2.5
+    },
+    {
+     "term": "medioambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 2.5
+    }
+   ],
+   "first_seen": "2026-12-29T15:20:11Z"
+  },
+  {
    "id": "dog-30ad292f9aa9922a",
    "source": "dog",
    "source_name": "Diario Oficial de Galicia",
@@ -1443,6 +1573,322 @@
     }
    ],
    "first_seen": "2026-12-28T17:07:14Z"
+  },
+  {
+   "id": "bocyl-58cb8fe0e92eb17c",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-28",
+   "title": "RESOLUCIÓN de 18 de diciembre de 2026, de la Delegación Territorial de Valladolid, por la que se hace público el informe de impacto ambiental del proyecto de modificación de la instalación de reciclado de plástico (obtención de granza), en el término municipal de Medina del Campo (Valladolid), promovido por «ABN Pipe Systems, S.L.U.». Expte.: EIAS/2026/VA/095.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "url": "http://bocyl.jcyl.es/html/2026/12/28/html/BOCYL-D-28122026-248-32.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-32.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-32.pdf",
+   "score": 4.5,
+   "topics": [
+    "evaluacion-ambiental",
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "informe de impacto ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    }
+   ],
+   "first_seen": "2026-12-29T15:20:11Z"
+  },
+  {
+   "id": "bocyl-becfe9016512d00a",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-28",
+   "title": "ANUNCIO de la Dirección General de Política Agraria Comunitaria, por el que se da publicidad a la relación de beneficiarios incluidos en la Resolución de 10 de diciembre de 2026, por la que se acuerda la concesión de los pagos directos correspondientes a la solicitud única del año 2025, en el marco de las intervenciones incluidas en el Plan Estratégico de la Política Agraria Común (PEPAC) del Reino de España 2023-2027 financiadas con cargo al Fondo FEAGA de la Unión Europea, en lo que respecta al pago de la ayuda básica a la renta para la sostenibilidad, la ayuda redistributiva complementaria a la renta para la sostenibilidad, la ayuda complementaria a la renta para jóvenes agricultores y agricultoras, de los regímenes en favor del clima y el medio ambiente (ecorregímenes), así como de los pagos directos asociados, convocados por la Orden de 27 de enero de 2025, de la Consejería de Agricultura, Ganadería y Desarrollo Rural, con BDNS 810706.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "C. SUBVENCIONES",
+   "department": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "url": "http://bocyl.jcyl.es/html/2026/12/28/html/BOCYL-D-28122026-248-9.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-9.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-9.pdf",
+   "score": 4.5,
+   "topics": [
+    "general"
+   ],
+   "doc_types": [
+    "normativa",
+    "ayudas",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "title",
+     "topic": "general",
+     "weight": 2.5
+    },
+    {
+     "term": "sostenibilidad",
+     "field": "title",
+     "topic": "general",
+     "weight": 2.0
+    }
+   ],
+   "first_seen": "2026-12-29T15:20:11Z"
+  },
+  {
+   "id": "bocyl-34ae9735e1dd40ea",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-28",
+   "title": "ORDEN AGR/1447/2026, de 18 de diciembre, por la que se acuerda la prórroga de la vigencia de la declaración de impacto ambiental del proyecto de parque solar fotovoltaico «Oncala I», ubicado en el término municipal de Castilfrío de la Sierra (Soria), promovido por «Enerland Generación Solar 2, S.L.».",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "url": "http://bocyl.jcyl.es/html/2026/12/28/html/BOCYL-D-28122026-248-26.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-26.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-26.pdf",
+   "score": 4.5,
+   "topics": [
+    "evaluacion-ambiental",
+    "general"
+   ],
+   "doc_types": [
+    "normativa",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "declaracion de impacto ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    }
+   ],
+   "first_seen": "2026-12-29T15:20:11Z"
+  },
+  {
+   "id": "bocyl-bdb56cafa31aa2b7",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-28",
+   "title": "ORDEN AGR/1448/2026, de 18 de diciembre, por la que se acuerda la prórroga de la vigencia de la declaración de impacto ambiental del proyecto de infraestructuras de evacuación de las plantas fotovoltaicas «Oncala I», «Oncala II» y «Oncala III»: «SET Oncala FV 30/220 kV» y LAAT 220 kV, desde «SET Oncala FV» a «SET Oncala» existente, ubicado en los términos municipales de Carrascosa de la Sierra, Castrilfrío de la Sierra, Aldealices, Valtajeros y Oncala (Soria), promovido por «Enerland Evacuación Oncala, S.L.».",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "url": "http://bocyl.jcyl.es/html/2026/12/28/html/BOCYL-D-28122026-248-27.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-27.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-27.pdf",
+   "score": 4.5,
+   "topics": [
+    "evaluacion-ambiental",
+    "general"
+   ],
+   "doc_types": [
+    "normativa",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "declaracion de impacto ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    }
+   ],
+   "first_seen": "2026-12-29T15:20:11Z"
+  },
+  {
+   "id": "bocyl-45e7183cca3fb3fc",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-28",
+   "title": "RESOLUCIÓN de 18 de diciembre de 2026, de la Delegación Territorial de Valladolid, por la que se hace público el informe de impacto ambiental del proyecto de sondeo para captación de aguas subterráneas volumen inferior a 7.000 m3/año y utilización en el mismo predio donde se alumbran las aguas, promovido por un particular, en el término municipal de Íscar (Valladolid). Expte.: EIAS/2026/VA/070.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "url": "http://bocyl.jcyl.es/html/2026/12/28/html/BOCYL-D-28122026-248-31.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-31.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-31.pdf",
+   "score": 4.5,
+   "topics": [
+    "evaluacion-ambiental",
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "informe de impacto ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    }
+   ],
+   "first_seen": "2026-12-29T15:20:11Z"
+  },
+  {
+   "id": "bocyl-75e0bcc68ba4df65",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-28",
+   "title": "RESOLUCIÓN de 21 de diciembre de 2026, de la Delegación Territorial de Zamora, por la que se dicta el informe de impacto ambiental del proyecto de ecoalojamiento en «Valparaíso» de instalación de 10 ecodomos, en la localidad de Codesal, en el término municipal de Manzanal de Arriba (Zamora), promovido por un particular. Expte.: EIAS/2025/ZA/012.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "url": "http://bocyl.jcyl.es/html/2026/12/28/html/BOCYL-D-28122026-248-33.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-33.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-33.pdf",
+   "score": 4.5,
+   "topics": [
+    "evaluacion-ambiental",
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "informe de impacto ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    }
+   ],
+   "first_seen": "2026-12-29T15:20:11Z"
+  },
+  {
+   "id": "bocyl-906d4922c2431ead",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-28",
+   "title": "ORDEN AGR/1445/2026, de 18 de diciembre, por la que se acuerda la prórroga de la vigencia de la declaración de impacto ambiental del proyecto de parque solar fotovoltaico «Oncala II», ubicado en los términos municipales de Aldealices y Castilfrío de la Sierra (Soria), promovido por «Enerland Generación Solar 6, S.L.».",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "url": "http://bocyl.jcyl.es/html/2026/12/28/html/BOCYL-D-28122026-248-24.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-24.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-24.pdf",
+   "score": 4.5,
+   "topics": [
+    "evaluacion-ambiental",
+    "general"
+   ],
+   "doc_types": [
+    "normativa",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "declaracion de impacto ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    }
+   ],
+   "first_seen": "2026-12-29T15:20:11Z"
+  },
+  {
+   "id": "bocyl-34cb32649e7e0d58",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-28",
+   "title": "RESOLUCIÓN de 21 de diciembre de 2026, de la Delegación Territorial de Zamora, por la que se dicta el informe de impacto ambiental del proyecto de una explotación porcina de producción de lechones, en el término municipal de San Esteban del Molar (Zamora), promovido por un particular. Expte.: EIAS/2026/ZA/014.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "url": "http://bocyl.jcyl.es/html/2026/12/28/html/BOCYL-D-28122026-248-34.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-34.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-34.pdf",
+   "score": 4.5,
+   "topics": [
+    "evaluacion-ambiental",
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "informe de impacto ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    }
+   ],
+   "first_seen": "2026-12-29T15:20:11Z"
   },
   {
    "id": "boe-a3c4ea1f0e146a74",
@@ -1486,6 +1932,122 @@
    "first_seen": "2026-12-28T17:07:14Z"
   },
   {
+   "id": "bocyl-68177e1753f21c80",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-28",
+   "title": "ORDEN AGR/1446/2026, de 18 de diciembre, por la que se modifica la Orden de 30 de abril de 2008, de la Consejería de Medio Ambiente, por la que se concede autorización ambiental a la instalación de fabricación de piensos compuestos para animales de compañía y acuicultura, ubicada en el término municipal de Modúbar de la Emparedada (Burgos), titularidad de «Skretting España, S.A.» como consecuencia de la modificación no sustancial 10 (MNS 10). Expte.: 179-26-MNSBU.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "url": "http://bocyl.jcyl.es/html/2026/12/28/html/BOCYL-D-28122026-248-25.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-25.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-25.pdf",
+   "score": 4.0,
+   "topics": [
+    "general"
+   ],
+   "doc_types": [
+    "normativa",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "title",
+     "topic": "general",
+     "weight": 2.5
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    }
+   ],
+   "first_seen": "2026-12-29T15:20:11Z"
+  },
+  {
+   "id": "bocyl-cf0e59aff1dea357",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-28",
+   "title": "INFORMACIÓN pública relativa a la autorización de uso privativo de terrenos del monte de utilidad pública n.º 184, en el término municipal de Pías (Zamora). Expte.: 2026_12_UP_MUP184_STI.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "E. ANUNCIOS",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/28/html/BOCYL-D-28122026-248-39.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-39.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-39.pdf",
+   "score": 3.2,
+   "topics": [],
+   "doc_types": [
+    "consulta-publica",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-29T15:20:11Z"
+  },
+  {
+   "id": "bocyl-7e30acd8f0a28e96",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-28",
+   "title": "INFORMACIÓN pública relativa a la autorización de uso privativo de terrenos del monte de utilidad pública n.º 186, en el término municipal de Pías (Zamora). Expte.: 2026_13_UP_MUP186_STI.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "E. ANUNCIOS",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/28/html/BOCYL-D-28122026-248-40.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-40.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-40.pdf",
+   "score": 3.2,
+   "topics": [],
+   "doc_types": [
+    "consulta-publica",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-29T15:20:11Z"
+  },
+  {
    "id": "boe-b5846cccdba32f6a",
    "source": "boe",
    "source_name": "Boletín Oficial del Estado",
@@ -1515,6 +2077,210 @@
     }
    ],
    "first_seen": "2026-12-28T17:07:14Z"
+  },
+  {
+   "id": "bocyl-2e13f289e9a05d3c",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-28",
+   "title": "ANUNCIO de la Dirección General de Política Agraria Comunitaria, por el que se da publicidad a la relación de personas beneficiarias incluidas en la Resolución de 30 de octubre de 2026, por la que se concede el pago de las solicitudes del 2023 de la intervención medioambiental y climática de gestión sostenible de superficies forrajeras pastables y apoyo a los sistemas tradicionales de pastoreo trashumante, Resolución n.º 8/2023, ayuda cofinanciada por el FEADER en el marco del Plan Estratégico de la Política Agrícola Común de España para el período 2023-2027, convocada por la Orden de 27 de febrero de 2023, de la Consejería de Agricultura, Ganadería y Desarrollo Rural, con BDNS 677980.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "C. SUBVENCIONES",
+   "department": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "url": "http://bocyl.jcyl.es/html/2026/12/28/html/BOCYL-D-28122026-248-8.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-8.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-8.pdf",
+   "score": 2.5,
+   "topics": [
+    "general"
+   ],
+   "doc_types": [
+    "normativa",
+    "ayudas"
+   ],
+   "matches": [
+    {
+     "term": "medioambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 2.5
+    }
+   ],
+   "first_seen": "2026-12-29T15:20:11Z"
+  },
+  {
+   "id": "bocyl-3152b696d01dc8fa",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-28",
+   "title": "ANUNCIO de la Dirección General de Política Agraria Comunitaria, por el que se da publicidad a la relación de personas beneficiarias incluidas en la Resolución de 11 de diciembre de 2026, por la que se concede el pago de las solicitudes 2025 de la intervención medioambiental y climática de aprovechamiento forrajero extensivo mediante pastoreo con ganado ovino y/o caprino, Resolución n.º 6/2025, ayuda cofinanciada por el FEADER en el marco del Plan Estratégico de la Política Agrícola Común del Reino de España para el período 2023-2027, convocada por la Orden de 27 de enero de 2025, de la Consejería de Agricultura, Ganadería y Desarrollo Rural, con BDNS 810706.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "C. SUBVENCIONES",
+   "department": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "url": "http://bocyl.jcyl.es/html/2026/12/28/html/BOCYL-D-28122026-248-15.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-15.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-15.pdf",
+   "score": 2.5,
+   "topics": [
+    "general"
+   ],
+   "doc_types": [
+    "normativa",
+    "ayudas"
+   ],
+   "matches": [
+    {
+     "term": "medioambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 2.5
+    }
+   ],
+   "first_seen": "2026-12-29T15:20:11Z"
+  },
+  {
+   "id": "bocyl-b37e6362148d30b2",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-28",
+   "title": "ANUNCIO de la Dirección General de Política Agraria Comunitaria, por el que se da publicidad a la relación de personas beneficiarias incluidas en la Resolución de 11 de diciembre de 2026, por la que se concede el pago de las solicitudes 2023 de la intervención medioambiental y climática de aprovechamiento forrajero extensivo mediante pastoreo con ganado ovino y/o caprino, Resolución n.º 15/2023, ayuda cofinanciada por el FEADER en el marco del Plan Estratégico de la Política Agrícola Común de España para el período 2023-2027, convocada por la Orden de 27 de febrero de 2023, de la Consejería de Agricultura, Ganadería y Desarrollo Rural, con BDNS 677980.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "C. SUBVENCIONES",
+   "department": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "url": "http://bocyl.jcyl.es/html/2026/12/28/html/BOCYL-D-28122026-248-11.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-11.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-11.pdf",
+   "score": 2.5,
+   "topics": [
+    "general"
+   ],
+   "doc_types": [
+    "normativa",
+    "ayudas"
+   ],
+   "matches": [
+    {
+     "term": "medioambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 2.5
+    }
+   ],
+   "first_seen": "2026-12-29T15:20:11Z"
+  },
+  {
+   "id": "bocyl-232a36bcb7e9dc94",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-28",
+   "title": "ANUNCIO de la Dirección General de Política Agraria Comunitaria, por el que se da publicidad a la relación de personas beneficiarias incluidas en la Resolución de 11 de diciembre de 2026, por la que se concede el pago de las solicitudes del 2024 de la intervención medioambiental y climática de gestión sostenible de superficies forrajeras pastables y apoyo a los sistemas tradicionales de pastoreo trashumante, Resolución n.º 5/2024, ayuda cofinanciada por el FEADER en el marco del Plan Estratégico de la Política Agrícola Común de España para el período 2023-2027, convocada por la Orden de 29 de enero de 2024, de la Consejería de Agricultura, Ganadería y Desarrollo Rural, con BDNS 740595.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "C. SUBVENCIONES",
+   "department": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "url": "http://bocyl.jcyl.es/html/2026/12/28/html/BOCYL-D-28122026-248-12.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-12.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-12.pdf",
+   "score": 2.5,
+   "topics": [
+    "general"
+   ],
+   "doc_types": [
+    "normativa",
+    "ayudas"
+   ],
+   "matches": [
+    {
+     "term": "medioambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 2.5
+    }
+   ],
+   "first_seen": "2026-12-29T15:20:11Z"
+  },
+  {
+   "id": "bocyl-3be6fddf9d0a43d2",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-28",
+   "title": "ANUNCIO de la Dirección General de Política Agraria Comunitaria, por el que se da publicidad a la relación de personas beneficiarias incluidas en la Resolución 11 de diciembre de 2026, por la que se concede el pago de las solicitudes 2024 de la intervención medioambiental y climática de mantenimiento de razas autóctonas puras en peligro de extinción, Resolución n.º 7/2024, ayuda cofinanciada por el FEADER en el marco del Plan Estratégico de la Política Agrícola Común de España para el período 2023-2027, convocada por la Orden de 29 de enero de 2024, de la Consejería de Agricultura, Ganadería y Desarrollo Rural, con BDNS 740595.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "C. SUBVENCIONES",
+   "department": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "url": "http://bocyl.jcyl.es/html/2026/12/28/html/BOCYL-D-28122026-248-13.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-13.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-13.pdf",
+   "score": 2.5,
+   "topics": [
+    "general"
+   ],
+   "doc_types": [
+    "normativa",
+    "ayudas"
+   ],
+   "matches": [
+    {
+     "term": "medioambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 2.5
+    }
+   ],
+   "first_seen": "2026-12-29T15:20:11Z"
+  },
+  {
+   "id": "bocyl-00e352d662871bc2",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-28",
+   "title": "ANUNCIO de la Dirección General de Política Agraria Comunitaria, por el que se da publicidad a la relación de personas beneficiarias incluidas en la Resolución de 11 de diciembre de 2026, por la que se concede el pago de las solicitudes 2023 de la intervención medioambiental y climática de mantenimiento de razas autóctonas puras en peligro de extinción, Resolución n.º 9/2023, ayuda cofinanciada por el FEADER en el marco del Plan Estratégico de la Política Agrícola Común de España para el período 2023-2027, convocada por la Orden de 27 de febrero de 2023, de la Consejería de Agricultura, Ganadería y Desarrollo Rural, con BDNS 677980.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "C. SUBVENCIONES",
+   "department": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "url": "http://bocyl.jcyl.es/html/2026/12/28/html/BOCYL-D-28122026-248-10.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-10.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-10.pdf",
+   "score": 2.5,
+   "topics": [
+    "general"
+   ],
+   "doc_types": [
+    "normativa",
+    "ayudas"
+   ],
+   "matches": [
+    {
+     "term": "medioambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 2.5
+    }
+   ],
+   "first_seen": "2026-12-29T15:20:11Z"
   },
   {
    "id": "boe-1bd51cc27ca23f15",
