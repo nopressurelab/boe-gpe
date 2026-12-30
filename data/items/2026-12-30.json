@@ -1,0 +1,108 @@
+{
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T14:38:19Z",
+ "count": 2,
+ "items": [
+  {
+   "id": "boe-c84929351138ba4d",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-30",
+   "title": "Resolución de 18 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para el ingreso en la Escala de Agentes Medioambientales de Organismos Autónomos del Ministerio de Medio Ambiente por el sistema general de acceso libre, promoción interna y para el cambio de régimen jurídico del personal laboral fijo incluido en el anexo II del IV Convenio Único para el personal laboral de la Administración General del Estado.",
+   "summary": "",
+   "section": "II. Autoridades y personal. - B. Oposiciones y concursos",
+   "subsection": "Escala de Agentes Medioambientales de Organismos Autónomos del Ministerio de Medio Ambiente",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27565",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27565.pdf",
+   "identifier": "BOE-A-2026-27565",
+   "score": 9.8,
+   "topics": [
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "title",
+     "topic": "general",
+     "weight": 2.5
+    },
+    {
+     "term": "medio ambiente",
+     "field": "subsection",
+     "topic": "general",
+     "weight": 0.75
+    },
+    {
+     "term": "medioambientales",
+     "field": "title",
+     "topic": "general",
+     "weight": 2.5
+    },
+    {
+     "term": "medioambientales",
+     "field": "subsection",
+     "topic": "general",
+     "weight": 0.75
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "medio ambiente",
+     "field": "subsection",
+     "topic": "organo-ambiental",
+     "weight": 0.9
+    }
+   ],
+   "first_seen": "2026-12-30T14:38:03Z"
+  },
+  {
+   "id": "doe-e1d7100ef5dfb710",
+   "source": "doe",
+   "source_name": "Diario Oficial de Extremadura",
+   "source_short": "DOE",
+   "region": "Extremadura",
+   "scope": "autonomica",
+   "date": "2026-12-30",
+   "title": "Anuncio de 21 de diciembre del 2026 por el que se da publicidad a la beca concedida al amparo de la convocatoria que se publicÃ³ mediante ResoluciÃ³n de 1 de julio de 2026 (DOE n.Âº 167, de 28 de agosto), proveniente de la Orden de 23 de diciembre de 2021 por la que se establecen las bases reguladoras para la concesiÃ³n, por la FundaciÃ³n ExtremeÃ±a de la Cultura, de las becas de apoyo para investigadores universitarios, espaÃ±oles y extranjeros, en los Ã¡mbitos de la arqueologÃ­a, la paleontologÃ­a, la geologÃ­a y las ciencias ambientales, centrados especÃ­ficamente en el estudio de materiales provenientes de las excavaciones arqueolÃ³gicas y los contextos con ellos relacionados, en el Ã¡mbito del Monumento Natural \"Cuevas de Fuentes de LeÃ³n\".",
+   "summary": "CONSEJERÃA DE CULTURA, TURISMO Y DEPORTES. InvestigaciÃ³n. Becas.- Anuncio de 21 de diciembre del 2026 por el que se da publicidad a la beca concedida al amparo de la convocatoria que se publicÃ³ mediante ResoluciÃ³n de 1 de julio de 2026 (DOE n.Âº 167, de 28 de agosto), proveniente de la Orden de 23 de diciembre de 2021 por la que se establecen las bases reguladoras para la concesiÃ³n, por la…",
+   "section": "IV.ANUNCIOS",
+   "subsection": "",
+   "department": "",
+   "url": "http://doe.juntaex.es/pdfs/doe/2026/2490o/26082223.pdf",
+   "pdf_url": "",
+   "identifier": "",
+   "score": 4.0,
+   "topics": [
+    "biodiversidad"
+   ],
+   "doc_types": [
+    "normativa",
+    "ayudas"
+   ],
+   "matches": [
+    {
+     "term": "monumento natural",
+     "field": "title",
+     "topic": "biodiversidad",
+     "weight": 2.5
+    },
+    {
+     "term": "monumento natural",
+     "field": "summary",
+     "topic": "biodiversidad",
+     "weight": 1.5
+    }
+   ],
+   "first_seen": "2026-12-30T14:38:03Z"
+  }
+ ]
+}

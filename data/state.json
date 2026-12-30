@@ -1,44 +1,48 @@
 {
- "last_run": "2026-12-29T15:20:11Z",
- "finished_at": "2026-12-29T15:20:26Z",
+ "last_run": "2026-12-30T14:38:03Z",
+ "finished_at": "2026-12-30T14:38:19Z",
  "range": {
-  "from": "2026-12-26",
-  "to": "2026-12-29"
+  "from": "2026-12-27",
+  "to": "2026-12-30"
  },
  "sources": {
   "boe": {
-   "seen": 770,
-   "relevant": 66
+   "seen": 727,
+   "relevant": 67
   },
   "dog": {
-   "seen": 40,
-   "relevant": 6
+   "seen": 51,
+   "relevant": 0
   },
   "boc-canarias": {
-   "seen": 4,
+   "seen": 9,
    "relevant": 1
   },
   "doe": {
    "seen": 64,
-   "relevant": 14
+   "relevant": 2
   },
   "bocyl": {
-   "seen": 61,
+   "seen": 84,
    "relevant": 20
   }
  },
  "totals": {
-  "seen": 939,
-  "relevant": 107
+  "seen": 935,
+  "relevant": 90
  },
  "days_written": {
   "2026-12-28": {
-   "nuevas": 20,
+   "nuevas": 0,
    "total": 58
   },
   "2026-12-29": {
-   "nuevas": 47,
+   "nuevas": 0,
    "total": 47
+  },
+  "2026-12-30": {
+   "nuevas": 2,
+   "total": 2
   }
  },
  "days_pruned": 0
