@@ -1,8 +1,74 @@
 {
  "date": "2026-12-30",
- "generated_at": "2026-12-30T14:38:19Z",
- "count": 2,
+ "generated_at": "2026-12-31T14:49:08Z",
+ "count": 13,
  "items": [
+  {
+   "id": "bocyl-ce2e4e3c832cea7b",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-30",
+   "title": "INFORMACIÓN pública relativa a la solicitud de autorización administrativa previa y evaluación de impacto ambiental de los proyectos del parque eólico «PE Hortensia», la subestación «Hortensia 30/66/132/400» y su conexión a la red de transporte, en los términos municipales de Cubillos y Moreruela de los Infanzones (Zamora). N.º planta 9175. Expte. Energía: 250375.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "E. ANUNCIOS",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/30/html/BOCYL-D-30122026-250-37.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/30/pdf/BOCYL-D-30122026-250-37.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/30/pdf/BOCYL-D-30122026-250-37.pdf",
+   "score": 11.7,
+   "topics": [
+    "evaluacion-ambiental",
+    "clima-energia",
+    "general"
+   ],
+   "doc_types": [
+    "consulta-publica",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "evaluacion de impacto ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "parque eolico",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 2.5
+    },
+    {
+     "term": "eolico",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 1.5
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    },
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-31T14:48:54Z"
+  },
   {
    "id": "boe-c84929351138ba4d",
    "source": "boe",
@@ -65,6 +131,281 @@
    "first_seen": "2026-12-30T14:38:03Z"
   },
   {
+   "id": "bocyl-d7100ff71135017a",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-30",
+   "title": "ORDEN AGR/1461/2026, de 23 de diciembre, por la que se modifica la Resolución de 28 de junio de 2024, de la Secretaría General de la Consejería de Medio Ambiente, Vivienda y Ordenación del Territorio, por la que se concede autorización ambiental al centro de tratamiento y eliminación de residuos industriales no peligrosos de Fresno de la Ribera (Zamora), titularidad de «Sertego Servicios Medioambientales, S.L.U.», como consecuencia de la modificación sustancial, MS 2. Expte.: 034-24-MSZA.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "url": "http://bocyl.jcyl.es/html/2026/12/30/html/BOCYL-D-30122026-250-32.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/30/pdf/BOCYL-D-30122026-250-32.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/30/pdf/BOCYL-D-30122026-250-32.pdf",
+   "score": 9.0,
+   "topics": [
+    "residuos",
+    "general"
+   ],
+   "doc_types": [
+    "normativa",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "residuos",
+     "field": "title",
+     "topic": "residuos",
+     "weight": 2.5
+    },
+    {
+     "term": "medio ambiente",
+     "field": "title",
+     "topic": "general",
+     "weight": 2.5
+    },
+    {
+     "term": "medioambientales",
+     "field": "title",
+     "topic": "general",
+     "weight": 2.5
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    }
+   ],
+   "first_seen": "2026-12-31T14:48:54Z"
+  },
+  {
+   "id": "bocyl-6ec73bcf50a7088e",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-30",
+   "title": "ANUNCIO del Servicio Territorial de Industria, Comercio y Economía de Segovia, por el que se somete a información pública la solicitud de autorización administrativa previa, autorización administrativa de construcción y evaluación de impacto ambiental de los proyectos denominados «Nueva subestación Abades 220 kV», a desarrollar en el término municipal de Abades (Segovia), y «Línea aérea de transporte de energía eléctrica a 220 kV simple circuito \"SE Abades-Apoyo T-449\" de la línea a 220 kV \"Tordesillas-Otero\" y compactación en triple circuito con la línea a 400/220 kV doble circuito \"Tordesillas-Otero / La Cereal-Segovia\" (futuro doble circuito a 400 kV \"Abades-La Cereal / Segovia-Galapagar\")», a desarrollar en los términos municipales de Abades, Segovia y Otero de Herreros (Segovia). Expte.: 40-ATLI-14967.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "E. ANUNCIOS",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/30/html/BOCYL-D-30122026-250-36.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/30/pdf/BOCYL-D-30122026-250-36.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/30/pdf/BOCYL-D-30122026-250-36.pdf",
+   "score": 7.7,
+   "topics": [
+    "evaluacion-ambiental",
+    "general"
+   ],
+   "doc_types": [
+    "consulta-publica",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "evaluacion de impacto ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    },
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-31T14:48:54Z"
+  },
+  {
+   "id": "bocyl-cd39a4af9bf959ea",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-30",
+   "title": "ACUERDO de la «Sociedad Pública de Infraestructuras y Medio Ambiente de Castilla y León, S.A. (SOMACYL)», por el que se convoca el procedimiento de selección de arrendatarios de viviendas del edificio situado en la calle Eugenio de Aviraneta n.º 4, de Aranda de Duero (Burgos).",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/30/html/BOCYL-D-30122026-250-26.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/30/pdf/BOCYL-D-30122026-250-26.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/30/pdf/BOCYL-D-30122026-250-26.pdf",
+   "score": 5.7,
+   "topics": [
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "title",
+     "topic": "general",
+     "weight": 2.5
+    },
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-31T14:48:54Z"
+  },
+  {
+   "id": "bocyl-d2314ff89c5fb75f",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-30",
+   "title": "ACUERDO de la «Sociedad Pública de Infraestructuras y Medio Ambiente de Castilla y León, S.A. (SOMACYL)», por el que se convoca el procedimiento de selección de arrendatarios de viviendas del edificios situados en la calle Campo Charro n.º 2 (Plan Parcial Parque Alameda) de Valladolid.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/30/html/BOCYL-D-30122026-250-27.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/30/pdf/BOCYL-D-30122026-250-27.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/30/pdf/BOCYL-D-30122026-250-27.pdf",
+   "score": 5.7,
+   "topics": [
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "title",
+     "topic": "general",
+     "weight": 2.5
+    },
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-31T14:48:54Z"
+  },
+  {
+   "id": "bocyl-bb1407575a744cd9",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-30",
+   "title": "ACUERDO de la «Sociedad Pública de Infraestructuras y Medio Ambiente de Castilla y León, S.A. (SOMACYL)», por el que se convoca el procedimiento de selección de arrendatarios de viviendas de edificio situado en la calle de Las Mieses n.º 9, con vuelta a la calle de La Sementera n.º 1, de Valladolid.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/30/html/BOCYL-D-30122026-250-28.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/30/pdf/BOCYL-D-30122026-250-28.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/30/pdf/BOCYL-D-30122026-250-28.pdf",
+   "score": 5.7,
+   "topics": [
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "title",
+     "topic": "general",
+     "weight": 2.5
+    },
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-31T14:48:54Z"
+  },
+  {
+   "id": "bocyl-8601c071f1b5f620",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-30",
+   "title": "ORDEN AGR/1453/2026, de 22 de diciembre, por la que se resuelve la convocatoria de subvenciones destinadas a la financiación de actuaciones innovadoras de educación ambiental en Castilla y León.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "C. SUBVENCIONES",
+   "department": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "url": "http://bocyl.jcyl.es/html/2026/12/30/html/BOCYL-D-30122026-250-18.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/30/pdf/BOCYL-D-30122026-250-18.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/30/pdf/BOCYL-D-30122026-250-18.pdf",
+   "score": 4.0,
+   "topics": [
+    "general"
+   ],
+   "doc_types": [
+    "normativa",
+    "ayudas"
+   ],
+   "matches": [
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    },
+    {
+     "term": "educacion ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 2.5
+    }
+   ],
+   "first_seen": "2026-12-31T14:48:54Z"
+  },
+  {
    "id": "doe-e1d7100ef5dfb710",
    "source": "doe",
    "source_name": "Diario Oficial de Extremadura",
@@ -103,6 +444,144 @@
     }
    ],
    "first_seen": "2026-12-30T14:38:03Z"
+  },
+  {
+   "id": "bocyl-b23a35142c8a70ad",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-30",
+   "title": "RESOLUCIÓN de 14 de diciembre de 2026, del Servicio Territorial de Industria, Comercio y Economía de Burgos, por la que se autoriza la transmisión de las instalaciones y se concede autorización administrativa y de construcción del proyecto de transformación a gas natural en MOP 3,5 BAR de las instalaciones existentes suministradas con GLP y desmantelamiento de la planta GLP-171-09, en el término municipal de Quintanaortuño (Burgos).",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/30/html/BOCYL-D-30122026-250-25.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/30/pdf/BOCYL-D-30122026-250-25.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/30/pdf/BOCYL-D-30122026-250-25.pdf",
+   "score": 3.2,
+   "topics": [],
+   "doc_types": [
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-31T14:48:54Z"
+  },
+  {
+   "id": "bocyl-5fd23eb906772277",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-30",
+   "title": "ANUNCIO del Servicio Territorial de Industria, Comercio y Economía de Burgos, relativo a la autorización de aprovechamiento de recursos de la sección A) denominada «La Solana» n.º 1.264, promovida por «UTE Obrascon Huarte Lain-Asch Infraestructuras y Servicios», en el término municipal de La Vid y Barrios (Burgos).",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "E. ANUNCIOS",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/30/html/BOCYL-D-30122026-250-35.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/30/pdf/BOCYL-D-30122026-250-35.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/30/pdf/BOCYL-D-30122026-250-35.pdf",
+   "score": 3.2,
+   "topics": [],
+   "doc_types": [
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2026-12-31T14:48:54Z"
+  },
+  {
+   "id": "bocyl-23f494d9bcd0f14a",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-30",
+   "title": "ORDEN PRE/1467/2026, de 28 de diciembre, por la que se desarrolla la estructura orgánica de los Servicios Territoriales de Medio Ambiente de las Delegaciones Territoriales de la Junta de Castilla y León.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "A. DISPOSICIONES GENERALES",
+   "department": "CONSEJERÍA DE LA PRESIDENCIA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/30/html/BOCYL-D-30122026-250-4.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/30/pdf/BOCYL-D-30122026-250-4.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/30/pdf/BOCYL-D-30122026-250-4.pdf",
+   "score": 2.5,
+   "topics": [
+    "general"
+   ],
+   "doc_types": [
+    "normativa"
+   ],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "title",
+     "topic": "general",
+     "weight": 2.5
+    }
+   ],
+   "first_seen": "2026-12-31T14:48:54Z"
+  },
+  {
+   "id": "bocyl-9e3f55a69cd93923",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-30",
+   "title": "ACUERDO de 18 de septiembre de 2025, de la Comisión Territorial de Medio Ambiente y Urbanismo de Zamora, de aprobación definitiva de la modificación puntual de las Normas Urbanísticas Municipales de Cubo de la Tierra del Vino (Zamora), relativa al artículo 60 de la memoria urbanística y reclasificación de parte de la parcela 5353 del polígono 1 de suelo rústico común a suelo urbano consolidado. Expte.: 128-24 UR-PL-AD.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE LA PRESIDENCIA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/30/html/BOCYL-D-30122026-250-22.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/30/pdf/BOCYL-D-30122026-250-22.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/30/pdf/BOCYL-D-30122026-250-22.pdf",
+   "score": 2.5,
+   "topics": [
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "title",
+     "topic": "general",
+     "weight": 2.5
+    }
+   ],
+   "first_seen": "2026-12-31T14:48:54Z"
   }
  ]
 }

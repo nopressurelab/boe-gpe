@@ -1,0 +1,753 @@
+{
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31T14:49:08Z",
+ "count": 16,
+ "items": [
+  {
+   "id": "dog-644f2027003b19cb",
+   "source": "dog",
+   "source_name": "Diario Oficial de Galicia",
+   "source_short": "DOG",
+   "region": "Galicia",
+   "scope": "autonomica",
+   "date": "2026-12-31",
+   "title": "RESOLUCIÓN de 22 de diciembre de 2026, de la Dirección General de Energías Renovables y Cambio Climático, por la que se someten a información pública la solicitud de las autorizaciones administrativas previa y de construcción, y el estudio de impacto ambiental (EIA) del proyecto de modificación sustancial del parque eólico Repotenciación PE Farelo y de la modificación de la SET Farelo, asentado en los términos municipales de Antas de Ulla (Lugo), Agolada y Rodeiro (Pontevedra), promovido por Galicia Vento, S.L. (expediente IN408A/2025/009).",
+   "summary": "a) Administración autonómica Consellería de Medio Ambiente y Cambio Climático",
+   "section": "a) Administración autonómica",
+   "subsection": "",
+   "department": "Consellería de Medio Ambiente y Cambio Climático",
+   "url": "https://www.xunta.gal/dog/Publicados/2026/20261231/AnuncioG0760-231226-0001_es.html",
+   "pdf_url": "",
+   "identifier": "https://www.xunta.gal/dog/Publicados/2026/20261231/AnuncioG0760-231226-0001_es.html",
+   "score": 22.6,
+   "topics": [
+    "evaluacion-ambiental",
+    "clima-energia",
+    "general"
+   ],
+   "doc_types": [
+    "consulta-publica"
+   ],
+   "matches": [
+    {
+     "term": "estudio de impacto ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "cambio climatico",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 3.0
+    },
+    {
+     "term": "cambio climatico",
+     "field": "summary",
+     "topic": "clima-energia",
+     "weight": 1.8
+    },
+    {
+     "term": "energias renovables",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 3.0
+    },
+    {
+     "term": "parque eolico",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 2.5
+    },
+    {
+     "term": "eolico",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 1.5
+    },
+    {
+     "term": "medio ambiente",
+     "field": "summary",
+     "topic": "general",
+     "weight": 1.5
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    },
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "cambio climatico",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-31T14:48:54Z"
+  },
+  {
+   "id": "dog-f39b344721c09384",
+   "source": "dog",
+   "source_name": "Diario Oficial de Galicia",
+   "source_short": "DOG",
+   "region": "Galicia",
+   "scope": "autonomica",
+   "date": "2026-12-31",
+   "title": "ANUNCIO de 15 de diciembre de 2026, de la Dirección General de Calidad Ambiental y Sostenibilidad, por el que se da publicidad a la resolución por la que se revisa la autorización ambiental integrada de Celsa Atlantic, S.L. con número 2006/0388_NAA/IPPC_065 en el ayuntamiento de A Laracha (A Coruña) (expedientes 2024-IPPC-M-47 y 2026-IPPC-M-79).",
+   "summary": "a) Administración autonómica Consellería de Medio Ambiente y Cambio Climático",
+   "section": "a) Administración autonómica",
+   "subsection": "",
+   "department": "Consellería de Medio Ambiente y Cambio Climático",
+   "url": "https://www.xunta.gal/dog/Publicados/2026/20261231/AnuncioG0760-151226-0004_es.html",
+   "pdf_url": "",
+   "identifier": "https://www.xunta.gal/dog/Publicados/2026/20261231/AnuncioG0760-151226-0004_es.html",
+   "score": 14.6,
+   "topics": [
+    "evaluacion-ambiental",
+    "clima-energia",
+    "general"
+   ],
+   "doc_types": [
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "autorizacion ambiental integrada",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "cambio climatico",
+     "field": "summary",
+     "topic": "clima-energia",
+     "weight": 1.8
+    },
+    {
+     "term": "medio ambiente",
+     "field": "summary",
+     "topic": "general",
+     "weight": 1.5
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    },
+    {
+     "term": "sostenibilidad",
+     "field": "title",
+     "topic": "general",
+     "weight": 2.0
+    },
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "cambio climatico",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-31T14:48:54Z"
+  },
+  {
+   "id": "dog-480de339fa77a743",
+   "source": "dog",
+   "source_name": "Diario Oficial de Galicia",
+   "source_short": "DOG",
+   "region": "Galicia",
+   "scope": "autonomica",
+   "date": "2026-12-31",
+   "title": "ANUNCIO de 15 de diciembre de 2026, de la Dirección General de Calidad Ambiental y Sostenibilidad, por el que se le da publicidad a la resolución por la que se revisa y modifica la autorización ambiental integrada de Repsol Fuels, S.A.U. con número 2005/0180_NAA/IPPC_016 en los ayuntamientos de A Coruña y Arteixo (expediente 2025-IPPC-M-20 y tres más).",
+   "summary": "a) Administración autonómica Consellería de Medio Ambiente y Cambio Climático",
+   "section": "a) Administración autonómica",
+   "subsection": "",
+   "department": "Consellería de Medio Ambiente y Cambio Climático",
+   "url": "https://www.xunta.gal/dog/Publicados/2026/20261231/AnuncioG0760-151226-0003_es.html",
+   "pdf_url": "",
+   "identifier": "https://www.xunta.gal/dog/Publicados/2026/20261231/AnuncioG0760-151226-0003_es.html",
+   "score": 14.6,
+   "topics": [
+    "evaluacion-ambiental",
+    "clima-energia",
+    "general"
+   ],
+   "doc_types": [
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "autorizacion ambiental integrada",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "cambio climatico",
+     "field": "summary",
+     "topic": "clima-energia",
+     "weight": 1.8
+    },
+    {
+     "term": "medio ambiente",
+     "field": "summary",
+     "topic": "general",
+     "weight": 1.5
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    },
+    {
+     "term": "sostenibilidad",
+     "field": "title",
+     "topic": "general",
+     "weight": 2.0
+    },
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "cambio climatico",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-31T14:48:54Z"
+  },
+  {
+   "id": "dog-451c8f73069331bd",
+   "source": "dog",
+   "source_name": "Diario Oficial de Galicia",
+   "source_short": "DOG",
+   "region": "Galicia",
+   "scope": "autonomica",
+   "date": "2026-12-31",
+   "title": "ANUNCIO de 14 de diciembre de 2026, de la Dirección General de Calidad Ambiental y Sostenibilidad, del informe ambiental estratégico relativo a la modificación puntual número 6 de las normas subsidiarias de planeamiento de Cospeito para delimitar el núcleo rural de Rúa Nova, en el ayuntamiento de Cospeito (expediente 2026AAE3128).",
+   "summary": "a) Administración autonómica Consellería de Medio Ambiente y Cambio Climático",
+   "section": "a) Administración autonómica",
+   "subsection": "",
+   "department": "Consellería de Medio Ambiente y Cambio Climático",
+   "url": "https://www.xunta.gal/dog/Publicados/2026/20261231/AnuncioG0760-151226-0001_es.html",
+   "pdf_url": "",
+   "identifier": "https://www.xunta.gal/dog/Publicados/2026/20261231/AnuncioG0760-151226-0001_es.html",
+   "score": 11.6,
+   "topics": [
+    "clima-energia",
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "cambio climatico",
+     "field": "summary",
+     "topic": "clima-energia",
+     "weight": 1.8
+    },
+    {
+     "term": "medio ambiente",
+     "field": "summary",
+     "topic": "general",
+     "weight": 1.5
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    },
+    {
+     "term": "sostenibilidad",
+     "field": "title",
+     "topic": "general",
+     "weight": 2.0
+    },
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "cambio climatico",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-31T14:48:54Z"
+  },
+  {
+   "id": "boe-48421a6c7d427899",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-31",
+   "title": "Resolución de 23 de diciembre de 2026, de la Dirección General de Biodiversidad, Bosques y Desertificación, por la que se publica el Convenio con la Asociación Birds Friends, para la colaboración en el depósito y mantenimiento de especímenes decomisados por autoridades españolas de control del comercio internacional de especies amenazadas de fauna y flora silvestres.",
+   "summary": "",
+   "section": "III. Otras disposiciones",
+   "subsection": "Convenios",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27662",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/31/pdfs/BOE-A-2026-27662.pdf",
+   "identifier": "BOE-A-2026-27662",
+   "score": 11.4,
+   "topics": [
+    "biodiversidad",
+    "montes-incendios"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "biodiversidad",
+     "field": "title",
+     "topic": "biodiversidad",
+     "weight": 3.0
+    },
+    {
+     "term": "especies amenazadas",
+     "field": "title",
+     "topic": "biodiversidad",
+     "weight": 3.0
+    },
+    {
+     "term": "desertificacion",
+     "field": "title",
+     "topic": "montes-incendios",
+     "weight": 3.0
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-31T14:48:54Z"
+  },
+  {
+   "id": "boe-e2be8ec84aaa51b7",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-31",
+   "title": "Anuncio de formalización de contratos de: Presidencia de la Confederación Hidrográfica del Guadalquivir. Objeto: Obras de emergencia para la restitución del dominio público hidráulico tras los daños originados por el tren de borrascas del invierno de 2026. 20 de enero de 2026 al 15 de febrero de 2026. Fase I, amparadas por el Real Decreto Ley 5/2026, de 17 de febrero. Lote nº 4: Zona de Jaén. Expediente: JA(CO)-7627 LOTE 4.",
+   "summary": "",
+   "section": "V. Anuncios. - A. Contratación del Sector Público",
+   "subsection": "",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42984",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/31/pdfs/BOE-B-2026-42984.pdf",
+   "identifier": "BOE-B-2026-42984",
+   "score": 8.4,
+   "topics": [
+    "agua"
+   ],
+   "doc_types": [
+    "normativa"
+   ],
+   "matches": [
+    {
+     "term": "dominio publico hidraulico",
+     "field": "title",
+     "topic": "agua",
+     "weight": 3.0
+    },
+    {
+     "term": "confederacion hidrografica",
+     "field": "title",
+     "topic": "agua",
+     "weight": 3.0
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-31T14:48:54Z"
+  },
+  {
+   "id": "dog-3861ecf5cf84eba8",
+   "source": "dog",
+   "source_name": "Diario Oficial de Galicia",
+   "source_short": "DOG",
+   "region": "Galicia",
+   "scope": "autonomica",
+   "date": "2026-12-31",
+   "title": "ANUNCIO de 14 de diciembre de 2026, del Departamento Territorial de Pontevedra, por el que se emplaza a las personas interesadas para ser notificadas por comparecencia en el expediente sancionador ANP-PO-0003/2026 y nueve más.",
+   "summary": "a) Administración autonómica Consellería de Medio Ambiente y Cambio Climático",
+   "section": "a) Administración autonómica",
+   "subsection": "",
+   "department": "Consellería de Medio Ambiente y Cambio Climático",
+   "url": "https://www.xunta.gal/dog/Publicados/2026/20261231/AnuncioG0760-151226-0002_es.html",
+   "pdf_url": "",
+   "identifier": "https://www.xunta.gal/dog/Publicados/2026/20261231/AnuncioG0760-151226-0002_es.html",
+   "score": 8.1,
+   "topics": [
+    "clima-energia",
+    "general"
+   ],
+   "doc_types": [
+    "sanciones"
+   ],
+   "matches": [
+    {
+     "term": "cambio climatico",
+     "field": "summary",
+     "topic": "clima-energia",
+     "weight": 1.8
+    },
+    {
+     "term": "medio ambiente",
+     "field": "summary",
+     "topic": "general",
+     "weight": 1.5
+    },
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "cambio climatico",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-31T14:48:54Z"
+  },
+  {
+   "id": "boe-f5b089447cd28080",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-31",
+   "title": "Anuncio de formalización de contratos de: Presidencia de la Confederación Hidrográfica del Miño-Sil. Objeto: Proyecto de prolongación de una senda fluvial en la margen izquierda del río Asma en el T.M. de Chantada (Lugo). PDM MIÑO-SIL ES010_3_CHCH0XCET29WP2537. Expediente: 165/26/DT/PAS/OB.",
+   "summary": "",
+   "section": "V. Anuncios. - A. Contratación del Sector Público",
+   "subsection": "",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42982",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/31/pdfs/BOE-B-2026-42982.pdf",
+   "identifier": "BOE-B-2026-42982",
+   "score": 5.4,
+   "topics": [
+    "agua"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "confederacion hidrografica",
+     "field": "title",
+     "topic": "agua",
+     "weight": 3.0
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-31T14:48:54Z"
+  },
+  {
+   "id": "boe-e76896099ac9126f",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-31",
+   "title": "Anuncio de formalización de contratos de: Presidencia de la Confederación Hidrográfica del Miño-Sil. Objeto: Servicio de asistencia técnica a la dirección de obra del proyecto de prolongación de una senda fluvial en la margen izquierda del río Asma en el T.M. de Chantada (Lugo). PDM MIÑO-SIL ES010_3_CHCH0XCET29WP2537. Expediente: 166/26/DT/PAS/SE.",
+   "summary": "",
+   "section": "V. Anuncios. - A. Contratación del Sector Público",
+   "subsection": "",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42983",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/31/pdfs/BOE-B-2026-42983.pdf",
+   "identifier": "BOE-B-2026-42983",
+   "score": 5.4,
+   "topics": [
+    "agua"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "confederacion hidrografica",
+     "field": "title",
+     "topic": "agua",
+     "weight": 3.0
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-31T14:48:54Z"
+  },
+  {
+   "id": "boe-610360e9ffc0f28b",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-31",
+   "title": "Anuncio de formalización de contratos de: Presidencia de la Confederación Hidrográfica del Cantábrico. Objeto: Servicios de explotación, mantenimiento y conservación de la presa de Los Alfilorios y obras anexas, T.M. de Ribera de Arriba (Asturias). Expediente: N1.119.011/0411.",
+   "summary": "",
+   "section": "V. Anuncios. - A. Contratación del Sector Público",
+   "subsection": "",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42985",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/31/pdfs/BOE-B-2026-42985.pdf",
+   "identifier": "BOE-B-2026-42985",
+   "score": 5.4,
+   "topics": [
+    "agua"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "confederacion hidrografica",
+     "field": "title",
+     "topic": "agua",
+     "weight": 3.0
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-31T14:48:54Z"
+  },
+  {
+   "id": "boe-e86e6b83b3aed408",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-31",
+   "title": "Anuncio de formalización de contratos de: Presidencia de la Confederación Hidrográfica del Miño-Sil. Objeto: Proyecto de construcción de una nueva obra de paso sobre el Rego de Penelas en el término municipal de Palas de Rei (Lugo). PDM MIÑO-SIL ES010_3_AEAE0ICET29WP2611. Expediente: 170/26/DT/PAS/OB.",
+   "summary": "",
+   "section": "V. Anuncios. - A. Contratación del Sector Público",
+   "subsection": "",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42986",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/31/pdfs/BOE-B-2026-42986.pdf",
+   "identifier": "BOE-B-2026-42986",
+   "score": 5.4,
+   "topics": [
+    "agua"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "confederacion hidrografica",
+     "field": "title",
+     "topic": "agua",
+     "weight": 3.0
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2026-12-31T14:48:54Z"
+  },
+  {
+   "id": "dog-d2c66c808f312c7c",
+   "source": "dog",
+   "source_name": "Diario Oficial de Galicia",
+   "source_short": "DOG",
+   "region": "Galicia",
+   "scope": "autonomica",
+   "date": "2026-12-31",
+   "title": "ANUNCIO de 13 de noviembre de 2026, del Área de Vertidos, por el que se somete a información pública una solicitud de autorización de vertido en el ayuntamiento de Carnota (expediente DH.V15.120144).",
+   "summary": "a) Administración autonómica Augas de Galicia",
+   "section": "a) Administración autonómica",
+   "subsection": "",
+   "department": "Augas de Galicia",
+   "url": "https://www.xunta.gal/dog/Publicados/2026/20261231/AnuncioO143-161126-0005_es.html",
+   "pdf_url": "",
+   "identifier": "https://www.xunta.gal/dog/Publicados/2026/20261231/AnuncioO143-161126-0005_es.html",
+   "score": 3.0,
+   "topics": [
+    "agua"
+   ],
+   "doc_types": [
+    "consulta-publica",
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "autorizacion de vertido",
+     "field": "title",
+     "topic": "agua",
+     "weight": 3.0
+    }
+   ],
+   "first_seen": "2026-12-31T14:48:54Z"
+  },
+  {
+   "id": "boe-8be4abd6ec2ca8b0",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-31",
+   "title": "Sentencia de 2 de diciembre de 2026, de la Sala Tercera del Tribunal Supremo, que estima parcialmente el recurso contencioso-administrativo 1/175/2024, interpuesto por la representación de Iberenergia, SAU, contra el Acuerdo del Consejo de Ministros de 27 de diciembre de 2023, por el que se aprueba el 7.º Plan General de Residuos Radiactivos.",
+   "summary": "",
+   "section": "I. Disposiciones generales",
+   "subsection": "Sentencias",
+   "department": "TRIBUNAL SUPREMO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27600",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/31/pdfs/BOE-A-2026-27600.pdf",
+   "identifier": "BOE-A-2026-27600",
+   "score": 2.5,
+   "topics": [
+    "residuos"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "residuos",
+     "field": "title",
+     "topic": "residuos",
+     "weight": 2.5
+    }
+   ],
+   "first_seen": "2026-12-31T14:48:54Z"
+  },
+  {
+   "id": "boe-5f5724032b49a803",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-31",
+   "title": "Resolución de 17 de diciembre de 2026, conjunta de las Subsecretarías de Transportes y Movilidad Sostenible y de Hacienda, por la que se modifica la de 30 de octubre de 2026, sobre emisión y puesta en circulación de dos series de sellos de correo denominadas «Música.-2026. Robe» y «España Es.-2026. Vivienda, quinto pilar del estado del bienestar».",
+   "summary": "",
+   "section": "III. Otras disposiciones",
+   "subsection": "Sellos de correos",
+   "department": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27657",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/31/pdfs/BOE-A-2026-27657.pdf",
+   "identifier": "BOE-A-2026-27657",
+   "score": 2.5,
+   "topics": [
+    "clima-energia"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "movilidad sostenible",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 2.5
+    }
+   ],
+   "first_seen": "2026-12-31T14:48:54Z"
+  },
+  {
+   "id": "boe-3f805cb8017da22d",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-31",
+   "title": "Anuncio de licitación de: Dirección General del INTA. Objeto: Dos cámaras climáticas para ensayos medioambientales. Expediente: 582026105700.",
+   "summary": "",
+   "section": "V. Anuncios. - A. Contratación del Sector Público",
+   "subsection": "",
+   "department": "MINISTERIO DE DEFENSA",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42957",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/31/pdfs/BOE-B-2026-42957.pdf",
+   "identifier": "BOE-B-2026-42957",
+   "score": 2.5,
+   "topics": [
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "medioambientales",
+     "field": "title",
+     "topic": "general",
+     "weight": 2.5
+    }
+   ],
+   "first_seen": "2026-12-31T14:48:54Z"
+  },
+  {
+   "id": "boe-35bf408a89ae037e",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2026-12-31",
+   "title": "Anuncio de formalización de contratos de: Junta de Contratación del Ministerio de Transportes y Movilidad Sostenible. Objeto: Suministro con instalación de dos nuevas automáticas de control para los grupos electrógenos GE-CPD1 y GE-CPD2 que alimentan al centro de procesamiento de datos (CPD) de la Sede Central del Ministerio de Transportes y Movilidad Sostenible, en Madrid. Expediente: 26URN3OM0235.",
+   "summary": "",
+   "section": "V. Anuncios. - A. Contratación del Sector Público",
+   "subsection": "",
+   "department": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42979",
+   "pdf_url": "https://www.boe.es/boe/dias/2026/12/31/pdfs/BOE-B-2026-42979.pdf",
+   "identifier": "BOE-B-2026-42979",
+   "score": 2.5,
+   "topics": [
+    "clima-energia"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "movilidad sostenible",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 2.5
+    }
+   ],
+   "first_seen": "2026-12-31T14:48:54Z"
+  }
+ ]
+}
