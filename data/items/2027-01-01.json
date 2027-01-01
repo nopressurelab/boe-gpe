@@ -1,0 +1,366 @@
+{
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T15:15:32Z",
+ "count": 8,
+ "items": [
+  {
+   "id": "boe-e8935331bbdbd7f7",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2027-01-01",
+   "title": "Resolución de 2 de diciembre de 2026, de la Dirección General de Biodiversidad, Bosques y Desertificación, por la que se actualiza el Inventario español de zonas húmedas, integrando la modificación de la delimitación cartográfica de 27 humedales y la corrección de la adscripción provincial de 3 humedales de la Comunidad Autónoma de Andalucía.",
+   "summary": "",
+   "section": "III. Otras disposiciones",
+   "subsection": "Espacios naturales",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-78",
+   "pdf_url": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-78.pdf",
+   "identifier": "BOE-A-2027-78",
+   "score": 10.9,
+   "topics": [
+    "biodiversidad",
+    "montes-incendios"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "biodiversidad",
+     "field": "title",
+     "topic": "biodiversidad",
+     "weight": 3.0
+    },
+    {
+     "term": "humedales",
+     "field": "title",
+     "topic": "biodiversidad",
+     "weight": 2.5
+    },
+    {
+     "term": "desertificacion",
+     "field": "title",
+     "topic": "montes-incendios",
+     "weight": 3.0
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2027-01-01T15:15:22Z"
+  },
+  {
+   "id": "boe-55793c2e62199b6f",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2027-01-01",
+   "title": "Resolución de 1 de diciembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se formula informe de impacto ambiental del proyecto «Instalación de almacenamiento con baterías Aguasvivas, de 41,39 MW de potencia instalada, y para una parte de su infraestructura de evacuación, en la provincia de Zaragoza».",
+   "summary": "",
+   "section": "III. Otras disposiciones",
+   "subsection": "Impacto ambiental",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-79",
+   "pdf_url": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-79.pdf",
+   "identifier": "BOE-A-2027-79",
+   "score": 9.85,
+   "topics": [
+    "evaluacion-ambiental",
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "informe de impacto ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "evaluacion ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 2.5
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    },
+    {
+     "term": "ambiental",
+     "field": "subsection",
+     "topic": "general",
+     "weight": 0.45
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2027-01-01T15:15:22Z"
+  },
+  {
+   "id": "boe-cd6badcacf0f8e8b",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2027-01-01",
+   "title": "Resolución de 15 de diciembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se formula informe de impacto ambiental del proyecto «Sistema de almacenamiento energético BESS \"Las Capillas\", hibridado con el parque fotovoltaico \"Las Capillas\", en la provincia de Zamora».",
+   "summary": "",
+   "section": "III. Otras disposiciones",
+   "subsection": "Impacto ambiental",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-80",
+   "pdf_url": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-80.pdf",
+   "identifier": "BOE-A-2027-80",
+   "score": 9.85,
+   "topics": [
+    "evaluacion-ambiental",
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "informe de impacto ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "evaluacion ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 2.5
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    },
+    {
+     "term": "ambiental",
+     "field": "subsection",
+     "topic": "general",
+     "weight": 0.45
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2027-01-01T15:15:22Z"
+  },
+  {
+   "id": "boe-83d88b6197908126",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2027-01-01",
+   "title": "Resolución de 26 de octubre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Recova Solar, SLU, autorización administrativa previa de modificaciones, autorización administrativa de construcción de las modificaciones y declaración de utilidad pública de las modificaciones para la instalación fotovoltaica Recova Solar Ampliación, de 50,40 MW de potencia instalada, y su infraestructura de evacuación, en Colmenar de Oreja (Madrid).",
+   "summary": "",
+   "section": "III. Otras disposiciones",
+   "subsection": "Instalaciones eléctricas",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-81",
+   "pdf_url": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-81.pdf",
+   "identifier": "BOE-A-2027-81",
+   "score": 6.9,
+   "topics": [
+    "clima-energia"
+   ],
+   "doc_types": [
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "instalacion fotovoltaica",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 2.5
+    },
+    {
+     "term": "fotovoltaica",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 2.0
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2027-01-01T15:15:22Z"
+  },
+  {
+   "id": "boe-77e494e6d7da593e",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2027-01-01",
+   "title": "Resolución de 23 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Enel Green Power España, SL, de autorización administrativa previa y autorización administrativa de construcción de la instalación de almacenamiento por baterías «Moeche Storage», de 10,5 MW de potencia instalada, y su infraestructura de evacuación, para su hibridación con el parque eólico «Moeche», de 50,4 MW de potencia instalada, en Moeche (A Coruña).",
+   "summary": "",
+   "section": "III. Otras disposiciones",
+   "subsection": "Instalaciones eléctricas",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-82",
+   "pdf_url": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-82.pdf",
+   "identifier": "BOE-A-2027-82",
+   "score": 6.4,
+   "topics": [
+    "clima-energia"
+   ],
+   "doc_types": [
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "parque eolico",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 2.5
+    },
+    {
+     "term": "eolico",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 1.5
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2027-01-01T15:15:22Z"
+  },
+  {
+   "id": "boe-23c8c4c9f29a9425",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2027-01-01",
+   "title": "Resolución de 15 de diciembre de 2026, de la Confederación Hidrográfica del Miño-Sil, O.A., por la que se publica el Convenio con la Asociación de Traídas de Agua, para la realización de un estudio sobre el régimen económico del uso del agua.",
+   "summary": "",
+   "section": "III. Otras disposiciones",
+   "subsection": "Convenios",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-77",
+   "pdf_url": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-77.pdf",
+   "identifier": "BOE-A-2027-77",
+   "score": 5.4,
+   "topics": [
+    "agua"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "confederacion hidrografica",
+     "field": "title",
+     "topic": "agua",
+     "weight": 3.0
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2027-01-01T15:15:22Z"
+  },
+  {
+   "id": "boe-5f4673e9b6cd7f23",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2027-01-01",
+   "title": "Resolución de 4 de diciembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Iberdrola Renovables Andalucía, SAU, de autorización administrativa previa y autorización administrativa de construcción de la instalación híbrida fotovoltaica «FV HIB Ferreira 2», de 38,74 MW de potencia instalada, así como su infraestructura de evacuación, en la provincia de Granada.",
+   "summary": "",
+   "section": "III. Otras disposiciones",
+   "subsection": "Instalaciones eléctricas",
+   "department": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-83",
+   "pdf_url": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-83.pdf",
+   "identifier": "BOE-A-2027-83",
+   "score": 4.4,
+   "topics": [
+    "clima-energia"
+   ],
+   "doc_types": [
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "fotovoltaica",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 2.0
+    },
+    {
+     "term": "transicion ecologica",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    }
+   ],
+   "first_seen": "2027-01-01T15:15:22Z"
+  },
+  {
+   "id": "boe-bf024d33fc60f668",
+   "source": "boe",
+   "source_name": "Boletín Oficial del Estado",
+   "source_short": "BOE",
+   "region": "España",
+   "scope": "estatal",
+   "date": "2027-01-01",
+   "title": "Resolución de 17 de diciembre de 2026, conjunta de las Subsecretarías de Transportes y Movilidad Sostenible y de Hacienda, sobre emisión y puesta en circulación de dos series de sellos de correo denominadas «Serie bàsica. - 2027. Bandera y Escudo. Principat d'Andorra» y «Museus. - 2027. Creu espinosa de Sant Serni de Nagol. Principat d'Andorra».",
+   "summary": "",
+   "section": "III. Otras disposiciones",
+   "subsection": "Sellos de correos",
+   "department": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-69",
+   "pdf_url": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-69.pdf",
+   "identifier": "BOE-A-2027-69",
+   "score": 2.5,
+   "topics": [
+    "clima-energia"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "movilidad sostenible",
+     "field": "title",
+     "topic": "clima-energia",
+     "weight": 2.5
+    }
+   ],
+   "first_seen": "2027-01-01T15:15:22Z"
+  }
+ ]
+}

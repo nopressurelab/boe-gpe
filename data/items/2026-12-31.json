@@ -1,7 +1,7 @@
 {
  "date": "2026-12-31",
- "generated_at": "2026-12-31T14:49:08Z",
- "count": 16,
+ "generated_at": "2027-01-01T15:15:32Z",
+ "count": 21,
  "items": [
   {
    "id": "dog-644f2027003b19cb",
@@ -444,6 +444,51 @@
    "first_seen": "2026-12-31T14:48:54Z"
   },
   {
+   "id": "bocyl-ad928c35cdb96bec",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-31",
+   "title": "RESOLUCIÓN de 23 de diciembre de 2026, de la Delegación Territorial de Salamanca, por la que se acuerda la prórroga de la vigencia del informe de impacto ambiental del proyecto de instalación de una planta de tratamiento de residuos de construcción y demolición (RCD), en el término municipal de Ventosa del Río Almar (Salamanca), promovido por «Reciclados de Maro, S.L.». Expte.: EIA-SA-22-01 (S).",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "url": "http://bocyl.jcyl.es/html/2026/12/31/html/BOCYL-D-31122026-251-9.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/31/pdf/BOCYL-D-31122026-251-9.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/31/pdf/BOCYL-D-31122026-251-9.pdf",
+   "score": 7.0,
+   "topics": [
+    "residuos",
+    "evaluacion-ambiental",
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "residuos",
+     "field": "title",
+     "topic": "residuos",
+     "weight": 2.5
+    },
+    {
+     "term": "informe de impacto ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    }
+   ],
+   "first_seen": "2027-01-01T15:15:22Z"
+  },
+  {
    "id": "boe-f5b089447cd28080",
    "source": "boe",
    "source_name": "Boletín Oficial del Estado",
@@ -592,6 +637,118 @@
    "first_seen": "2026-12-31T14:48:54Z"
   },
   {
+   "id": "bocyl-85d3e4a321c71701",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-31",
+   "title": "RESOLUCIÓN de 22 de diciembre de 2026, de la Delegación Territorial de Ávila, por la que se dicta informe de impacto ambiental del proyecto de transformación en regadío en las parcelas 362, 316, 344, 365, 364, 318, 359, 320, 361, 341, 338, 340, 322, 165, 163, 335 del polígono 3, del término municipal de Solosancho y las parcelas 230 y 228 del polígono 6, del término municipal de Muñogalindo (Ávila). Expte.: E.I.A.S/2026/AV/011.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL",
+   "url": "http://bocyl.jcyl.es/html/2026/12/31/html/BOCYL-D-31122026-251-8.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/31/pdf/BOCYL-D-31122026-251-8.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/31/pdf/BOCYL-D-31122026-251-8.pdf",
+   "score": 4.5,
+   "topics": [
+    "evaluacion-ambiental",
+    "general"
+   ],
+   "doc_types": [],
+   "matches": [
+    {
+     "term": "informe de impacto ambiental",
+     "field": "title",
+     "topic": "evaluacion-ambiental",
+     "weight": 3.0
+    },
+    {
+     "term": "ambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 1.5
+    }
+   ],
+   "first_seen": "2027-01-01T15:15:22Z"
+  },
+  {
+   "id": "bocyl-f0a1f9a8e1214e0b",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-31",
+   "title": "RESOLUCIÓN de 14 de diciembre de 2026, del Servicio Territorial de Industria, Comercio y Economía de Burgos, por la que se autoriza la transmisión de las instalaciones y se concede autorización administrativa y de construcción del proyecto de transformación a gas natural en MOP 1,7 BAR de las instalaciones existentes suministradas con GLP y desmantelamiento de la planta GLP-109-09, en el término municipal de Merindad de Río Ubierna (Burgos).",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "D. OTRAS DISPOSICIONES",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/31/html/BOCYL-D-31122026-251-5.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/31/pdf/BOCYL-D-31122026-251-5.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/31/pdf/BOCYL-D-31122026-251-5.pdf",
+   "score": 3.2,
+   "topics": [],
+   "doc_types": [
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2027-01-01T15:15:22Z"
+  },
+  {
+   "id": "bocyl-9f8ae34d8bc94fca",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-31",
+   "title": "ANUNCIO del Servicio Territorial de Industria, Comercio y Economía de Burgos, relativo a la autorización del permiso de investigación para recursos de la sección C) caliza ornamental denominada «Valdelaguna n.º 4936», titularidad de «Areniscas de Vilviestre, S.L.», en el término municipal de Valle de Valdelaguna (Burgos).",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "E. ANUNCIOS",
+   "department": "CONSEJERÍA DE MEDIO AMBIENTE Y ENERGÍA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/31/html/BOCYL-D-31122026-251-10.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/31/pdf/BOCYL-D-31122026-251-10.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/31/pdf/BOCYL-D-31122026-251-10.pdf",
+   "score": 3.2,
+   "topics": [],
+   "doc_types": [
+    "autorizaciones"
+   ],
+   "matches": [
+    {
+     "term": "medio ambiente",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 2.4
+    },
+    {
+     "term": "energia",
+     "field": "department",
+     "topic": "organo-ambiental",
+     "weight": 0.8
+    }
+   ],
+   "first_seen": "2027-01-01T15:15:22Z"
+  },
+  {
    "id": "dog-d2c66c808f312c7c",
    "source": "dog",
    "source_name": "Diario Oficial de Galicia",
@@ -624,6 +781,39 @@
     }
    ],
    "first_seen": "2026-12-31T14:48:54Z"
+  },
+  {
+   "id": "bocyl-950d726a5b83f2b3",
+   "source": "bocyl",
+   "source_name": "Boletín Oficial de Castilla y León",
+   "source_short": "BOCYL",
+   "region": "Castilla y León",
+   "scope": "autonomica",
+   "date": "2026-12-31",
+   "title": "ORDEN EYH/1462/2026, de 28 de diciembre, por la que se aprueban las normas de gestión, el modelo de autoliquidación y se regula el censo de instalaciones y contribuyentes del impuesto sobre la afección medioambiental causada por determinados aprovechamientos del agua embalsada, por los parques eólicos, por los parques fotovoltaicos, por las instalaciones de transporte de energía eléctrica de alta tensión y por los elementos fijos de redes de comunicaciones telefónicas o telemáticas.",
+   "summary": "",
+   "section": "I. COMUNIDAD DE CASTILLA Y LEÓN",
+   "subsection": "A. DISPOSICIONES GENERALES",
+   "department": "CONSEJERÍA DE ECONOMÍA Y HACIENDA",
+   "url": "http://bocyl.jcyl.es/html/2026/12/31/html/BOCYL-D-31122026-251-1.do",
+   "pdf_url": "http://bocyl.jcyl.es/boletines/2026/12/31/pdf/BOCYL-D-31122026-251-1.pdf",
+   "identifier": "http://bocyl.jcyl.es/boletines/2026/12/31/pdf/BOCYL-D-31122026-251-1.pdf",
+   "score": 2.5,
+   "topics": [
+    "general"
+   ],
+   "doc_types": [
+    "normativa"
+   ],
+   "matches": [
+    {
+     "term": "medioambiental",
+     "field": "title",
+     "topic": "general",
+     "weight": 2.5
+    }
+   ],
+   "first_seen": "2027-01-01T15:15:22Z"
   },
   {
    "id": "boe-8be4abd6ec2ca8b0",
